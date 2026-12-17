@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "id": "example-ocean",
+  "name": "Example brand — cool blue accent with a handle",
+  "colors": { "accent": "#4FB3FF", "accentDeep": "#2370B8", "contrast": "#FF9F6B" },
+  "captions": {
+    "preset": "reference",
+    "colors": { "selectionFill": "rgba(10,28,52,0.94)", "selectionStroke": "#4FB3FF", "handleFill": "#4FB3FF", "handleRing": "#D6EEFF" }
+  },
+  "handle": { "text": "@example.studio", "position": "top-left", "opacity": 0.6 },
+  "voice": { "provider": "kokoro", "voice": "af_heart", "speed": 1.1 }
+}

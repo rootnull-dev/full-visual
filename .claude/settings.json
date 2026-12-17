@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "deny": [
+      "mcp__blender__generate_3d",
+      "mcp__blender__generate_gaussian_world",
+      "mcp__blender__generate_image",
+      "mcp__blender__generate_video"
+    ]
+  }
+}

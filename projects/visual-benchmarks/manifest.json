@@ -1,0 +1,9 @@
+{
+  "project": "visual-benchmarks",
+  "stages": {
+    "render-final": {
+      "file": "projects/visual-benchmarks/out/visual-benchmarks-final.mp4",
+      "at": "2026-12-12T07:52:01.775Z"
+    }
+  }
+}

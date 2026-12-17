@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "id": "__ID__",
+  "title": "__TITLE__",
+  "mode": "narrated",
+  "format": { "width": 1080, "height": 1920, "fps": 30 },
+  "style": "reference-cinematic-technical",
+  "brand": "default",
+  "narration": { "audio": "narration.wav", "words": "words.json" },
+  "captions": { "enabled": true, "preset": "reference", "keywords": [], "breaksBefore": [] },
+  "presenter": { "enabled": true, "character": "nova", "side": "right", "keys": [{ "at": 0, "pose": "wave" }] },
+  "scenes": [
+    { "id": "opening", "component": "Stage", "props": { "tint": "indigo", "grid": true }, "events": [], "intent": "", "sees": "", "changes": "", "why": "" }
+  ],
+  "sfx": []
+}

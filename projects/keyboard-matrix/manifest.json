@@ -1,0 +1,35 @@
+{
+  "project": "keyboard-matrix",
+  "stages": {
+    "voice": {
+      "provider": "kokoro",
+      "cached": false,
+      "meta": {
+        "provider": "kokoro",
+        "model": "hexgrad/Kokoro-82M",
+        "voice": "af_heart",
+        "speed": 1.1,
+        "options": {
+          "voice": "af_heart",
+          "speed": 1.1
+        },
+        "createdAt": "2026-12-11T08:37:12.211Z"
+      },
+      "sha256": "98411e117d3ef8aa3934c07238a955ba2e255121759c1aa267b9a3d0ed74cabd",
+      "at": "2026-12-11T08:37:12.214Z"
+    },
+    "align": {
+      "stats": {
+        "words": 167,
+        "interpolated": 0,
+        "meanWhisperDrift": 0.053
+      },
+      "status": "ok",
+      "at": "2026-12-11T08:39:06.129Z"
+    },
+    "render-final": {
+      "file": "projects/keyboard-matrix/out/keyboard-matrix-final.mp4",
+      "at": "2026-12-11T08:51:42.707Z"
+    }
+  }
+}

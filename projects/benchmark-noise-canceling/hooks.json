@@ -1,0 +1,12 @@
+{
+  "criteria": ["curiosity", "specificity", "clarity", "accuracy", "visualizability"],
+  "hooks": [
+    { "id": "h1", "text": "Your headphones are secretly listening to the world, just so they can erase it.", "scores": { "curiosity": 5, "specificity": 4, "clarity": 4, "accuracy": 5, "visualizability": 5 }, "notes": "Paradox (listen to erase); true for ANC mics." },
+    { "id": "h2", "text": "Noise-canceling headphones don't block sound. They add more of it.", "scores": { "curiosity": 5, "specificity": 3, "clarity": 4, "accuracy": 4, "visualizability": 3 }, "notes": "Strong, but 'don't block' ignores passive isolation." },
+    { "id": "h3", "text": "To make silence, your headphones make a second sound.", "scores": { "curiosity": 4, "specificity": 3, "clarity": 4, "accuracy": 5, "visualizability": 4 }, "notes": "" },
+    { "id": "h4", "text": "There is a tiny microphone on your headphones, and it is listening right now.", "scores": { "curiosity": 4, "specificity": 4, "clarity": 5, "accuracy": 5, "visualizability": 4 }, "notes": "Slightly creepy tone." },
+    { "id": "h5", "text": "How do headphones delete an airplane engine?", "scores": { "curiosity": 4, "specificity": 4, "clarity": 5, "accuracy": 3, "visualizability": 4 }, "notes": "'Delete' overstates; partial reduction in reality." }
+  ],
+  "selected": "h1",
+  "reason": "Highest combined curiosity + accuracy; the 'listen to erase' paradox maps directly onto the mic → inversion → cancellation visual chain."
+}

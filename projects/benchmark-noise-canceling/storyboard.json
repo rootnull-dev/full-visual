@@ -1,0 +1,329 @@
+{
+  "version": 1,
+  "id": "benchmark-noise-canceling",
+  "title": "Motion benchmark — how noise-canceling headphones work",
+  "mode": "narrated",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "meta": {
+    "topic": "Active noise cancellation",
+    "audience": "curious general viewers",
+    "targetSeconds": 13,
+    "language": "en"
+  },
+  "narration": {
+    "audio": "narration.wav",
+    "words": "words.json"
+  },
+  "tailSec": 0.8,
+  "captions": {
+    "enabled": true,
+    "preset": "reference",
+    "keywords": [
+      12,
+      16,
+      23,
+      35
+    ],
+    "breaksBefore": [
+      8,
+      14,
+      17,
+      21,
+      28,
+      34
+    ]
+  },
+  "presenter": {
+    "enabled": true,
+    "character": "nova",
+    "side": "right",
+    "keys": [
+      {
+        "at": 0,
+        "pose": "wave",
+        "expression": "smile"
+      },
+      {
+        "at": "w3",
+        "pose": "point-side",
+        "expression": "skeptical"
+      },
+      {
+        "at": "w12",
+        "pose": "open-palm",
+        "expression": "excited"
+      },
+      {
+        "at": "w15",
+        "pose": "point-side",
+        "expression": "neutral"
+      },
+      {
+        "at": "w22",
+        "pose": "point-up",
+        "expression": "neutral"
+      },
+      {
+        "at": "w29",
+        "pose": "think",
+        "expression": "neutral"
+      },
+      {
+        "at": "w34",
+        "pose": "open-palm",
+        "expression": "smile"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "component": "Hook3D",
+      "events": [
+        {
+          "id": "noise-in",
+          "at": "w1",
+          "action": "noise rings arrive from both sides"
+        },
+        {
+          "id": "listening",
+          "at": "w4",
+          "action": "earcup mic LEDs pulse, 'mics listening' chip"
+        },
+        {
+          "id": "erase",
+          "at": "w12",
+          "action": "mint wipe erases the noise rings"
+        }
+      ],
+      "camera": [
+        {
+          "at": {
+            "scene": "start",
+            "offset": 0
+          },
+          "zoom": 1,
+          "x": 540,
+          "y": 940
+        },
+        {
+          "at": "w12",
+          "zoom": 1.07,
+          "x": 540,
+          "y": 920,
+          "ease": "inOut"
+        }
+      ],
+      "intent": "Hook: the paradox that headphones listen in order to erase",
+      "sees": "Procedural 3D headphones turning on an indigo grid while noise rings close in",
+      "changes": "Mic LEDs light on 'listening'; a wipe clears the noise on 'erase'",
+      "why": "A real object plus a visible paradox earns the next 10 seconds"
+    },
+    {
+      "id": "mic",
+      "from": "w14-0.25",
+      "component": "MicCutaway",
+      "transition": {
+        "type": "zoom-through",
+        "frames": 10
+      },
+      "events": [
+        {
+          "id": "mic",
+          "at": "w16",
+          "action": "outside mic glows, callout draws"
+        },
+        {
+          "id": "hears",
+          "at": "w17",
+          "action": "signal travels mic → DSP"
+        },
+        {
+          "id": "hum",
+          "at": "w19",
+          "action": "engine glows, hum waveform draws"
+        }
+      ],
+      "camera": [
+        {
+          "at": {
+            "scene": "start",
+            "offset": 0
+          },
+          "zoom": 1.05,
+          "x": 560,
+          "y": 900
+        },
+        {
+          "at": {
+            "scene": "end",
+            "offset": 0
+          },
+          "zoom": 1,
+          "x": 540,
+          "y": 920
+        }
+      ],
+      "intent": "Show where the listening happens",
+      "sees": "Hatched cross-section of an earcup on an ear, with a jet engine sending sound rings",
+      "changes": "Mic lights on 'microphone', packets flow on 'hears', engine hum emphasised on 'hum'",
+      "why": "A cutaway makes the hidden mic and chip concrete"
+    },
+    {
+      "id": "invert",
+      "from": "w21-0.25",
+      "component": "InvertScope",
+      "transition": {
+        "type": "push-left",
+        "frames": 10
+      },
+      "events": [
+        {
+          "id": "chip",
+          "at": "w22",
+          "action": "processor goes live, OUT channel draws a copy"
+        },
+        {
+          "id": "flips",
+          "at": "w23",
+          "action": "OUT channel polarity animates +1 → −1"
+        },
+        {
+          "id": "upside",
+          "at": "w26",
+          "action": "180° badge pops"
+        }
+      ],
+      "camera": [
+        {
+          "at": {
+            "scene": "start",
+            "offset": 0
+          },
+          "zoom": 1,
+          "x": 540,
+          "y": 920
+        },
+        {
+          "at": {
+            "scene": "end",
+            "offset": 0
+          },
+          "zoom": 1.05,
+          "x": 540,
+          "y": 900
+        }
+      ],
+      "intent": "Make the inversion literal",
+      "sees": "A processor window with two oscilloscope channels",
+      "changes": "The copy of the noise flips upside down exactly on 'flips'",
+      "why": "Seeing the same wave inverted is the core idea"
+    },
+    {
+      "id": "cancel",
+      "from": "w28-0.2",
+      "component": "CancelWaves",
+      "transition": {
+        "type": "blur",
+        "frames": 8
+      },
+      "events": [
+        {
+          "id": "two-waves",
+          "at": "w31",
+          "action": "noise and anti-noise slide onto the same line"
+        },
+        {
+          "id": "meet",
+          "at": "w33",
+          "action": "sum line appears"
+        },
+        {
+          "id": "cancel",
+          "at": "w35",
+          "action": "sum flattens, level meter drops"
+        },
+        {
+          "id": "quiet",
+          "at": "w36",
+          "action": "'noise canceled' chip"
+        }
+      ],
+      "intent": "Payoff: destructive interference",
+      "sees": "Orange noise wave and mint anti-noise wave merging into a white sum line beside a level meter",
+      "changes": "The sum flattens and the meter falls on 'cancel'",
+      "why": "Ends on the visible consequence, not a summary"
+    }
+  ],
+  "sfx": [
+    {
+      "at": 0,
+      "sound": "whoosh-soft",
+      "gainDb": -14
+    },
+    {
+      "at": "w1",
+      "sound": "hum-engine",
+      "gainDb": -24,
+      "until": "w35.end",
+      "fadeIn": 0.6,
+      "fadeOut": 0.5,
+      "loop": true,
+      "note": "noise bed; fades out as it cancels"
+    },
+    {
+      "at": "w4",
+      "sound": "tick",
+      "gainDb": -12
+    },
+    {
+      "at": "w12",
+      "sound": "swish",
+      "gainDb": -12
+    },
+    {
+      "at": "w14-0.35",
+      "sound": "whoosh",
+      "gainDb": -14
+    },
+    {
+      "at": "w16",
+      "sound": "click-soft",
+      "gainDb": -12
+    },
+    {
+      "at": "w17",
+      "sound": "data-blips",
+      "gainDb": -18
+    },
+    {
+      "at": "w21-0.3",
+      "sound": "swish",
+      "gainDb": -14
+    },
+    {
+      "at": "w23",
+      "sound": "pop",
+      "gainDb": -10
+    },
+    {
+      "at": "w28-0.25",
+      "sound": "whoosh-soft",
+      "gainDb": -14
+    },
+    {
+      "at": "w35",
+      "sound": "impact-reveal",
+      "gainDb": -14
+    },
+    {
+      "at": "w36",
+      "sound": "chime",
+      "gainDb": -14
+    }
+  ]
+}

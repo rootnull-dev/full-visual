@@ -1,0 +1,285 @@
+{
+ "captionChecks": [
+  {
+   "t": 1.2666666666666666,
+   "text": "Your headphones are secretly",
+   "contrast": 10.62,
+   "contextContrast": 4.0,
+   "glyphLum": 0.979,
+   "bgLum": 0.0086,
+   "touchesEdge": false
+  },
+  {
+   "t": 2.3,
+   "text": "listening to the world,",
+   "contrast": 10.62,
+   "contextContrast": 4.0,
+   "glyphLum": 0.97,
+   "bgLum": 0.0086,
+   "touchesEdge": false
+  },
+  {
+   "t": 3.6333333333333333,
+   "text": "just so they can erase",
+   "contrast": 9.76,
+   "contextContrast": 3.68,
+   "glyphLum": 0.962,
+   "bgLum": 0.0138,
+   "touchesEdge": false
+  },
+  {
+   "t": 4,
+   "text": "it.",
+   "contrast": 10.62,
+   "contextContrast": 4.0,
+   "glyphLum": 0.009,
+   "bgLum": 0.0086,
+   "touchesEdge": false
+  },
+  {
+   "t": 5.766666666666667,
+   "text": "Outside each earcup,",
+   "contrast": 10.89,
+   "contextContrast": 4.1,
+   "glyphLum": 0.972,
+   "bgLum": 0.0071,
+   "touchesEdge": false
+  },
+  {
+   "t": 7,
+   "text": "a tiny microphone",
+   "contrast": 10.16,
+   "contextContrast": 3.83,
+   "glyphLum": 0.991,
+   "bgLum": 0.0112,
+   "touchesEdge": false
+  },
+  {
+   "t": 8.366666666666667,
+   "text": "hears the engine's hum",
+   "contrast": 10.89,
+   "contextContrast": 4.1,
+   "glyphLum": 0.194,
+   "bgLum": 0.0071,
+   "touchesEdge": false
+  },
+  {
+   "t": 9.433333333333334,
+   "text": "before it reaches you.",
+   "contrast": 10.89,
+   "contextContrast": 4.1,
+   "glyphLum": 0.344,
+   "bgLum": 0.0071,
+   "touchesEdge": false
+  },
+  {
+   "t": 11.033333333333333,
+   "text": "A chip flips that wave",
+   "contrast": 10.56,
+   "contextContrast": 3.98,
+   "glyphLum": 0.984,
+   "bgLum": 0.0089,
+   "touchesEdge": false
+  },
+  {
+   "t": 11.733333333333333,
+   "text": "upside down,",
+   "contrast": 10.62,
+   "contextContrast": 4.0,
+   "glyphLum": 0.97,
+   "bgLum": 0.0086,
+   "touchesEdge": false
+  },
+  {
+   "t": 13,
+   "text": "and the speaker plays it",
+   "contrast": 10.62,
+   "contextContrast": 4.0,
+   "glyphLum": 0.194,
+   "bgLum": 0.0086,
+   "touchesEdge": false
+  },
+  {
+   "t": 13.3,
+   "text": "back.",
+   "contrast": 10.62,
+   "contextContrast": 4.0,
+   "glyphLum": 0.892,
+   "bgLum": 0.0086,
+   "touchesEdge": false
+  },
+  {
+   "t": 15.3,
+   "text": "When the two waves meet,",
+   "contrast": 10.27,
+   "contextContrast": 3.87,
+   "glyphLum": 0.961,
+   "bgLum": 0.0106,
+   "touchesEdge": false
+  },
+  {
+   "t": 16.5,
+   "text": "the peaks fill the valleys,",
+   "contrast": 10.27,
+   "contextContrast": 3.87,
+   "glyphLum": 0.971,
+   "bgLum": 0.0106,
+   "touchesEdge": false
+  },
+  {
+   "t": 17.633333333333333,
+   "text": "and they cancel out.",
+   "contrast": 10.27,
+   "contextContrast": 3.87,
+   "glyphLum": 0.982,
+   "bgLum": 0.0106,
+   "touchesEdge": false
+  },
+  {
+   "t": 19.233333333333334,
+   "text": "A second microphone",
+   "contrast": 10.89,
+   "contextContrast": 4.1,
+   "glyphLum": 0.988,
+   "bgLum": 0.0071,
+   "touchesEdge": false
+  },
+  {
+   "t": 20.3,
+   "text": "inside the cup",
+   "contrast": 10.73,
+   "contextContrast": 4.04,
+   "glyphLum": 0.987,
+   "bgLum": 0.008,
+   "touchesEdge": false
+  },
+  {
+   "t": 21.1,
+   "text": "hears what's left,",
+   "contrast": 10.89,
+   "contextContrast": 4.1,
+   "glyphLum": 0.596,
+   "bgLum": 0.0071,
+   "touchesEdge": false
+  },
+  {
+   "t": 22.466666666666665,
+   "text": "so the chip can correct",
+   "contrast": 10.5,
+   "contextContrast": 3.95,
+   "glyphLum": 0.968,
+   "bgLum": 0.0093,
+   "touchesEdge": false
+  },
+  {
+   "t": 22.833333333333332,
+   "text": "itself.",
+   "contrast": 10.89,
+   "contextContrast": 4.1,
+   "glyphLum": 0.008,
+   "bgLum": 0.0071,
+   "touchesEdge": false
+  },
+  {
+   "t": 24.8,
+   "text": "This works best on",
+   "contrast": 10.47,
+   "contextContrast": 3.94,
+   "glyphLum": 0.201,
+   "bgLum": 0.0095,
+   "touchesEdge": false
+  },
+  {
+   "t": 25.833333333333332,
+   "text": "steady, low sounds,",
+   "contrast": 10.27,
+   "contextContrast": 3.87,
+   "glyphLum": 0.989,
+   "bgLum": 0.0106,
+   "touchesEdge": false
+  },
+  {
+   "t": 27.733333333333334,
+   "text": "like engines and train rumble.",
+   "contrast": 10.41,
+   "contextContrast": 3.92,
+   "glyphLum": 0.97,
+   "bgLum": 0.0098,
+   "touchesEdge": false
+  },
+  {
+   "t": 29.466666666666665,
+   "text": "High-pitched noise has",
+   "contrast": 9.04,
+   "contextContrast": 3.41,
+   "glyphLum": 0.191,
+   "bgLum": 0.0188,
+   "touchesEdge": false
+  },
+  {
+   "t": 30.366666666666667,
+   "text": "waves too short",
+   "contrast": 9.04,
+   "contextContrast": 3.41,
+   "glyphLum": 0.954,
+   "bgLum": 0.0188,
+   "touchesEdge": false
+  },
+  {
+   "t": 31.166666666666668,
+   "text": "to cancel reliably,",
+   "contrast": 9.04,
+   "contextContrast": 3.41,
+   "glyphLum": 0.976,
+   "bgLum": 0.0188,
+   "touchesEdge": false
+  },
+  {
+   "t": 32.333333333333336,
+   "text": "so the soft",
+   "contrast": 9.04,
+   "contextContrast": 3.41,
+   "glyphLum": 0.735,
+   "bgLum": 0.0188,
+   "touchesEdge": false
+  },
+  {
+   "t": 33.666666666666664,
+   "text": "padding blocks those instead.",
+   "contrast": 9.04,
+   "contextContrast": 3.41,
+   "glyphLum": 0.996,
+   "bgLum": 0.0188,
+   "touchesEdge": false
+  },
+  {
+   "t": 35.666666666666664,
+   "text": "Active for the lows,",
+   "contrast": 10.62,
+   "contextContrast": 4.0,
+   "glyphLum": 0.935,
+   "bgLum": 0.0086,
+   "touchesEdge": false
+  },
+  {
+   "t": 36.666666666666664,
+   "text": "padding for the highs,",
+   "contrast": 10.62,
+   "contextContrast": 4.0,
+   "glyphLum": 0.97,
+   "bgLum": 0.0086,
+   "touchesEdge": false
+  },
+  {
+   "t": 37.766666666666666,
+   "text": "and the hum is gone.",
+   "contrast": 9.54,
+   "contextContrast": 3.59,
+   "glyphLum": 0.97,
+   "bgLum": 0.0152,
+   "touchesEdge": false
+  }
+ ],
+ "flatFrames": [],
+ "edgeClipping": []
+}

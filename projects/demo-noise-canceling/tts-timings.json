@@ -1,0 +1,921 @@
+{
+ "engine": "kokoro",
+ "model": "hexgrad/Kokoro-82M",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lang": "a",
+ "sampleRate": 24000,
+ "duration": 38.425,
+ "tokens": [
+  {
+   "text": "Your",
+   "whitespace": " ",
+   "start": 0.25,
+   "end": 0.375,
+   "paragraph": 0
+  },
+  {
+   "text": "headphones",
+   "whitespace": " ",
+   "start": 0.375,
+   "end": 0.925,
+   "paragraph": 0
+  },
+  {
+   "text": "are",
+   "whitespace": " ",
+   "start": 0.925,
+   "end": 1.062,
+   "paragraph": 0
+  },
+  {
+   "text": "secretly",
+   "whitespace": " ",
+   "start": 1.062,
+   "end": 1.525,
+   "paragraph": 0
+  },
+  {
+   "text": "listening",
+   "whitespace": " ",
+   "start": 1.525,
+   "end": 1.925,
+   "paragraph": 0
+  },
+  {
+   "text": "to",
+   "whitespace": " ",
+   "start": 1.925,
+   "end": 2.013,
+   "paragraph": 0
+  },
+  {
+   "text": "the",
+   "whitespace": " ",
+   "start": 2.013,
+   "end": 2.1,
+   "paragraph": 0
+  },
+  {
+   "text": "world",
+   "whitespace": "",
+   "start": 2.1,
+   "end": 2.65,
+   "paragraph": 0
+  },
+  {
+   "text": ",",
+   "whitespace": " ",
+   "start": 2.65,
+   "end": 2.775,
+   "paragraph": 0
+  },
+  {
+   "text": "just",
+   "whitespace": " ",
+   "start": 2.775,
+   "end": 3.0,
+   "paragraph": 0
+  },
+  {
+   "text": "so",
+   "whitespace": " ",
+   "start": 3.0,
+   "end": 3.163,
+   "paragraph": 0
+  },
+  {
+   "text": "they",
+   "whitespace": " ",
+   "start": 3.163,
+   "end": 3.3,
+   "paragraph": 0
+  },
+  {
+   "text": "can",
+   "whitespace": " ",
+   "start": 3.3,
+   "end": 3.425,
+   "paragraph": 0
+  },
+  {
+   "text": "erase",
+   "whitespace": " ",
+   "start": 3.425,
+   "end": 3.812,
+   "paragraph": 0
+  },
+  {
+   "text": "it",
+   "whitespace": "",
+   "start": 3.812,
+   "end": 4.2,
+   "paragraph": 0
+  },
+  {
+   "text": ".",
+   "whitespace": "",
+   "start": 4.2,
+   "end": 4.325,
+   "paragraph": 0
+  },
+  {
+   "text": "Outside",
+   "whitespace": " ",
+   "start": 4.87,
+   "end": 5.345,
+   "paragraph": 1
+  },
+  {
+   "text": "each",
+   "whitespace": " ",
+   "start": 5.345,
+   "end": 5.57,
+   "paragraph": 1
+  },
+  {
+   "text": "earcup",
+   "whitespace": "",
+   "start": 5.57,
+   "end": 6.17,
+   "paragraph": 1
+  },
+  {
+   "text": ",",
+   "whitespace": " ",
+   "start": 6.17,
+   "end": 6.27,
+   "paragraph": 1
+  },
+  {
+   "text": "a",
+   "whitespace": " ",
+   "start": 6.27,
+   "end": 6.382,
+   "paragraph": 1
+  },
+  {
+   "text": "tiny",
+   "whitespace": " ",
+   "start": 6.382,
+   "end": 6.795,
+   "paragraph": 1
+  },
+  {
+   "text": "microphone",
+   "whitespace": " ",
+   "start": 6.795,
+   "end": 7.395,
+   "paragraph": 1
+  },
+  {
+   "text": "hears",
+   "whitespace": " ",
+   "start": 7.395,
+   "end": 7.607,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "whitespace": " ",
+   "start": 7.607,
+   "end": 7.72,
+   "paragraph": 1
+  },
+  {
+   "text": "engine's",
+   "whitespace": " ",
+   "start": 7.72,
+   "end": 8.182,
+   "paragraph": 1
+  },
+  {
+   "text": "hum",
+   "whitespace": " ",
+   "start": 8.182,
+   "end": 8.47,
+   "paragraph": 1
+  },
+  {
+   "text": "before",
+   "whitespace": " ",
+   "start": 8.47,
+   "end": 8.758,
+   "paragraph": 1
+  },
+  {
+   "text": "it",
+   "whitespace": " ",
+   "start": 8.758,
+   "end": 8.845,
+   "paragraph": 1
+  },
+  {
+   "text": "reaches",
+   "whitespace": " ",
+   "start": 8.845,
+   "end": 9.22,
+   "paragraph": 1
+  },
+  {
+   "text": "you",
+   "whitespace": "",
+   "start": 9.22,
+   "end": 9.745,
+   "paragraph": 1
+  },
+  {
+   "text": ".",
+   "whitespace": " ",
+   "start": 9.745,
+   "end": 9.932,
+   "paragraph": 1
+  },
+  {
+   "text": "A",
+   "whitespace": " ",
+   "start": 9.932,
+   "end": 10.057,
+   "paragraph": 1
+  },
+  {
+   "text": "chip",
+   "whitespace": " ",
+   "start": 10.057,
+   "end": 10.332,
+   "paragraph": 1
+  },
+  {
+   "text": "flips",
+   "whitespace": " ",
+   "start": 10.332,
+   "end": 10.67,
+   "paragraph": 1
+  },
+  {
+   "text": "that",
+   "whitespace": " ",
+   "start": 10.67,
+   "end": 10.845,
+   "paragraph": 1
+  },
+  {
+   "text": "wave",
+   "whitespace": " ",
+   "start": 10.845,
+   "end": 11.133,
+   "paragraph": 1
+  },
+  {
+   "text": "upside",
+   "whitespace": " ",
+   "start": 11.133,
+   "end": 11.545,
+   "paragraph": 1
+  },
+  {
+   "text": "down",
+   "whitespace": "",
+   "start": 11.545,
+   "end": 12.07,
+   "paragraph": 1
+  },
+  {
+   "text": ",",
+   "whitespace": " ",
+   "start": 12.07,
+   "end": 12.145,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "whitespace": " ",
+   "start": 12.145,
+   "end": 12.258,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "whitespace": " ",
+   "start": 12.258,
+   "end": 12.345,
+   "paragraph": 1
+  },
+  {
+   "text": "speaker",
+   "whitespace": " ",
+   "start": 12.345,
+   "end": 12.745,
+   "paragraph": 1
+  },
+  {
+   "text": "plays",
+   "whitespace": " ",
+   "start": 12.745,
+   "end": 13.032,
+   "paragraph": 1
+  },
+  {
+   "text": "it",
+   "whitespace": " ",
+   "start": 13.032,
+   "end": 13.107,
+   "paragraph": 1
+  },
+  {
+   "text": "back",
+   "whitespace": "",
+   "start": 13.107,
+   "end": 13.645,
+   "paragraph": 1
+  },
+  {
+   "text": ".",
+   "whitespace": "",
+   "start": 13.645,
+   "end": 13.795,
+   "paragraph": 1
+  },
+  {
+   "text": "When",
+   "whitespace": " ",
+   "start": 14.34,
+   "end": 14.453,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "whitespace": " ",
+   "start": 14.453,
+   "end": 14.54,
+   "paragraph": 2
+  },
+  {
+   "text": "two",
+   "whitespace": " ",
+   "start": 14.54,
+   "end": 14.74,
+   "paragraph": 2
+  },
+  {
+   "text": "waves",
+   "whitespace": " ",
+   "start": 14.74,
+   "end": 15.115,
+   "paragraph": 2
+  },
+  {
+   "text": "meet",
+   "whitespace": "",
+   "start": 15.115,
+   "end": 15.515,
+   "paragraph": 2
+  },
+  {
+   "text": ",",
+   "whitespace": " ",
+   "start": 15.515,
+   "end": 15.59,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "whitespace": " ",
+   "start": 15.59,
+   "end": 15.69,
+   "paragraph": 2
+  },
+  {
+   "text": "peaks",
+   "whitespace": " ",
+   "start": 15.69,
+   "end": 15.99,
+   "paragraph": 2
+  },
+  {
+   "text": "fill",
+   "whitespace": " ",
+   "start": 15.99,
+   "end": 16.203,
+   "paragraph": 2
+  },
+  {
+   "text": "the",
+   "whitespace": " ",
+   "start": 16.203,
+   "end": 16.29,
+   "paragraph": 2
+  },
+  {
+   "text": "valleys",
+   "whitespace": "",
+   "start": 16.29,
+   "end": 16.74,
+   "paragraph": 2
+  },
+  {
+   "text": ",",
+   "whitespace": " ",
+   "start": 16.74,
+   "end": 16.79,
+   "paragraph": 2
+  },
+  {
+   "text": "and",
+   "whitespace": " ",
+   "start": 16.79,
+   "end": 16.902,
+   "paragraph": 2
+  },
+  {
+   "text": "they",
+   "whitespace": " ",
+   "start": 16.902,
+   "end": 17.04,
+   "paragraph": 2
+  },
+  {
+   "text": "cancel",
+   "whitespace": " ",
+   "start": 17.04,
+   "end": 17.44,
+   "paragraph": 2
+  },
+  {
+   "text": "out",
+   "whitespace": "",
+   "start": 17.44,
+   "end": 17.915,
+   "paragraph": 2
+  },
+  {
+   "text": ".",
+   "whitespace": "",
+   "start": 17.915,
+   "end": 18.065,
+   "paragraph": 2
+  },
+  {
+   "text": "A",
+   "whitespace": " ",
+   "start": 18.635,
+   "end": 18.722,
+   "paragraph": 3
+  },
+  {
+   "text": "second",
+   "whitespace": " ",
+   "start": 18.722,
+   "end": 19.047,
+   "paragraph": 3
+  },
+  {
+   "text": "microphone",
+   "whitespace": " ",
+   "start": 19.047,
+   "end": 19.61,
+   "paragraph": 3
+  },
+  {
+   "text": "inside",
+   "whitespace": " ",
+   "start": 19.61,
+   "end": 19.997,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "whitespace": " ",
+   "start": 19.997,
+   "end": 20.085,
+   "paragraph": 3
+  },
+  {
+   "text": "cup",
+   "whitespace": " ",
+   "start": 20.085,
+   "end": 20.397,
+   "paragraph": 3
+  },
+  {
+   "text": "hears",
+   "whitespace": " ",
+   "start": 20.397,
+   "end": 20.672,
+   "paragraph": 3
+  },
+  {
+   "text": "what's",
+   "whitespace": " ",
+   "start": 20.672,
+   "end": 20.885,
+   "paragraph": 3
+  },
+  {
+   "text": "left",
+   "whitespace": "",
+   "start": 20.885,
+   "end": 21.485,
+   "paragraph": 3
+  },
+  {
+   "text": ",",
+   "whitespace": " ",
+   "start": 21.485,
+   "end": 21.585,
+   "paragraph": 3
+  },
+  {
+   "text": "so",
+   "whitespace": " ",
+   "start": 21.585,
+   "end": 21.697,
+   "paragraph": 3
+  },
+  {
+   "text": "the",
+   "whitespace": " ",
+   "start": 21.697,
+   "end": 21.822,
+   "paragraph": 3
+  },
+  {
+   "text": "chip",
+   "whitespace": " ",
+   "start": 21.822,
+   "end": 22.085,
+   "paragraph": 3
+  },
+  {
+   "text": "can",
+   "whitespace": " ",
+   "start": 22.085,
+   "end": 22.26,
+   "paragraph": 3
+  },
+  {
+   "text": "correct",
+   "whitespace": " ",
+   "start": 22.26,
+   "end": 22.622,
+   "paragraph": 3
+  },
+  {
+   "text": "itself",
+   "whitespace": "",
+   "start": 22.622,
+   "end": 23.31,
+   "paragraph": 3
+  },
+  {
+   "text": ".",
+   "whitespace": "",
+   "start": 23.31,
+   "end": 23.435,
+   "paragraph": 3
+  },
+  {
+   "text": "This",
+   "whitespace": " ",
+   "start": 23.98,
+   "end": 24.155,
+   "paragraph": 4
+  },
+  {
+   "text": "works",
+   "whitespace": " ",
+   "start": 24.155,
+   "end": 24.43,
+   "paragraph": 4
+  },
+  {
+   "text": "best",
+   "whitespace": " ",
+   "start": 24.43,
+   "end": 24.692,
+   "paragraph": 4
+  },
+  {
+   "text": "on",
+   "whitespace": " ",
+   "start": 24.692,
+   "end": 24.892,
+   "paragraph": 4
+  },
+  {
+   "text": "steady",
+   "whitespace": "",
+   "start": 24.892,
+   "end": 25.355,
+   "paragraph": 4
+  },
+  {
+   "text": ",",
+   "whitespace": " ",
+   "start": 25.355,
+   "end": 25.43,
+   "paragraph": 4
+  },
+  {
+   "text": "low",
+   "whitespace": " ",
+   "start": 25.43,
+   "end": 25.642,
+   "paragraph": 4
+  },
+  {
+   "text": "sounds",
+   "whitespace": "",
+   "start": 25.642,
+   "end": 26.255,
+   "paragraph": 4
+  },
+  {
+   "text": ",",
+   "whitespace": " ",
+   "start": 26.255,
+   "end": 26.355,
+   "paragraph": 4
+  },
+  {
+   "text": "like",
+   "whitespace": " ",
+   "start": 26.355,
+   "end": 26.58,
+   "paragraph": 4
+  },
+  {
+   "text": "engines",
+   "whitespace": " ",
+   "start": 26.58,
+   "end": 27.08,
+   "paragraph": 4
+  },
+  {
+   "text": "and",
+   "whitespace": " ",
+   "start": 27.08,
+   "end": 27.205,
+   "paragraph": 4
+  },
+  {
+   "text": "train",
+   "whitespace": " ",
+   "start": 27.205,
+   "end": 27.53,
+   "paragraph": 4
+  },
+  {
+   "text": "rumble",
+   "whitespace": "",
+   "start": 27.53,
+   "end": 28.305,
+   "paragraph": 4
+  },
+  {
+   "text": ".",
+   "whitespace": " ",
+   "start": 28.305,
+   "end": 28.467,
+   "paragraph": 4
+  },
+  {
+   "text": "High-pitched",
+   "whitespace": " ",
+   "start": 28.467,
+   "end": 28.98,
+   "paragraph": 4
+  },
+  {
+   "text": "noise",
+   "whitespace": " ",
+   "start": 28.98,
+   "end": 29.355,
+   "paragraph": 4
+  },
+  {
+   "text": "has",
+   "whitespace": " ",
+   "start": 29.355,
+   "end": 29.555,
+   "paragraph": 4
+  },
+  {
+   "text": "waves",
+   "whitespace": " ",
+   "start": 29.555,
+   "end": 29.942,
+   "paragraph": 4
+  },
+  {
+   "text": "too",
+   "whitespace": " ",
+   "start": 29.942,
+   "end": 30.192,
+   "paragraph": 4
+  },
+  {
+   "text": "short",
+   "whitespace": " ",
+   "start": 30.192,
+   "end": 30.455,
+   "paragraph": 4
+  },
+  {
+   "text": "to",
+   "whitespace": " ",
+   "start": 30.455,
+   "end": 30.555,
+   "paragraph": 4
+  },
+  {
+   "text": "cancel",
+   "whitespace": " ",
+   "start": 30.555,
+   "end": 30.955,
+   "paragraph": 4
+  },
+  {
+   "text": "reliably",
+   "whitespace": "",
+   "start": 30.955,
+   "end": 31.805,
+   "paragraph": 4
+  },
+  {
+   "text": ",",
+   "whitespace": " ",
+   "start": 31.805,
+   "end": 31.905,
+   "paragraph": 4
+  },
+  {
+   "text": "so",
+   "whitespace": " ",
+   "start": 31.905,
+   "end": 32.017,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "whitespace": " ",
+   "start": 32.017,
+   "end": 32.117,
+   "paragraph": 4
+  },
+  {
+   "text": "soft",
+   "whitespace": " ",
+   "start": 32.117,
+   "end": 32.505,
+   "paragraph": 4
+  },
+  {
+   "text": "padding",
+   "whitespace": " ",
+   "start": 32.505,
+   "end": 32.855,
+   "paragraph": 4
+  },
+  {
+   "text": "blocks",
+   "whitespace": " ",
+   "start": 32.855,
+   "end": 33.205,
+   "paragraph": 4
+  },
+  {
+   "text": "those",
+   "whitespace": " ",
+   "start": 33.205,
+   "end": 33.48,
+   "paragraph": 4
+  },
+  {
+   "text": "instead",
+   "whitespace": "",
+   "start": 33.48,
+   "end": 34.18,
+   "paragraph": 4
+  },
+  {
+   "text": ".",
+   "whitespace": "",
+   "start": 34.18,
+   "end": 34.33,
+   "paragraph": 4
+  },
+  {
+   "text": "Active",
+   "whitespace": " ",
+   "start": 34.925,
+   "end": 35.25,
+   "paragraph": 5
+  },
+  {
+   "text": "for",
+   "whitespace": " ",
+   "start": 35.25,
+   "end": 35.362,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "whitespace": " ",
+   "start": 35.362,
+   "end": 35.45,
+   "paragraph": 5
+  },
+  {
+   "text": "lows",
+   "whitespace": "",
+   "start": 35.45,
+   "end": 35.825,
+   "paragraph": 5
+  },
+  {
+   "text": ",",
+   "whitespace": " ",
+   "start": 35.825,
+   "end": 35.9,
+   "paragraph": 5
+  },
+  {
+   "text": "padding",
+   "whitespace": " ",
+   "start": 35.9,
+   "end": 36.25,
+   "paragraph": 5
+  },
+  {
+   "text": "for",
+   "whitespace": " ",
+   "start": 36.25,
+   "end": 36.362,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "whitespace": " ",
+   "start": 36.362,
+   "end": 36.45,
+   "paragraph": 5
+  },
+  {
+   "text": "highs",
+   "whitespace": "",
+   "start": 36.45,
+   "end": 36.9,
+   "paragraph": 5
+  },
+  {
+   "text": ",",
+   "whitespace": " ",
+   "start": 36.9,
+   "end": 36.975,
+   "paragraph": 5
+  },
+  {
+   "text": "and",
+   "whitespace": " ",
+   "start": 36.975,
+   "end": 37.087,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "whitespace": " ",
+   "start": 37.087,
+   "end": 37.175,
+   "paragraph": 5
+  },
+  {
+   "text": "hum",
+   "whitespace": " ",
+   "start": 37.175,
+   "end": 37.425,
+   "paragraph": 5
+  },
+  {
+   "text": "is",
+   "whitespace": " ",
+   "start": 37.425,
+   "end": 37.575,
+   "paragraph": 5
+  },
+  {
+   "text": "gone",
+   "whitespace": "",
+   "start": 37.575,
+   "end": 38.175,
+   "paragraph": 5
+  },
+  {
+   "text": ".",
+   "whitespace": "",
+   "start": 38.175,
+   "end": 38.325,
+   "paragraph": 5
+  }
+ ]
+}

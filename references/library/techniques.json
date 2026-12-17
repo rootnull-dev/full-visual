@@ -1,0 +1,3567 @@
+{
+  "generatedAt": "2026-12-17T07:18:36.907Z",
+  "count": 132,
+  "techniques": [
+    {
+      "id": "keyword-box-handles",
+      "name": "Keyword selection box with handles",
+      "category": "caption",
+      "description": "Key word in each phrase gets a dark filled rectangle with a light blue stroke and two round handles at top-left and bottom-right.",
+      "howItWorks": "Handles appear first, edges draw between them, then the box holds while the chunk is on screen; quoted words keep their quotation marks inside the box.",
+      "whenToUse": "Every narration-driven explainer; mark only the nouns/verbs that carry the claim.",
+      "status": "have",
+      "existing": [
+        "CaptionTrack (keywordStyle box)",
+        "REFERENCE_PRESET",
+        "presets.ts",
+        "src/components/captions/CaptionTrack.tsx",
+        "CaptionTrack keyword style 'box' (handles -> edges grow)",
+        "CaptionTrack",
+        "CaptionTrack (box style with handles)"
+      ],
+      "plan": "Use CaptionTrack top-band preset with box keyword style; pick 1-2 keywords per page (nouns and numbers).",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            4,
+            42
+          ]
+        },
+        {
+          "slug": "ig-dez-ddqmwfe",
+          "title": "How a phone keyboard secretly resizes its invisible touch targets",
+          "times": [
+            4,
+            12.4,
+            63.3
+          ]
+        },
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            8.5,
+            17.8,
+            29
+          ]
+        },
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            3.9,
+            18.2
+          ]
+        },
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            3,
+            19
+          ]
+        },
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            7,
+            61,
+            38
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cta-ui-mock",
+      "name": "Acted-out CTA inside a UI mock",
+      "category": "story",
+      "description": "The follow/share request is performed: a finger taps Follow on a profile, opens a share sheet, picks a contact, and a DM shows the reel being shared.",
+      "howItWorks": "Sequential UI states synced to the CTA words; the shared thumbnail reuses the video's signature visual (gold zones).",
+      "whenToUse": "End card; turns a generic ask into a mini-story and a joke callback.",
+      "status": "partial",
+      "existing": [
+        "AppWindow",
+        "BrandHandle",
+        "src/components/overlays/BrandHandle.tsx",
+        "typed"
+      ],
+      "plan": "`CommentSheet` original UI (no platform logos): header, empty-state text, emoji row, input with typed() text, send button pulse, posted row pop.",
+      "refs": [
+        {
+          "slug": "ig-dez-ddqmwfe",
+          "title": "How a phone keyboard secretly resizes its invisible touch targets",
+          "times": [
+            74.9,
+            75.433,
+            76
+          ]
+        },
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            61.6
+          ]
+        },
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            115,
+            117
+          ]
+        },
+        {
+          "slug": "ig-dgiucn-mfpg",
+          "title": "How one free GitHub repo lets an AI assistant read any website (repo-launch explainer)",
+          "times": [
+            52,
+            53
+          ]
+        },
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            90.6,
+            91.6
+          ]
+        },
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            84,
+            87
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dolly-in-macro",
+      "name": "Dolly in to macro",
+      "category": "camera",
+      "description": "Continuous push from the wide table shot to a macro of one part.",
+      "howItWorks": "Scale + translate toward a target point over ~0.3 s with motion blur, landing on a shallow depth-of-field macro; blurred far keys sell scale.",
+      "whenToUse": "Hook frames and when moving from overview to the single element the next sentence is about.",
+      "status": "have",
+      "existing": [
+        "src/animation/Camera3D.tsx (World3D, cam3Preset, Block3D)",
+        "src/animation/Camera3D.tsx",
+        "Camera",
+        "SceneTransition zoom-through",
+        "Keyboard3D",
+        "Camera (2D zoom)",
+        "Keyboard3D/Headphones3D three scene pattern"
+      ],
+      "plan": "Add a low-angle keycap scene in @remotion/three (rounded boxes on an emissive plane, perspective camera with blur via postprocessing or layered CSS blur) and a Camera 'dive' preset: 9-frame scale 1 -> 3.5 with directional blur.",
+      "refs": [
+        {
+          "slug": "drone-vide",
+          "title": "How a drone is built from nothing, one fix at a time",
+          "times": [
+            16.4,
+            24.9
+          ]
+        },
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            16.2,
+            67.3
+          ]
+        },
+        {
+          "slug": "ig-dez-ddqmwfe",
+          "title": "How a phone keyboard secretly resizes its invisible touch targets",
+          "times": [
+            0,
+            14.867,
+            27.6
+          ]
+        },
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            28,
+            29,
+            52
+          ]
+        }
+      ],
+      "usage": "<World3D keys={cam3Preset('dolly-in', from, 30, { focus })}>"
+    },
+    {
+      "id": "inline-emoji-caption",
+      "name": "Inline icon before a caption keyword",
+      "category": "caption",
+      "description": "A small colour icon sits immediately before some boxed keywords (phone, lightning, glove, droplet, rain cloud, splash).",
+      "howItWorks": "Icon inserted into the caption line at the word's timestamp, same height as cap-height.",
+      "whenToUse": "Concrete nouns where an icon speeds recognition; sparingly (6 times in 85 s).",
+      "status": "partial",
+      "existing": [
+        "CaptionTrack"
+      ],
+      "plan": "Add optional `emoji` per keyword id in CaptionTrack, rendered with a bundled open-licence emoji set (e.g. Twemoji CC-BY 4.0 with attribution) as inline SVG so renders are deterministic.",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            0.3,
+            15.3,
+            61.74
+          ]
+        },
+        {
+          "slug": "ig-dez-ddqmwfe",
+          "title": "How a phone keyboard secretly resizes its invisible touch targets",
+          "times": [
+            2.9,
+            59
+          ]
+        },
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            29,
+            31,
+            77
+          ]
+        },
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            38,
+            65
+          ]
+        }
+      ]
+    },
+    {
+      "id": "count-up-number",
+      "name": "Count-up number",
+      "category": "data-viz",
+      "description": "Big number counts up with a unit line.",
+      "howItWorks": "Thousands-separated mono digits roll over 0.5-0.7 s with ease-out, landing on the spoken number.",
+      "whenToUse": "Any stated quantity; especially big totals.",
+      "status": "have",
+      "existing": [
+        "countUp",
+        "CountUp",
+        "countUp helper",
+        "LevelMeter"
+      ],
+      "plan": "Use countUp with tabular mono font; add a small <StatChip label value unit> wrapper for the dark pill style.",
+      "refs": [
+        {
+          "slug": "drone-vide",
+          "title": "How a drone is built from nothing, one fix at a time",
+          "times": [
+            81
+          ]
+        },
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            3.4,
+            95.6,
+            97.3
+          ]
+        },
+        {
+          "slug": "ig-dgiucn-mfpg",
+          "title": "How one free GitHub repo lets an AI assistant read any website (repo-launch explainer)",
+          "times": [
+            5,
+            6
+          ]
+        },
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            19.2,
+            62.1,
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "id": "myth-flip",
+      "name": "Pressure myth flipped to charge",
+      "category": "story",
+      "description": "Opens with the intuitive idea (pressure) disproved visually by the pen, then states the real cause; closes by rephrasing the same idea more sharply.",
+      "howItWorks": "Announced with a 'twist' keyword box, then formula collapse + camera travel to the bad corner + presenter facepalm.",
+      "whenToUse": "Explainers about invisible assistance or hidden systems.",
+      "status": "have",
+      "existing": [
+        "fv-scriptwriting skill",
+        "CaptionTrack",
+        "PresenterTrack"
+      ],
+      "plan": "`NewspaperProp` SVG with crumple via SVG displacement (feTurbulence + feDisplacementMap scale animated to 0) and slight rotation settle.",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            8.32,
+            72.8
+          ]
+        },
+        {
+          "slug": "ig-dez-ddqmwfe",
+          "title": "How a phone keyboard secretly resizes its invisible touch targets",
+          "times": [
+            68.7
+          ]
+        },
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            107,
+            113
+          ]
+        },
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            84.8,
+            86
+          ]
+        }
+      ]
+    },
+    {
+      "id": "presenter-corner-react",
+      "name": "Presenter reacts / acts out the keyword",
+      "category": "character",
+      "description": "A cartoon presenter anchored bottom-centre acts out the narration's key word: covers eyes on invisibility, hands on head at a surprising number, stop palm on a negation, typing fingers while typing is described, points up at labels.",
+      "howItWorks": "Pose swaps on word times; poses are mostly held with small idle motion; the presenter never covers the main subject (subject is composed in the middle band).",
+      "whenToUse": "Long single-topic explainers where the diagram is abstract and needs an emotional read.",
+      "status": "partial",
+      "existing": [
+        "SpritePresenter",
+        "PresenterTrack",
+        "Presenter",
+        "Presenter (poses idle/wave/point-up/shrug/open-palm/think/hold-card)"
+      ],
+      "plan": "Extend PresenterTrack with a semantic gesture vocabulary (point-up, shrug, count-N, shock, facepalm, shade-eyes, stop, wave, cover-eyes) mapped from script beat tags; default layout bottom-centre with a protect-rect so captions and overlays avoid it; keep presenter off during the first-beat hook.",
+      "refs": [
+        {
+          "slug": "ig-dez-ddqmwfe",
+          "title": "How a phone keyboard secretly resizes its invisible touch targets",
+          "times": [
+            14,
+            27,
+            55,
+            43.5
+          ]
+        },
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            4.9,
+            17,
+            58.7,
+            90
+          ]
+        },
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            20,
+            69,
+            73,
+            83
+          ]
+        }
+      ]
+    },
+    {
+      "id": "presenter-prop",
+      "name": "Presenter holds a prop that literalises the idea",
+      "category": "character",
+      "description": "Presenter stays bottom-centre/right, entering at the metaphor start; switches poses on key words: points up toward labels, holds a component prop, a stopwatch for 'slow', hand to forehead for strain, palm-stop for negation, crossed arms for 'zero', thumbs up for payoff, points at viewer for CTA.",
+      "howItWorks": "Pose/prop swaps aligned to keyword onsets (e.g. pizza prop 0.1 s before 'pizza'); reaction poses on numbers (hands on head at billions, cheeks at 46%, fist pump at 0%, facepalm at the twist).",
+      "whenToUse": "Long explainers needing emotional punctuation and a human anchor while the main visual is abstract.",
+      "status": "partial",
+      "existing": [
+        "src/components/characters/SpritePresenter.tsx",
+        "src/components/characters/PresenterTrack.tsx",
+        "src/components/characters/Presenter.tsx",
+        "Presenter",
+        "SpritePresenter",
+        "PresenterTrack",
+        "Presenter (hold-card)"
+      ],
+      "plan": "Extend PresenterTrack cues with `prop` (SVG prop components drawn in-house: stopwatch with countUp digits, slice, die, receipt that lengthens) and reaction poses keyed to word ids; keep our own character design.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            23.6,
+            38.1,
+            47.6
+          ]
+        },
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            10,
+            24.6,
+            30,
+            71,
+            45
+          ]
+        },
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            22,
+            65
+          ]
+        }
+      ]
+    },
+    {
+      "id": "x-ray-cutaway",
+      "name": "X-ray cutaway",
+      "category": "cutaway",
+      "description": "The finger becomes a translucent outline filled with labelled ion spheres, then returns to skin.",
+      "howItWorks": "Opacity of the finger layer dips to ~25% over a few frames while an outline stays; key underneath is highlighted.",
+      "whenToUse": "Explaining a hidden material property (composition, conductivity).",
+      "status": "have",
+      "existing": [
+        "src/components/diagrams/CutawayReveal.tsx",
+        "MagnifierLens inside=",
+        "SwitchCutaway (cutaway idea)",
+        "SwitchCutaway",
+        "EarcupCutaway",
+        "Callout"
+      ],
+      "plan": "XRayFill wrapper: clipPath = object silhouette; inside, seeded spheres with radial gradients and labels; opacity cross-fade from solid fill.",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            31.2
+          ]
+        },
+        {
+          "slug": "ig-dez-ddqmwfe",
+          "title": "How a phone keyboard secretly resizes its invisible touch targets",
+          "times": [
+            63.6
+          ]
+        },
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            64.8,
+            68
+          ]
+        }
+      ],
+      "usage": "<CutawayReveal outer={…} inner={…} t mode='wipe'|'iris'|'window' />"
+    },
+    {
+      "id": "exploded-view-stack",
+      "name": "Exploded view stack",
+      "category": "exploded-view",
+      "description": "The keyboard tilts into perspective and a second slab separates beneath it, each labelled, then projection lines tie keys to their zones before the layers collapse back.",
+      "howItWorks": "Layers share an axis and spread with even gaps over ~0.2 s; translucent dark panels with thin edge highlights keep all layers readable; labels alternate left/right with small dot anchors. Re-used later with a glass logo layer floating above to show a software layer running on the hardware.",
+      "whenToUse": "Hook or summary of what a single object contains; shows 'many functions in one place' before explaining them.",
+      "status": "have",
+      "existing": [
+        "src/components/objects/ExplodedStack.tsx",
+        "src/components/three-dimensional/BlenderShot.tsx + tools/blender/fv_blender.py (photoreal: animation type 'explode', layered along the thin axis; callouts follow parts)",
+        "Callout",
+        "Camera",
+        "JetEngine",
+        "SwitchCutaway",
+        "stagger",
+        "EarcupCutaway"
+      ],
+      "plan": "New generic <ExplodedStack layers=[{label, sub, render}] spread={0..1}> in @remotion/three: N thin boxes on a shared Y axis, MeshPhysical glass material, spread driven by settle(); project each layer's anchor to screen and draw Callout leader labels in SVG. Original layer art drawn procedurally (PCB traces, chip boxes).",
+      "refs": [
+        {
+          "slug": "ig-dez-ddqmwfe",
+          "title": "How a phone keyboard secretly resizes its invisible touch targets",
+          "times": [
+            8,
+            10,
+            12.867,
+            13
+          ]
+        },
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            0.7,
+            1.1,
+            2.4
+          ]
+        },
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            0.6,
+            1,
+            54
+          ]
+        }
+      ],
+      "usage": "<ExplodedStack layers=[…] explode={p('split',30)} labels={p('labels',40)} focus={i} />"
+    },
+    {
+      "id": "ui-mockup-real",
+      "name": "Phone UI mockups",
+      "category": "interface",
+      "description": "Messaging app, suggestion bar, text field typing, key preview popups, a settings toggle.",
+      "howItWorks": "Vector recreations at native layout; text field types letter-by-letter on the spoken letters.",
+      "whenToUse": "Grounding the abstract mechanism in a daily action.",
+      "status": "have",
+      "existing": [
+        "AppWindow",
+        "TextEditor",
+        "typed"
+      ],
+      "plan": "Add generic `RepoCard`, `ReleaseCard`, `NotebookCell` skins to AppWindow with highlight ring prop; never copy third-party logos — use neutral placeholders.",
+      "refs": [
+        {
+          "slug": "ig-dez-ddqmwfe",
+          "title": "How a phone keyboard secretly resizes its invisible touch targets",
+          "times": [
+            18,
+            20,
+            67
+          ]
+        },
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            102.2,
+            104,
+            105
+          ]
+        },
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            38,
+            61
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cut-on-word",
+      "name": "Scene changes inside breath gaps",
+      "category": "pacing",
+      "description": "Major visual changes happen in the short silences between sentences, so each sentence owns one visual state.",
+      "howItWorks": "Keyword timestamps drive overlay entrances; some counters lead slightly (gauge at 75 % before 'three quarters').",
+      "whenToUse": "Default pacing rule for narration-led videos.",
+      "status": "have",
+      "existing": [
+        "timeline.ts",
+        "SceneTransition",
+        "CaptionTrack word timing",
+        "storyboard cue system",
+        "scene planner"
+      ],
+      "plan": "In storyboard timing, snap scene boundaries to the nearest inter-word gap > 0.12 s from transcript words; flag scenes whose change falls mid-word in QA.",
+      "refs": [
+        {
+          "slug": "ig-dez-ddqmwfe",
+          "title": "How a phone keyboard secretly resizes its invisible touch targets",
+          "times": [
+            12.85,
+            42.85,
+            61.25,
+            74.4
+          ]
+        },
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            9.2,
+            82,
+            34.6
+          ]
+        },
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            35.8,
+            62.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scatter-to-form",
+      "name": "Particles assemble into a form",
+      "category": "particles",
+      "description": "Elements of one shape fly apart and re-assemble as the next (logo into thumbnail cloud; clustered cloud into a diagonal road band).",
+      "howItWorks": "Instanced fragments with random rotation velocities move toward the camera and out of frame; the hero object is static on a ground ring; debris opacity drops over ~0.5 s.",
+      "whenToUse": "Opening brand/subject reveal, or swapping a data view for an analogy while signalling it is the same data.",
+      "status": "have",
+      "existing": [
+        "src/components/particles/ParticleForm.tsx (ParticleForm)",
+        "Stage dust (decorative only)",
+        "drift",
+        "stagger"
+      ],
+      "plan": "`AssembleParticles` (SVG or three Points): sample N target points from an original SVG silhouette path (getPointAtLength via @remotion/paths), start positions on a helix; position = mix(helix(t), target, EASE.inOut(p_i)) with per-particle delay; silhouette fades in at p>0.8.",
+      "refs": [
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            0.8,
+            25.333
+          ]
+        },
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            46.8,
+            47.5
+          ]
+        },
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            0
+          ]
+        }
+      ],
+      "usage": "<ParticleForm count from={{kind:'scatter'}} to={{kind:'grid'|'disc'|'points',…}} t={p('form',40)} />"
+    },
+    {
+      "id": "pull-back-reveal",
+      "name": "Pull back to the whole",
+      "category": "camera",
+      "description": "After a macro, the camera pulls back to the full object to show the result.",
+      "howItWorks": "Short eased scale-down, often hitting the word 'every'.",
+      "whenToUse": "Returning from a detail to its effect on the whole.",
+      "status": "have",
+      "existing": [
+        "src/animation/Camera3D.tsx (World3D, cam3Preset, Block3D)",
+        "tools/blender/fv_blender.py camera move 'pull-orbit' (Blender shots)",
+        "existing technique pull-back-reveal",
+        "Camera"
+      ],
+      "plan": "Camera zoom keyframes; pair with instanced grid that fills in as scale drops.",
+      "refs": [
+        {
+          "slug": "drone-vide",
+          "title": "How a drone is built from nothing, one fix at a time",
+          "times": [
+            78.1,
+            79.1
+          ]
+        },
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            27.6
+          ]
+        }
+      ],
+      "usage": "cam3Preset('pull-back', from, 25)"
+    },
+    {
+      "id": "scale-comparison",
+      "name": "Thumb vs key / old vs new device",
+      "category": "composition",
+      "description": "Huge thumb over tiny keys in the hook; first-generation handset beside a modern one in the history beat.",
+      "howItWorks": "Side-by-side or overlapping objects at true relative scale.",
+      "whenToUse": "Jumping from toy example to real-world size.",
+      "status": "partial",
+      "existing": [
+        "Camera",
+        "Stage dust"
+      ],
+      "plan": "Camera keyframe scale-out plus a dense deterministic particle layer (canvas or three Points) that fades in as zoom decreases.",
+      "refs": [
+        {
+          "slug": "ig-dez-ddqmwfe",
+          "title": "How a phone keyboard secretly resizes its invisible touch targets",
+          "times": [
+            2.9,
+            47.7
+          ]
+        },
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            45,
+            95.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transparent-surface-reveal",
+      "name": "Transparent casing reveal",
+      "category": "cutaway",
+      "description": "A part's lid or casing turns to glass to show the mechanism inside, then the camera pushes in.",
+      "howItWorks": "Cross-fade between a UI layer and a schematic layer registered to the same frame; optional blur on the UI as it fades.",
+      "whenToUse": "Showing what is under a familiar surface without a cut.",
+      "status": "have",
+      "existing": [
+        "src/components/diagrams/CutawayReveal.tsx",
+        "existing technique transparent-surface-reveal",
+        "SceneTransition (crossfade)"
+      ],
+      "plan": "LayerReveal wrapper: two registered children with opacity/blur keyed to a word cue; used inside a PhoneFrame.",
+      "refs": [
+        {
+          "slug": "drone-vide",
+          "title": "How a drone is built from nothing, one fix at a time",
+          "times": [
+            76.1,
+            16.6
+          ]
+        },
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            19.2,
+            44.3
+          ]
+        }
+      ],
+      "usage": "<CutawayReveal mode='wipe' angle={90} …/>"
+    },
+    {
+      "id": "live-readout-numbers",
+      "name": "Live numeric readouts on the object",
+      "category": "data-viz",
+      "description": "Monospace numbers sit under each sensing point (100 baseline) and drop where the finger is; the key value is underlined, affected groups are bracketed; a large single readout counts down at the climax.",
+      "howItWorks": "Baseline values with occasional 1-point jitter, then count-down to target values as the cause arrives; emphasis by bold/white vs dim grey, underline, bracket; 'Values illustrative' note.",
+      "whenToUse": "Turning a qualitative mechanism into a measurable signal; comparison between two cases in one row.",
+      "status": "have",
+      "existing": [
+        "src/components/charts/DataViz.tsx (LiveReadout, valueAt)",
+        "countUp",
+        "typed",
+        "Callout"
+      ],
+      "plan": "ReadoutRow component: values[] keyed to sensor x positions, seeded jitter, countUp to targets on cue words, underline/bracket decorations, monospace font token.",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            27.2,
+            38,
+            76.4
+          ]
+        },
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            33,
+            57,
+            82
+          ]
+        }
+      ],
+      "usage": "<LiveReadout x y keys=[{frame,value}…] alertBelow />"
+    },
+    {
+      "id": "scan-plane-sweep",
+      "name": "Scan line / plane sweep with counter",
+      "category": "diagram",
+      "description": "A bright thin line sweeps across the grid (horizontal at 28 s, diagonal around 45-46 s), conveying continuous polling.",
+      "howItWorks": "Plane position progresses linearly; items behind it change colour; counter = items behind plane; additive bright leading edge.",
+      "whenToUse": "Visualising cost of reading all data, passes, scans, indexing.",
+      "status": "have",
+      "existing": [
+        "src/components/diagrams/ScanSweep.tsx",
+        "countUp"
+      ],
+      "plan": "`ScanPlane` (three: transparent PlaneGeometry + emissive edge line; SVG fallback: skewed rect with gradient) with `progress` prop; expose a selector so the host component recolours points with x < planeX and feeds countUp.",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            28.2,
+            45
+          ]
+        },
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            8,
+            42,
+            97.5
+          ]
+        }
+      ],
+      "usage": "<ScanSweep x y w h t total unit />"
+    },
+    {
+      "id": "dimension-ruler-math",
+      "name": "Dimension rulers and size math",
+      "category": "label-callout",
+      "description": "Pixel rulers annotate key height and screen width; a row of red boxes overflows the screen edge with the multiplication result in red, making the constraint obvious; later brackets show two keys are equal width.",
+      "howItWorks": "Ruler lines with tick marks draw on, numbers appear on the spoken number, overflow boxes extend beyond the device bezel in warning red.",
+      "whenToUse": "Any 'it does not fit' or 'same size' argument.",
+      "status": "missing",
+      "existing": [
+        "Callout",
+        "src/components/diagrams/Callout.tsx"
+      ],
+      "plan": "DimensionLine SVG (two end ticks, minor ticks, label) with draw-on via stroke-dasharray; OverflowRow that lays out N boxes from an anchor and colours those past a clip rect red.",
+      "refs": [
+        {
+          "slug": "ig-dez-ddqmwfe",
+          "title": "How a phone keyboard secretly resizes its invisible touch targets",
+          "times": [
+            51,
+            54,
+            36
+          ]
+        },
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            37.1,
+            37.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leader-line-labels",
+      "name": "Small caps labels with thin leaders",
+      "category": "label-callout",
+      "description": "Uppercase, letter-spaced white labels (GLASS, WIRES, CHARGE, ROW, CROSSING, WOOL, CONDUCTIVE THREAD) with hairline leaders to the part.",
+      "howItWorks": "Label fades in, leader draws to a dot on the part; labels appear on the noun.",
+      "whenToUse": "Naming parts the first time they are mentioned.",
+      "status": "have",
+      "existing": [
+        "src/components/diagrams/Callout.tsx",
+        "ExplodedStack",
+        "Callout"
+      ],
+      "plan": "Use Callout; for three scenes project 3D anchor to screen space each frame.",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            1,
+            24
+          ]
+        },
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            27,
+            57
+          ]
+        }
+      ],
+      "usage": "<Callout ax ay lx ly title sub t /> inside an <svg>"
+    },
+    {
+      "id": "persistent-world-morph",
+      "name": "One continuous world, morph instead of cut",
+      "category": "pacing",
+      "description": "Zero hard cuts across 62.9 s; every scene change is a camera move, morph, shatter or zoom-through.",
+      "howItWorks": "Shared elements (points, road, tiles) carry over; the outgoing layout tweens into the next one in ~4-8 frames, with camera continuity. Short motion-score spikes mark morph moments.",
+      "whenToUse": "Long (60-120 s) technical explainers where the viewer must track the same data through several ideas.",
+      "status": "partial",
+      "existing": [
+        "src/components/transitions/SceneTransition.tsx",
+        "SceneTransition (zoom-through, crossfade)",
+        "Camera"
+      ],
+      "plan": "Add a `MorphLayout` helper: each scene exposes named element positions; a transition interpolates matching ids (points, tiles) between layouts with EASE.inOut over 6-10 frames, falling back to crossfade for unmatched ids. In three scenes, keep one InstancedMesh and tween its instance matrices.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            0
+          ]
+        },
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            0.933,
+            59.933,
+            63.433,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "background-polarity-flip",
+      "name": "Dark/light chapter flip",
+      "category": "transition",
+      "description": "Problem beats on near-black, solution/product beats on warm cream paper; flips mark chapters",
+      "howItWorks": "White exposure flash (~1 strip frame) into a light stage; captions invert to dark text; return via a short grey-to-black fade with the terminal persisting.",
+      "whenToUse": "Mark a self-contained detour or the 'strangest' reveal so it reads as a new chapter.",
+      "status": "partial",
+      "existing": [
+        "SceneLook",
+        "Stage (brand looks)",
+        "SceneTransition (cut, crossfade)",
+        "CaptionTrack"
+      ],
+      "plan": "Brand look per scene: `look.background` dark stage vs paper; add a `paper` scene look tuned to cream #ECEBE4 (estimated)",
+      "refs": [
+        {
+          "slug": "ig-dgiucn-mfpg",
+          "title": "How one free GitHub repo lets an AI assistant read any website (repo-launch explainer)",
+          "times": [
+            13.97,
+            32.23,
+            44.93
+          ]
+        },
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            34.467,
+            46.8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "match-cut-zoom",
+      "name": "Zoom-through from part to metaphor and back",
+      "category": "transition",
+      "description": "The camera pushes into the memory package top until its engraved surface becomes the round meeting table; at the end the move reverses back out to the chip.",
+      "howItWorks": "Object scale and map zoom are interpolated together so the object stays at the same screen anchor as it becomes a marker; labels (IP octets) stay pinned to it.",
+      "whenToUse": "Entering and leaving a metaphor while keeping the viewer anchored to the real object.",
+      "status": "partial",
+      "existing": [
+        "src/components/transitions/SceneTransition.tsx (zoom-through)",
+        "Camera",
+        "SceneTransition (zoom-through)"
+      ],
+      "plan": "<ScaleAnchorZoom anchor={x,y} from to>: render object layer and map layer in one scene; exponential zoom (log-space interpolation) on the map, object scale = 1/zoom until it becomes a marker sprite at a threshold.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            39.333,
+            49.667
+          ]
+        },
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            1.5,
+            19.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honesty-footnote",
+      "name": "Honesty micro-label (illustration / values illustrative)",
+      "category": "typography",
+      "description": "Tiny grey notes such as 'Magnified illustration', 'Values illustrative' and a note that the wires are transparent in reality.",
+      "howItWorks": "Persistent 2-line micro text bottom corners or under the diagram; changes with the scene.",
+      "whenToUse": "Whenever a visual exaggerates scale or uses illustrative numbers.",
+      "status": "have",
+      "existing": [
+        "src/components/charts/DataViz.tsx (MicroNote)",
+        "SceneOverlays"
+      ],
+      "plan": "Add a footnote field to scene storyboard schema rendered by SceneOverlays at 18-20 px, 55% white.",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            4,
+            42
+          ]
+        },
+        {
+          "slug": "ig-dez-ddqmwfe",
+          "title": "How a phone keyboard secretly resizes its invisible touch targets",
+          "times": [
+            1,
+            32,
+            49
+          ]
+        }
+      ],
+      "usage": "<MicroNote text='illustration · values illustrative' />"
+    },
+    {
+      "id": "stamp-slam",
+      "name": "Rubber-stamp slam",
+      "category": "typography",
+      "description": "Rotated red 'maxed out' stamps slam onto each supplier shelf in quick succession.",
+      "howItWorks": "Scale from ~1.6 to 1.0 in 3-4 frames with slight rotation and a tiny shake on impact; staggered ~0.1-0.2 s.",
+      "whenToUse": "Verdicts, status changes, 'sold out' moments.",
+      "status": "have",
+      "existing": [
+        "src/components/charts/DataViz.tsx (StampSlam)",
+        "pop",
+        "settle"
+      ],
+      "plan": "`Stamp` component: text in a double-border rounded rect, `rotation`, distressed SVG turbulence mask, entrance scale 1.6->1 with EASE.out over 4 frames plus 2-frame 3px shake; optional sfx cue.",
+      "refs": [
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            29.2,
+            29.5
+          ]
+        },
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            12,
+            12.5
+          ]
+        }
+      ],
+      "usage": "<StampSlam text t={p('verdict',12)} />"
+    },
+    {
+      "id": "board-to-city-metaphor",
+      "name": "Circuit board becomes a city",
+      "category": "3d-object",
+      "description": "A real-looking motherboard tilts into isometric perspective and its chips extrude into buildings; traces become streets. Each major component is a building with a role label.",
+      "howItWorks": "Top-down board plate -> camera tilt to ~40 degree high angle -> per-chip Z extrusion with emissive window grids; chassis fades; each building keeps its component colour. Labels attach to buildings via leader lines.",
+      "whenToUse": "When an abstract system has spatially separated parts whose distance is the point (latency, bandwidth, logistics).",
+      "status": "partial",
+      "existing": [
+        "src/animation/Camera3D.tsx (World3D, cam3Preset, Block3D)",
+        "src/components/three-dimensional/Keyboard3D.tsx (three scene pattern)",
+        "src/components/backgrounds/Stage.tsx"
+      ],
+      "plan": "New three component `BoardCity3D`: props = list of blocks {id, footprint, height, color, windowSeed, label}. PCB plane with procedural trace texture (canvas texture). Animate camera from top-down orthographic-like to perspective high angle with EASE.inOut; extrude block heights with `settle` staggered per block; emissive window grid via instanced small planes whose intensity is hashed per frame-bucket. Label anchors projected to screen and rendered with `Callout`.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            7.6,
+            8.033,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "instanced-crowd-fill",
+      "name": "One unit multiplies into a field to the horizon",
+      "category": "3d-object",
+      "description": "Camera pulls back from a single robot as thousands of identical units fill the plain under warm lights while a counter climbs to one billion.",
+      "howItWorks": "Instanced copies spawn in rings outward from the hero; camera rises and pulls back simultaneously.",
+      "whenToUse": "Scaling one item to an enormous count.",
+      "status": "missing",
+      "existing": [
+        "Keyboard3D (three setup)",
+        "countUp"
+      ],
+      "plan": "`CrowdField3D` with @remotion/three: InstancedMesh of a low-poly original figure; instance visible when distance < radius(frame); camera dolly back + crane up via interpolate; counter overlay driven by visible count mapped exponentially to the narrated target.",
+      "refs": [
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            49.2,
+            50.8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iso-laptop-local",
+      "name": "Isometric laptop for 'runs locally'",
+      "category": "3d-object",
+      "description": "A white isometric laptop with the product on screen, an install-command chip above, a cable drawn to the assistant icon",
+      "howItWorks": "Simple isometric model, soft shadow; cable is a bezier path drawing on",
+      "whenToUse": "Self-host / run-locally claims",
+      "status": "partial",
+      "existing": [
+        "src/three"
+      ],
+      "plan": "Three.js laptop (Scene3D) in a light studio, screen texture from the repo logo; SVG cable overlay",
+      "refs": [
+        {
+          "slug": "ig-dgiucn-mfpg",
+          "title": "How one free GitHub repo lets an AI assistant read any website (repo-launch explainer)",
+          "times": [
+            48,
+            50
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oblique-macro-grid",
+      "name": "Glossy oblique macro of grid crossings",
+      "category": "3d-object",
+      "description": "Close, tilted view of dark glossy diamond pads with bevelled edges and small white bridges at the crossings; one cell tints, then charge arcs appear.",
+      "howItWorks": "Zoom-through from flat grid into perspective macro; specular highlights on pads; label with leader line.",
+      "whenToUse": "Introducing the single unit of a repeated structure before scaling back out.",
+      "status": "needs-tool",
+      "existing": [],
+      "plan": "three.js InstancedMesh of bevelled diamond tiles (ExtrudeGeometry) with MeshPhysicalMaterial clearcoat, small box bridges, a single area light; camera dolly from top to macro.",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            23.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "point-cloud-3d",
+      "name": "3D thumbnail point cloud with clusters",
+      "category": "3d-object",
+      "description": "Thousands of tiny image tiles float in a 3D wire box; they gather into coloured clusters with centroid markers and labels.",
+      "howItWorks": "Points have cluster ids; colour tint and position lerp toward cluster centres; centroid markers (diamond/ring) and label chips are billboarded; box drifts slowly.",
+      "whenToUse": "Introducing data, embeddings or clustering at a glance.",
+      "status": "missing",
+      "existing": [],
+      "plan": "New `PointCloud3D` (@remotion/three): InstancedMesh of quads (or points) with a procedurally generated original atlas (coloured glyph/noise tiles, no copied images); seeded Gaussian blobs; props: clusters, progress (scatter->clustered), centroids, labels; deterministic by frame.",
+      "refs": [
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            2,
+            3.6,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "context-zoom-map",
+      "name": "Zoom out to a map for location or global context",
+      "category": "camera",
+      "description": "Pull-back from the facility to a state map with pin, later to a dark world map with scattered lights, then back in.",
+      "howItWorks": "Scale-down of the hero into the map position plus crossfade; iris from pin on the way back in.",
+      "whenToUse": "Placing a subject geographically or showing global distribution.",
+      "status": "needs-tool",
+      "existing": [
+        "SceneTransition (iris, zoom-through)",
+        "Camera"
+      ],
+      "plan": "Needs public-domain geometry (e.g. Natural Earth) pre-baked to SVG paths at build time; `MapPlate` with highlighted region, pin and glow dots; reuse iris transition centred on pin.",
+      "refs": [
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            8.1,
+            9.2,
+            68.7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grid-dive-to-one",
+      "name": "Dive through an address grid to find one cell",
+      "category": "camera",
+      "description": "A map flips into a tilted floor of numbered tiles; the camera descends through nested tile levels until one tiny server is found.",
+      "howItWorks": "Perspective plane of numbered blocks; each level subdivides; camera dollies down and forward while the target tile stays near frame centre; ends with a cut to the object close-up.",
+      "whenToUse": "Explain search in a huge space (addresses, hashes, coordinates) and that it is still findable.",
+      "status": "partial",
+      "existing": [
+        "src/animation/Camera3D.tsx (World3D, cam3Preset, Block3D)",
+        "Camera"
+      ],
+      "plan": "<GridDive levels path> in three: plane of instanced tiles with canvas-text numbers; camera z/y via log interpolation; at each level crossfade to a subdivided child grid centred on the target tile.",
+      "refs": [
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            25.1,
+            26.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "perspective-tilt-flip",
+      "name": "Tilt from flat to oblique",
+      "category": "camera",
+      "description": "The side cross-section rotates about the horizontal axis to become an oblique overhead view of the same grid inside a phone corner, so viewers keep orientation while switching from 'how' to 'where'.",
+      "howItWorks": "Approx. 0.2-0.3 s rotation (strip s011 frames 40.1-40.3) placed in a narration gap; arcs and readouts persist across the move.",
+      "whenToUse": "Moving between a profile mechanism and a plan/locational view of the same thing.",
+      "status": "have",
+      "existing": [
+        "src/animation/Camera3D.tsx (World3D, cam3Preset, Block3D)",
+        "Keyboard3D (three via @remotion/three)",
+        "Camera"
+      ],
+      "plan": "Render the grid as a three.js plane with instanced pads/arcs; animate camera from side elevation to 50-60 degree oblique; or CSS perspective rotateX on the SVG grid for a lighter version.",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            40.1
+          ]
+        }
+      ],
+      "usage": "<World3D keys={cam3Preset('tilt-to-oblique', from, 20)}>…</World3D>"
+    },
+    {
+      "id": "street-level-dive",
+      "name": "Fast dive to detail level",
+      "category": "camera",
+      "description": "From a wide isometric overview the camera swoops down into one street, landing in a steep top-down view of the traffic bottleneck; later rises out to a top-down of the new design.",
+      "howItWorks": "~0.5 s fast camera move with strong ease-in-out; reverse move used as the turn.",
+      "whenToUse": "To move from 'here are the parts' to 'here is the specific problem path'.",
+      "status": "have",
+      "existing": [
+        "src/animation/Camera3D.tsx (World3D, cam3Preset, Block3D)",
+        "src/animation/Camera.tsx (2D only)"
+      ],
+      "plan": "In BoardCity3D add camera keyframes {pos, target, fov} interpolated with EASE.inOut and optional motion blur via accumulated frames; storyboard field `camera3d` per scene.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            21.667,
+            25.967
+          ]
+        }
+      ],
+      "usage": "cam3Preset('dive', from, 12, { start: {tilt: 50}, focus }) then 'rise' to return"
+    },
+    {
+      "id": "caption-top-band",
+      "name": "Top-band word-build captions",
+      "category": "caption",
+      "description": "Captions sit centred around 15-20 % from the top, 1-2 lines, building word by word; active word bold white, earlier words dim grey; page clears at phrase ends.",
+      "howItWorks": "Per-word reveal at word onset; phrase chunks of ~2-7 words.",
+      "whenToUse": "Vertical explainers with a bottom presenter and central object.",
+      "status": "have",
+      "existing": [
+        "src/components/captions/CaptionTrack.tsx"
+      ],
+      "plan": "Use reference preset with baseline in the upper band.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            0,
+            10.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outlined-word-captions",
+      "name": "1–2-word outlined captions",
+      "category": "caption",
+      "description": "Captions show one or two words at a time in white bold type with a thin dark outline, low-centre, over a busy illustrated picture.",
+      "howItWorks": "No box or scrim; outline keeps contrast on any background; words replace each other at speech pace (210 wpm).",
+      "whenToUse": "Fast narration over detailed pictures where a caption band would hide the action.",
+      "status": "partial",
+      "existing": [
+        "src/components/captions/presets.ts BUILD_PRESET + CaptionTrack outline (typecheck/tests pass, not yet rendered)"
+      ],
+      "plan": "Render a test with preset 'build', check contrast QA, then mark have.",
+      "refs": [
+        {
+          "slug": "drone-vide",
+          "title": "How a drone is built from nothing, one fix at a time",
+          "times": [
+            0,
+            31.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sentence-build-headline",
+      "name": "Sentence-building headline with blur-out",
+      "category": "caption",
+      "description": "The headline at the top shows only the current phrase; words appear one by one, the finished phrase blurs and fades before the next starts",
+      "howItWorks": "Per-word fade-in with slight blur-to-sharp; phrase exit is a blur + opacity fall over ~5 frames; key word set in italic serif inside a selection box",
+      "whenToUse": "Every narration line; replaces bottom subtitles",
+      "status": "have",
+      "existing": [
+        "CaptionTrack (reference preset)"
+      ],
+      "plan": "Existing reference caption preset already does this; Dora V2 used the serif-italic keyword",
+      "refs": [
+        {
+          "slug": "ig-dgiucn-mfpg",
+          "title": "How one free GitHub repo lets an AI assistant read any website (repo-launch explainer)",
+          "times": [
+            2,
+            28.7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "presenter-entrance-rise",
+      "name": "Presenter rises in after the hook",
+      "category": "character",
+      "description": "The presenter is withheld during the cinematic hook and rises from the bottom edge on the first word of the setup.",
+      "howItWorks": "Translate up from below frame over ~0.3 s.",
+      "whenToUse": "Let the hook be pure spectacle, then bring in the guide.",
+      "status": "have",
+      "existing": [
+        "PresenterTrack",
+        "Presenter pose 'hidden'"
+      ],
+      "plan": "Schedule hidden->idle with a rise offset at hook end.",
+      "refs": [
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            8.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ghost-outline-object",
+      "name": "Object fades to outline to de-emphasise it",
+      "category": "composition",
+      "description": "In the closing reframe the finger becomes a faint outline while one charge strand is the hero, then becomes solid again.",
+      "howItWorks": "Fill opacity to ~0, keep a thin stroke; restore on cue.",
+      "whenToUse": "When the argument says the obvious object is not what matters.",
+      "status": "missing",
+      "existing": [],
+      "plan": "Generic GhostMode prop on SVG objects (fillOpacity + strokeOpacity animation).",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            74
+          ]
+        }
+      ]
+    },
+    {
+      "id": "method-color-coding",
+      "name": "Persistent colour per method",
+      "category": "composition",
+      "description": "Old method is always red, new method always blue across tags, chart lines, tick bars, percentages and grid labels.",
+      "howItWorks": "Top-left method tag with coloured dash; all derived graphics inherit it.",
+      "whenToUse": "Any A-vs-B comparison spanning several scenes.",
+      "status": "partial",
+      "existing": [
+        "CaptionTrack keywordColors",
+        "BrandLook"
+      ],
+      "plan": "Add `series` tokens (a/b colours) to the brand look and a `MethodTag` component; charts read colours from tokens.",
+      "refs": [
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            17,
+            75.2,
+            93
+          ]
+        }
+      ]
+    },
+    {
+      "id": "one-set-drifting-camera",
+      "name": "One set, camera never stops",
+      "category": "composition",
+      "description": "The whole film stays on one physical set (a backyard table) with a constantly moving camera; locations change only twice.",
+      "howItWorks": "Orbits, rises to top-down for diagrams, lowers to eye level for flight; 1 hard cut, other changes are flashes or ff jumps.",
+      "whenToUse": "Build-from-nothing films where continuity of the object is the point.",
+      "status": "partial",
+      "existing": [
+        "src/animation/Camera3D.tsx presets"
+      ],
+      "plan": "Camera3D path presets chained across scenes on one persistent set (see persistent-world-morph).",
+      "refs": [
+        {
+          "slug": "drone-vide",
+          "title": "How a drone is built from nothing, one fix at a time",
+          "times": [
+            5.2,
+            31.9,
+            40.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "persistent-anchor-object",
+      "name": "Persistent hero object as the stage",
+      "category": "composition",
+      "description": "The same illustrated facility stays on screen in the lower-middle for almost the whole video; charts, props, icons and overlays appear above it rather than cutting away.",
+      "howItWorks": "One base diorama layer (building + ground + sky) with overlays added and removed per beat; only a few excursions (maps, space) leave it and always return via a camera move or crossfade. Combined with zero hard cuts this gives strong spatial continuity.",
+      "whenToUse": "Single-subject explainers where every number relates back to one object; keeps the viewer oriented at 200+ wpm.",
+      "status": "partial",
+      "existing": [
+        "Stage",
+        "SceneOverlays",
+        "Camera"
+      ],
+      "plan": "Add a `HeroPlate` scene mode: a single persistent SVG or three.js diorama component mounted across scenes with an `overlaySlot` region (top 55% of frame) where per-scene overlays mount/unmount with settle/pop; scenes declare `anchor: 'hero'` so the timeline keeps the plate mounted instead of transitioning it.",
+      "refs": [
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            19,
+            32,
+            88,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "persistent-watermark-handle",
+      "name": "Centred handle watermark",
+      "category": "composition",
+      "description": "The creator handle in small mid-grey type, centred at about 87 % of frame height, on every frame, dark or light",
+      "howItWorks": "Fixed overlay above all scenes; grey that reads on both backgrounds; content keeps clear of that band",
+      "whenToUse": "Every video, for attribution when reposted",
+      "status": "have",
+      "existing": [
+        "src/components/overlays/BrandHandle.tsx",
+        "src/components/overlays/BrandHandle.tsx (bottom-center)"
+      ],
+      "plan": "brand.handle {position: bottom-center}; done 2026-12-16",
+      "refs": [
+        {
+          "slug": "ig-dgiucn-mfpg",
+          "title": "How one free GitHub repo lets an AI assistant read any website (repo-launch explainer)",
+          "times": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "split-contrast-same-frame",
+      "name": "Contrast case enters the same frame",
+      "category": "composition",
+      "description": "Insulator vs conductor are shown side by side in one cross-section: pen vs finger at the start, glove vs bare finger at 56.5, droplet vs finger at 62.9, with readout groups bracketed for each.",
+      "howItWorks": "Keep the failing case in place, slide the working case in from the edge so viewers compare directly.",
+      "whenToUse": "'Why A works and B doesn't' explanations.",
+      "status": "partial",
+      "existing": [
+        "Camera"
+      ],
+      "plan": "Storyboard pattern: a scene prop 'compareWith' that slides a second object into the same DisplayStack and splits the ReadoutRow into bracketed groups.",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            56.5,
+            62.9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "display-stack-cross-section",
+      "name": "Magnified display-stack cross-section",
+      "category": "cutaway",
+      "description": "A side cut through the screen: glass, electrode pads, sub-pixel strip, substrate layers, with the object (finger, pen, glove, droplet) above it. It is the home base the video returns to five times.",
+      "howItWorks": "Horizontal layered bands with different textures (clear glass with highlight line, small white pad capsules, saturated RGB pixel strip, dark ribbed substrate). Objects enter from above; a readout row is added under the pads when numbers matter. Camera only pushes/pulls, so the layout is learnable.",
+      "whenToUse": "Any mechanism that happens in a thin physical layer (screens, membranes, skin, coatings) and needs before/after comparisons in a consistent frame.",
+      "status": "partial",
+      "existing": [
+        "SwitchCutaway",
+        "EarcupCutaway",
+        "Callout",
+        "Camera"
+      ],
+      "plan": "New SVG component DisplayStack(props: layers[], padCount, readouts?, attractors[]) with layer presets (glass, electrode, pixel, substrate); objects passed as children positioned in stack coordinates; reuse Camera for push/pull.",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            0,
+            31.2,
+            62.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "axis-rescale-overshoot",
+      "name": "Bar overshoots, then axis rescales",
+      "category": "data-viz",
+      "description": "A comparison bar rises so fast it shoots out of the top of the frame on the old scale; the axis then relabels to a much larger range and the previous 'big' bar collapses to a flat tile.",
+      "howItWorks": "Phase 1: bar height on old scale exceeds frame (2-3 frames). Phase 2: axis tick labels swap and all bar heights re-map; counter keeps counting to the final value.",
+      "whenToUse": "Revealing an order-of-magnitude gap; the overshoot itself communicates 'off the charts'.",
+      "status": "have",
+      "existing": [
+        "src/components/charts/DataViz.tsx (IsoBars)",
+        "SpectrumBars",
+        "LevelMeter",
+        "countUp"
+      ],
+      "plan": "`RescaleBarChart`: data `[{label, value, style}]`, `scaleKeyframes[{at, max}]`; height = value/max(frame) * plotH with max interpolated quickly (4-6 frames) after an intentional overshoot window; ticks generated from current max and crossfaded on change.",
+      "refs": [
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            34.3,
+            34.5,
+            34.6
+          ]
+        }
+      ],
+      "usage": "<IsoBars bars t maxBefore maxAfter rescale={p('rescale',20)} />"
+    },
+    {
+      "id": "benchmark-bars-stamp",
+      "name": "Bars plus multiplier stamp",
+      "category": "data-viz",
+      "description": "Two horizontal bars count up, then a big tilted multiplier in an outlined box slams in and settles beside them.",
+      "howItWorks": "countUp on bar length and value; stamp scale 2->1 with rotation settle.",
+      "whenToUse": "Quantified payoff after a qualitative explanation.",
+      "status": "partial",
+      "existing": [
+        "src/components/charts/LevelMeter.tsx",
+        "countUp",
+        "pop"
+      ],
+      "plan": "`BarDuel` chart + `Stamp` overlay using pop with rotation.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "id": "globe-pin-arcs",
+      "name": "Night globe with region pin and converging attack arcs",
+      "category": "data-viz",
+      "description": "A dark Earth with city lights and a blue atmospheric rim; a pin labels the server region; many glowing arcs converge on the pin; a log tooltip hangs off the pin.",
+      "howItWorks": "Arcs are great-circle curves lifted above the surface, drawn with additive orange-red strokes; the globe scales down to share the frame with a stopwatch; a tilted flat-map variant repeats the idea with straight red lines converging on the floating server.",
+      "whenToUse": "Show 'from everywhere, at once' for network traffic, attacks, requests.",
+      "status": "missing",
+      "existing": [
+        "Stage"
+      ],
+      "plan": "<Globe3D pins arcs> in @remotion/three: sphere with a licensed or public-domain night-lights texture (verify license before use) or a procedural dot-matrix landmass; rim via fresnel shader; arcs = quadratic bezier between lat/lon points, revealed by drawRange driven by frame; SVG tooltip projected from pin.",
+      "refs": [
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            2,
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grid-fill-construct",
+      "name": "Grid draws then modules populate in step with a count-up",
+      "category": "data-viz",
+      "description": "A construction grid draws over an empty plot and roof modules appear cell by cell while a big area counter runs from 0 to the target.",
+      "howItWorks": "Grid line draw-on, then modules spawn in reading order; module count is driven by the same progress value as the counter, so visual fill and number match.",
+      "whenToUse": "Area, capacity or quantity growth where the number should feel physically built.",
+      "status": "partial",
+      "existing": [
+        "TileGrid",
+        "countUp",
+        "progress",
+        "KeyMatrix"
+      ],
+      "plan": "`BuildGrid` SVG: props `cols, rows, start, end, total`; shared `p = progress(frame, start, end, EASE.inOut)`; cells with index < p*N render with pop(); `CountUp` renders `Math.round(p*total)` formatted with thousands separators; optional `glint-sweep` at end.",
+      "refs": [
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            11.7,
+            12.2,
+            13.9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heatmap-to-terrain",
+      "name": "Heatmap extrudes into a 3D terrain",
+      "category": "data-viz",
+      "description": "A 2D parameter-sweep heatmap tilts and rises into a 3D surface; the camera travels to the poor corner where the classic setting sits.",
+      "howItWorks": "Height = value; colour ramp kept; camera rotate from top-down to oblique then dolly to a pinned cell.",
+      "whenToUse": "Showing that a known method is one (bad) point in a larger parameter space.",
+      "status": "missing",
+      "existing": [],
+      "plan": "three `Terrain` from a value grid (PlaneGeometry vertex displacement + vertex colours) with props tilt, heightScale, pins; camera keyframes via existing three scene pattern.",
+      "refs": [
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            109,
+            110,
+            113
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-world-bar-chart",
+      "name": "3D bar chart placed inside the scene",
+      "category": "data-viz",
+      "description": "Decaying weight bars stand on the road next to the simulation, labelled with values and 'handfuls ago'.",
+      "howItWorks": "Bars grow with stagger in scene space so the chart shares the camera with the objects it explains.",
+      "whenToUse": "Explaining a parameter of the running process without leaving the world.",
+      "status": "missing",
+      "existing": [],
+      "plan": "three `Bars3D` (BoxGeometry instances, html/Text labels via drei-free sprite text) placeable in any three scene.",
+      "refs": [
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            80,
+            84
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iso-skyscraper-bars",
+      "name": "Bars as isometric buildings",
+      "category": "data-viz",
+      "description": "Each bar of the chart is a 3D isometric tower with a material (white glass vs orange brick) matching its meaning; the target tower later empties into a wireframe to show how little is covered.",
+      "howItWorks": "Isometric prism with three shaded faces and a window/brick texture; wireframe state keeps only edges.",
+      "whenToUse": "Big-number comparisons in a physical-infrastructure story; keeps charts in the visual world.",
+      "status": "have",
+      "existing": [
+        "IsoBars"
+      ],
+      "plan": "`IsoPrismBar` SVG: three polygons (top/left/right) with pattern fills (procedural windows/bricks via SVG <pattern>), `wireframe` prop animates face opacity to 0 while keeping strokes. Pair with RescaleBarChart.",
+      "refs": [
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            32,
+            37.9
+          ]
+        }
+      ],
+      "usage": "<IsoBars … />"
+    },
+    {
+      "id": "landmark-tile-comparison",
+      "name": "Footprint tiled with copies of a familiar landmark + multiplier",
+      "category": "data-viz",
+      "description": "The plan footprint is filled with repeated copies of a well-known park, then of a well-known building, while a small 'x' multiplier counts up to the stated ratio and a coloured label names the landmark.",
+      "howItWorks": "Top-down plan; landmark tiles are laid in rows inside the boundary; multiplier counter animates (2 -> 2.5 -> 2.7) and lands on the spoken number; label appears on the landmark name.",
+      "whenToUse": "Making a huge abstract number tangible with references the audience already knows.",
+      "status": "missing",
+      "existing": [
+        "countUp",
+        "stagger"
+      ],
+      "plan": "`TileComparison` SVG: boundary rect, `tile` (simple original vector of a park/generic building), computes rows×cols to show ratio, reveals tiles with stagger; `MultiplierBadge` uses countUp with decimals and lands on the narrated value at the word time. Use generic/original landmark art, not maps of real places unless public-domain.",
+      "refs": [
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            15.5,
+            16.1,
+            18.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "line-chart-race",
+      "name": "Two-method loss chart with tick bars",
+      "category": "data-viz",
+      "description": "Line chart of loss vs passes; red line takes 25 steps, blue line drops lower in 2, with an arrow annotation; above it, tick bars count passes.",
+      "howItWorks": "Points revealed progressively; log-like x axis; annotation arrow drawn last.",
+      "whenToUse": "Speed vs quality claims.",
+      "status": "missing",
+      "existing": [
+        "LevelMeter",
+        "SpectrumBars"
+      ],
+      "plan": "SVG `LineChart` with series reveal progress, markers, annotation arrows and footnote; ticks via `TickBar`.",
+      "refs": [
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            11,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "map-scan-fill",
+      "name": "Scan progress painted on a map",
+      "category": "data-viz",
+      "description": "World map of tiny server icons turns red region by region while a terminal runs the scan and a timer/percent chip advances.",
+      "howItWorks": "Map cells flip colour in a sweep order synced to the percentage; terminal command and progress line at the bottom.",
+      "whenToUse": "Showing an exhaustive sweep over a space.",
+      "status": "missing",
+      "existing": [
+        "AppWindow",
+        "typed"
+      ],
+      "plan": "<ScanMap progress>: dot-matrix world from a public-domain land mask; each dot has a seeded sweep threshold, colour switches when progress > threshold; pair with AppWindow terminal.",
+      "refs": [
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            22,
+            24.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "null-slot-stamp",
+      "name": "Zero dropped into an empty slot",
+      "category": "data-viz",
+      "description": "A dashed red empty rectangle marks where a copy would be; a red zero pops above and drops into it with a small label; repeated for the second zero.",
+      "howItWorks": "pop + fall with overshoot; label fades in after landing.",
+      "whenToUse": "To make an absence ('no copies', 'no waiting') visible.",
+      "status": "partial",
+      "existing": [
+        "src/animation helpers pop/settle"
+      ],
+      "plan": "Small `NullSlot` SVG component: dashed rect + numeral using pop then settle on y; colour from negation palette.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            47.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "probability-labels-on-keys",
+      "name": "Data printed on the object",
+      "category": "data-viz",
+      "description": "Percentages are drawn directly on the keys, with a mono data table of counts as the source.",
+      "howItWorks": "Small numeric labels inside each key under the letter; table rows highlight the column that matters.",
+      "whenToUse": "When a weight drives a visual change, show the weight on the thing itself.",
+      "status": "partial",
+      "existing": [
+        "TextEditor (mono)",
+        "countUp"
+      ],
+      "plan": "TouchKeyboard keySublabel prop; MonoTable component with highlight row.",
+      "refs": [
+        {
+          "slug": "ig-dez-ddqmwfe",
+          "title": "How a phone keyboard secretly resizes its invisible touch targets",
+          "times": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radial-gauge-split",
+      "name": "Radial percentage gauge with matching tint split on the object",
+      "category": "data-viz",
+      "description": "A gold ring gauge counts to 75 % while the roof below is tinted in two colours matching the split, with a small label for the minority part.",
+      "howItWorks": "Arc stroke-dashoffset + centre counter; object region tint uses the same proportion.",
+      "whenToUse": "Fraction statements about one object.",
+      "status": "partial",
+      "existing": [
+        "LevelMeter",
+        "countUp"
+      ],
+      "plan": "`RadialGauge` SVG arc with countUp; `TintRegions` helper that colours N roof segments proportionally on the hero plate.",
+      "refs": [
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            51.6,
+            52
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shrink-to-tile-grid",
+      "name": "Shrink the run into one cell of a results grid",
+      "category": "data-viz",
+      "description": "The live simulation shrinks into a small tile that becomes one cell of a 200-cell waffle grid; cells fill red for failures and a percentage counts up.",
+      "howItWorks": "Scale-down + position tween of the scene into grid slot 0, then remaining cells pop in with stagger; failure cells tinted; headline percentage + 'n of 200'.",
+      "whenToUse": "Turning one example into a statistic (failure rates, A/B of methods).",
+      "status": "missing",
+      "existing": [
+        "stagger",
+        "countUp"
+      ],
+      "plan": "SVG `WaffleGrid` (cols x rows, per-cell state, optional mini-thumbnail renderer) + a `ShrinkInto` wrapper that animates a child scene's transform into a target cell rect.",
+      "refs": [
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            60,
+            61,
+            92
+          ]
+        }
+      ]
+    },
+    {
+      "id": "small-multiples-grid",
+      "name": "Small multiples grid",
+      "category": "data-viz",
+      "description": "A grid of tiny zone maps accumulates, one per typed character, labelled with the letter, beside a counter stating characters equals maps.",
+      "howItWorks": "Thumbnails pop in left-to-right row-by-row synced to the typing; the counter count-ups in lockstep.",
+      "whenToUse": "To prove 'this happens every time' by showing the repetition at a glance.",
+      "status": "have",
+      "existing": [
+        "src/components/charts/DataViz.tsx (TileGrid, shareState)",
+        "countUp",
+        "stagger"
+      ],
+      "plan": "SmallMultiples component taking an array of frames (render prop) and laying them in a grid with stagger(); reuse TouchKeyboard at thumbnail scale.",
+      "refs": [
+        {
+          "slug": "ig-dez-ddqmwfe",
+          "title": "How a phone keyboard secretly resizes its invisible touch targets",
+          "times": [
+            43,
+            46
+          ]
+        }
+      ],
+      "usage": "<TileGrid x y w cols rows t state={shareState(0.46)} />"
+    },
+    {
+      "id": "stacked-slab-epochs",
+      "name": "Epochs as stacked translucent slabs",
+      "category": "data-viz",
+      "description": "Each full pass is shown as one translucent copy of the scene stacked upward; 25 slabs form a glowing block, contrasted later with 2.5 slabs.",
+      "howItWorks": "Clone the scene plane N times with vertical offset and low opacity; big red numeral label; companion flat bar of slabs (blue 2.5 vs red 25).",
+      "whenToUse": "Making repeated cost tangible (passes, iterations, retries).",
+      "status": "missing",
+      "existing": [
+        "LevelMeter (flat bars only)"
+      ],
+      "plan": "`SlabStack` (three: N planes, opacity 0.08, additive edges, stagger() build-up) plus SVG `TickBar` for the flat comparison (cells filled to a fractional count).",
+      "refs": [
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            47,
+            48,
+            101
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stopwatch-dial",
+      "name": "Chrome stopwatch dial",
+      "category": "data-viz",
+      "description": "A realistic stopwatch face with ticks, sub-dial and a big digital readout shows elapsed seconds.",
+      "howItWorks": "Bezel with metallic gradient, tick ring, red sweep hand, centred big number; the presenter later holds a small stopwatch prop to echo it.",
+      "whenToUse": "Time-to-event claims.",
+      "status": "missing",
+      "existing": [
+        "countUp"
+      ],
+      "plan": "SVG <Stopwatch seconds t>: radial gradient bezel, 60 ticks, hand angle = seconds*6deg, readout via countUp; original design.",
+      "refs": [
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "versus-race-counters",
+      "name": "Side-by-side race counters",
+      "category": "data-viz",
+      "description": "Two devices with large percentage counters rising at different rates; colour-coded winner/loser; capacity tags below.",
+      "howItWorks": "Two countUp tracks with different rates; tags pop on their words.",
+      "whenToUse": "Hook built on a paradox of specs vs results; payoff re-run.",
+      "status": "partial",
+      "existing": [
+        "countUp helper"
+      ],
+      "plan": "`VersusRace` SVG: two device cards with countUp values and colour thresholds; rates from storyboard.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            0,
+            53.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wireframe-hollow-reveal",
+      "name": "Filled shape empties to outline to show a small fraction",
+      "category": "data-viz",
+      "description": "The target bar drains to a hollow outline while a small Earth icon and '2 %' show how much current output covers.",
+      "howItWorks": "Face fill opacity fades top-down while edges stay lit; companion percentage pops.",
+      "whenToUse": "'Only X % of what is needed' statements.",
+      "status": "missing",
+      "existing": [],
+      "plan": "Prop on IsoPrismBar: `drainAt` animates a clip rect over fills; optional `fillFraction` leaves a sliver at the bottom equal to the percentage.",
+      "refs": [
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            37.7,
+            38
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blueprint-recap-board",
+      "name": "Blueprint board recap with step tracker",
+      "category": "diagram",
+      "description": "A clipped glass blueprint board with a 4-dot step tracker summarises the plan; each clause adds an element and advances a dot; the board slides away while the tracker stays.",
+      "howItWorks": "Panel with grid texture; elements drawn per step; tracker dots fill/glow on word times; tracker detaches from the panel and persists.",
+      "whenToUse": "End-of-video recap of a multi-step plan.",
+      "status": "partial",
+      "existing": [
+        "AppWindow",
+        "KeyMatrix",
+        "stagger"
+      ],
+      "plan": "`BlueprintBoard` + `StepTracker` components; tracker rendered in a separate overlay layer so it can outlive the board.",
+      "refs": [
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            73,
+            78.3,
+            79.9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crawl-tree-lightup",
+      "name": "Sitemap tree lights up",
+      "category": "diagram",
+      "description": "A tree of pages; edges highlight and nodes get green checks as each is read, while a log lists the pages",
+      "howItWorks": "Edge stroke colour animates along the path, check badge pops on node, log rows append with a progress bar",
+      "whenToUse": "Showing a process that walks many items",
+      "status": "partial",
+      "existing": [
+        "log-row-highlight components"
+      ],
+      "plan": "TreeCrawl diagram component (nodes/edges from data, check times word-pinned)",
+      "refs": [
+        {
+          "slug": "ig-dgiucn-mfpg",
+          "title": "How one free GitHub repo lets an AI assistant read any website (repo-launch explainer)",
+          "times": [
+            27,
+            28.7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "failed-input-trajectory",
+      "name": "Failed input mark",
+      "category": "diagram",
+      "description": "A hand works the controller; rings rise from the stick and a red arc lands on the object with a red X: the input does nothing.",
+      "howItWorks": "Rings pulse on the input, red path draws to the target, X stamps on arrival.",
+      "whenToUse": "Showing a missing link between input and output.",
+      "status": "missing",
+      "existing": [
+        "stamp-slam"
+      ],
+      "plan": "Rings + path draw + X stamp composite overlay.",
+      "refs": [
+        {
+          "slug": "drone-vide",
+          "title": "How a drone is built from nothing, one fix at a time",
+          "times": [
+            55.8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "field-line-arcs",
+      "name": "Field-line arcs bend to a cause",
+      "category": "diagram",
+      "description": "Gold, glowing arcs loop between neighbouring electrodes; when a conductor approaches they stretch upward and converge into it; with an insulator they stay unchanged.",
+      "howItWorks": "Many thin arcs per pad pair with bright cores and soft bloom; arc control points interpolate toward an attractor point by proximity; strands brighten while being pulled; a removed strand turns dark grey.",
+      "whenToUse": "Making an invisible field or flow visible and showing interaction with an object.",
+      "status": "have",
+      "existing": [
+        "src/components/diagrams/FieldLines.tsx"
+      ],
+      "plan": "SVG FieldArcs: for each pad pair draw N cubic paths; control-point y and x lerp toward attractor via smoothstep(distance); stroke gold with feGaussianBlur bloom duplicate; animated stroke-dashoffset for shimmer; per-strand 'drained' colour lerp.",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            36.5,
+            62.8,
+            76.8
+          ]
+        }
+      ],
+      "usage": "<FieldLines emitters=[x…] y attractor={{x,y,strength}} t />"
+    },
+    {
+      "id": "force-arrows-on-object",
+      "name": "Thrust/force arrows on parts",
+      "category": "diagram",
+      "description": "Orange arrows sized by force sit on individual motors to show which ones push harder (forward tilt, turning).",
+      "howItWorks": "Arrow length = relative thrust; changes on the word naming the manoeuvre; halos glow on the active motors.",
+      "whenToUse": "Showing control logic: which parts work harder to produce a motion.",
+      "status": "missing",
+      "existing": [
+        "Callout"
+      ],
+      "plan": "Arrow glyph component attached to projected 3D anchors with animated length.",
+      "refs": [
+        {
+          "slug": "drone-vide",
+          "title": "How a drone is built from nothing, one fix at a time",
+          "times": [
+            64.6,
+            65.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hidden-zone-overlay",
+      "name": "Invisible-layer reveal (hit-zone overlay)",
+      "category": "diagram",
+      "description": "A glowing amber layer of irregular regions is drawn beneath ordinary keys to visualise something that normally cannot be seen, and is switched on and off to contrast truth vs appearance.",
+      "howItWorks": "Two layers: the familiar grey UI on top, an emissive gold region map underneath. Zones fade in on the word that names them and fade out when the narration says the screen looks unchanged. A footnote states the zones are drawn visible for explanation.",
+      "whenToUse": "Explaining any hidden system state (hit boxes, sensor fields, buffers) where the viewer's mental model is the visible surface.",
+      "status": "partial",
+      "existing": [
+        "KeyMatrix",
+        "Callout",
+        "Stage"
+      ],
+      "plan": "New SVG component TouchKeyboard: renders a phone-style key grid plus an optional zones layer (path per key, fill #F2A93B-ish with blur glow filter). Props: zonesOpacity (animated), weights per key. Reuse Callout for labels; add a footnote slot in SceneOverlays.",
+      "refs": [
+        {
+          "slug": "ig-dez-ddqmwfe",
+          "title": "How a phone keyboard secretly resizes its invisible touch targets",
+          "times": [
+            30,
+            34,
+            41.6,
+            70.9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-world-spikes",
+      "name": "Vertical spikes mark contributors",
+      "category": "diagram",
+      "description": "Thin vertical light lines rise from the homes in the current handful or from every home a shop has averaged; they turn red when they represent stale/wrong data.",
+      "howItWorks": "Line per point, height/opacity by weight, additive blending; colour switch on keyword.",
+      "whenToUse": "Showing which samples influence an update, sampling, or memory.",
+      "status": "missing",
+      "existing": [],
+      "plan": "three LineSegments batch keyed to point ids with per-segment colour attribute; SVG fallback for flat scenes.",
+      "refs": [
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            66,
+            73,
+            74
+          ]
+        }
+      ]
+    },
+    {
+      "id": "packet-route-bypass",
+      "name": "Bypass routing diagram",
+      "category": "diagram",
+      "description": "A firewall block shows deny, but a container port-map node routes traffic around it into the container, which lights green 'open'.",
+      "howItWorks": "Pipes drawn as dark tubes with blue rims; red packet animates along the bypass; destination glows on arrival.",
+      "whenToUse": "Gotchas where a control is silently skipped.",
+      "status": "partial",
+      "existing": [
+        "SignalPath",
+        "Callout"
+      ],
+      "plan": "Compose SignalPath + node boxes in a <RouteDiagram nodes edges activePath>.",
+      "refs": [
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            82,
+            83
+          ]
+        }
+      ]
+    },
+    {
+      "id": "protocol-header-card",
+      "name": "Protocol header with highlighted flag",
+      "category": "diagram",
+      "description": "A packet header card (ports, sequence, offset, window) with a row of flag cells, one lit red.",
+      "howItWorks": "Card docks under the port panel; source->destination line at top; flag cell glow shows which reply is sent.",
+      "whenToUse": "When the precise wire-level signal is the point.",
+      "status": "missing",
+      "existing": [
+        "Callout"
+      ],
+      "plan": "<HeaderCard fields flags active> SVG grid with mono labels; active flag pulses.",
+      "refs": [
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-colorize-die",
+      "name": "Die regions fill with actor colours",
+      "category": "diagram",
+      "description": "The chip die splits into a purple CPU region and a green GPU region with block textures and small caps tags, then a dashed outline frames the whole package.",
+      "howItWorks": "Region fills fade in on the naming word; outline marches in after.",
+      "whenToUse": "Showing that formerly separate parts now live on one piece of silicon / one container.",
+      "status": "missing",
+      "existing": [
+        "src/components/diagrams/KeyMatrix.tsx (grid pattern)"
+      ],
+      "plan": "`ChipFloorplan` SVG: regions [{id, rect, color, label, cueWordId}] filled with a small cell pattern; group outline with animated dash.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rotation-direction-arrows",
+      "name": "Spin-direction arrows",
+      "category": "diagram",
+      "description": "Curved arrows drawn around each rotor show spin direction, colour coded per direction, with one large arrow for the body's counter-spin.",
+      "howItWorks": "Arrows draw on around the rotors in slow motion; blue vs orange marks clockwise vs counter-clockwise; a big red arc shows the reaction.",
+      "whenToUse": "Torque, rotation and balance explanations.",
+      "status": "missing",
+      "existing": [
+        "Callout",
+        "SignalPath"
+      ],
+      "plan": "SVG/three arc-arrow component with draw-on progress and per-instance colour; anchors projected from 3D.",
+      "refs": [
+        {
+          "slug": "drone-vide",
+          "title": "How a drone is built from nothing, one fix at a time",
+          "times": [
+            32.9,
+            40.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "signal-pulse-cable",
+      "name": "Light pulse along a cable",
+      "category": "diagram",
+      "description": "Red glowing pulses travel along a cable into the device; in the last diagram the pulse takes a bypass route into a container.",
+      "howItWorks": "Bright head with fading tail moving along a path; colour red for hostile traffic.",
+      "whenToUse": "Show traffic arriving and its route.",
+      "status": "have",
+      "existing": [
+        "SignalPath"
+      ],
+      "plan": "Use SignalPath with red packetColor and glow filter; add tail-length prop.",
+      "refs": [
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            62.2,
+            82
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vision-cone-sensor",
+      "name": "Sensor vision cone",
+      "category": "diagram",
+      "description": "A translucent cone projects from a sensor to the floor; arrows show drift and the correction.",
+      "howItWorks": "Cone fades in on the sensor word; red arrows for drift, green for correction.",
+      "whenToUse": "Explaining what a sensor sees.",
+      "status": "missing",
+      "existing": [],
+      "plan": "Three.js cone mesh with additive material + arrow overlays.",
+      "refs": [
+        {
+          "slug": "drone-vide",
+          "title": "How a drone is built from nothing, one fix at a time",
+          "times": [
+            93,
+            98.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voronoi-territories",
+      "name": "Nearest-centre territories painted on the ground",
+      "category": "diagram",
+      "description": "Each centroid's region is filled with its colour and labelled with a member count; regions update as centroids move.",
+      "howItWorks": "Voronoi cells clipped to the road/field, low-opacity fills with thin borders; counts on pins; transitions per round.",
+      "whenToUse": "Assignment steps in clustering, service areas, nearest-neighbour logic.",
+      "status": "missing",
+      "existing": [],
+      "plan": "SVG `VoronoiField` using d3-delaunay (review licence: ISC) over seeded points; animate centroid positions per round with settle(); usable flat or as a texture on the three road plane.",
+      "refs": [
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            33,
+            39,
+            97
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zone-morph-probability",
+      "name": "Probability-weighted region morph",
+      "category": "diagram",
+      "description": "The predicted key's region swells into a rounded blob while neighbour regions are compressed, without the drawn keys moving.",
+      "howItWorks": "Region boundaries are recomputed from per-key weights and the outline path is interpolated between states; the winning zone gets a brighter fill and glow. Percent labels on keys explain the weights.",
+      "whenToUse": "Showing adaptive or weighted decision boundaries: prediction, nearest-neighbour, load balancing, attention.",
+      "status": "missing",
+      "existing": [],
+      "plan": "Compute a weighted Voronoi (power diagram) over key centres in TS (d3-delaunay is MIT; review before adding, or implement grid-sampling argmin of distance/weight and marching-squares outlines). Interpolate weights over frames with EASE.out so outlines morph smoothly; render rounded paths with SVG and a feGaussianBlur glow.",
+      "refs": [
+        {
+          "slug": "ig-dez-ddqmwfe",
+          "title": "How a phone keyboard secretly resizes its invisible touch targets",
+          "times": [
+            31,
+            33,
+            72
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flip-underside-reveal",
+      "name": "Part lifts and flips to show its underside",
+      "category": "exploded-view",
+      "description": "Memory package lifts off and rotates to show its solder-ball grid, labelled, then the view continues into macro.",
+      "howItWorks": "3D rotation about one edge while the camera pushes in; label appears after the flip.",
+      "whenToUse": "When the physical attachment method is the point (soldered, bonded, socketed).",
+      "status": "missing",
+      "existing": [],
+      "plan": "CSS 3D/SVG: two faces (top texture, BGA dot grid) on a `rotateX` card with perspective; or three box with two materials.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            36,
+            36.033
+          ]
+        }
+      ]
+    },
+    {
+      "id": "device-flip-teardown",
+      "name": "Device flips over and opens",
+      "category": "hardware",
+      "description": "Laptop centres, closes, flips over its horizontal axis to the underside, and the bottom panel disappears to reveal the board.",
+      "howItWorks": "3D rotation ~180 degrees, then panel opacity out.",
+      "whenToUse": "Entering 'how does it work inside' from a consumer object.",
+      "status": "needs-tool",
+      "existing": [],
+      "plan": "Procedural three laptop (boxes + rounded edges) with a board texture inside; or SVG two-face card flip. A real-looking chassis needs an original/licensed 3D model.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            5.567
+          ]
+        }
+      ]
+    },
+    {
+      "id": "port-panel-status",
+      "name": "Hardware port panel as state display",
+      "category": "hardware",
+      "description": "Chunky numbered port blocks with LED bars and process tags; open = green glow, closed = grey/amber, disallowed = dimmed.",
+      "howItWorks": "Same panel recurs across the video as the state anchor: flashes amber when closed ports answer, isolates three when only needed ports remain, dims all but SSH, filtered labels when firewall on.",
+      "whenToUse": "Any on/off configuration story (ports, feature flags, permissions).",
+      "status": "partial",
+      "existing": [
+        "KeyMatrix",
+        "LevelMeter"
+      ],
+      "plan": "<PortPanel ports=[{n, proc, state}]> SVG: bevelled block, LED bar from LevelMeter, state transitions as colour/opacity tweens; original styling.",
+      "refs": [
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            29,
+            27.8,
+            69
+          ]
+        }
+      ]
+    },
+    {
+      "id": "file-tree-relocate",
+      "name": "File moved out of a public folder",
+      "category": "interface",
+      "description": "A two-section file tree: served web root (secrets file flagged red) vs home folder 'not served'; the file moves and gets a green check.",
+      "howItWorks": "Row slides between sections; red outline -> green tick.",
+      "whenToUse": "Configuration fixes that are about location.",
+      "status": "missing",
+      "existing": [
+        "AppWindow"
+      ],
+      "plan": "<FileTree sections moves=[{file, from, to, at}]> with row tween and status icon swap.",
+      "refs": [
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            77
+          ]
+        }
+      ]
+    },
+    {
+      "id": "log-row-highlight",
+      "name": "Log row highlight on the spoken token",
+      "category": "interface",
+      "description": "In a scrolling log, the row or token named in narration lights up (red for attacks, purple for crypto names, green for own IP).",
+      "howItWorks": "Row background tint fades in in 1-2 frames when the word is spoken; colour encodes meaning.",
+      "whenToUse": "Pointing at evidence inside dense text.",
+      "status": "partial",
+      "existing": [
+        "AppWindow",
+        "TextEditor",
+        "typed"
+      ],
+      "plan": "Add highlightRows=[{match, at, color}] to a <LogView> built on AppWindow; drive 'at' from transcript word times.",
+      "refs": [
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            50.2,
+            26.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phone-ui-state-machine",
+      "name": "Phone UI states as story beats",
+      "category": "interface",
+      "description": "A held phone cycles through original UI states (lock screen, incoming call, home screen, map, in-call, photo viewer, share sheet) to dramatise each claim.",
+      "howItWorks": "Same phone framing; screen content swaps on cue words; touch points shown with rings.",
+      "whenToUse": "Consumer-tech explainers where the user-facing symptom needs to be seen.",
+      "status": "partial",
+      "existing": [
+        "AppWindow"
+      ],
+      "plan": "PhoneFrame component (rounded body, notch, bezel) with screens as children; screen presets lock/call/home/map/in-call/share built in SVG; swap with crossfade keyed to word ids.",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            14.7,
+            61.2,
+            73.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prompt-typing",
+      "name": "Prompt typed into an assistant chat box",
+      "category": "interface",
+      "description": "A chat box where the request types out letter by letter in sync with the voice, then the send button lights",
+      "howItWorks": "Characters revealed by word timing; cursor blinks; chips appear below",
+      "whenToUse": "Any 'you just ask it' moment",
+      "status": "have",
+      "existing": [
+        "terminal-typing"
+      ],
+      "plan": "Reuse the typed-line component in a chat-box shell",
+      "refs": [
+        {
+          "slug": "ig-dgiucn-mfpg",
+          "title": "How one free GitHub repo lets an AI assistant read any website (repo-launch explainer)",
+          "times": [
+            38
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repo-hero-card",
+      "name": "GitHub repo hero card",
+      "category": "interface",
+      "description": "A sharp, real-looking repo card (owner/name, description, topic chips, language, licence, star button, a green FREE badge) over a blurred wall of other repo cards",
+      "howItWorks": "Foreground card at full contrast; background grid of the same card shape heavily blurred and darkened for depth; card pops in with scale",
+      "whenToUse": "Hook of any repo/tool video: name the repo and make it look real in the first second",
+      "status": "missing",
+      "existing": [
+        "src/components/brand/Logo.tsx"
+      ],
+      "plan": "RepoCard component fed from `gh api repos/<owner>/<repo>` (name, description, topics, language, licence, stars); blurred backdrop grid of generic cards",
+      "refs": [
+        {
+          "slug": "ig-dgiucn-mfpg",
+          "title": "How one free GitHub repo lets an AI assistant read any website (repo-launch explainer)",
+          "times": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "terminal-typing",
+      "name": "Typed code line",
+      "category": "interface",
+      "description": "Notebook cell types the one-line import, then output panels appear; also used for the CTA keyword typed into a comment box.",
+      "howItWorks": "Character reveal with caret, synced to the spoken word.",
+      "whenToUse": "Show minimal effort to adopt a tool; CTA keyword.",
+      "status": "have",
+      "existing": [
+        "TextEditor",
+        "typed"
+      ],
+      "plan": "Use typed() with per-character frames tied to word timestamps.",
+      "refs": [
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            105,
+            114.9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "touch-ripple-rings",
+      "name": "Touch rings / contact ellipses",
+      "category": "interface",
+      "description": "Thin circles mark contact points: ellipses on the grid, rings under pinch fingertips, rings on each raindrop (ghost touches).",
+      "howItWorks": "Stroke-only ellipses scale in at the contact, foreshortened on oblique views.",
+      "whenToUse": "Showing where the device registers input.",
+      "status": "missing",
+      "existing": [
+        "pop"
+      ],
+      "plan": "TouchRing: SVG ellipse with pop() scale and fading second ring; accepts perspective skew.",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            48,
+            64.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crosshair-tap-marker",
+      "name": "Crosshair tap marker",
+      "category": "label-callout",
+      "description": "A thin circle with a crosshair shows exactly where a touch landed, often straddling two keys, to make ambiguity visible.",
+      "howItWorks": "Marker scales in at the contact point as the finger lands; the resolved key then flashes white; zones may fade in to justify the result.",
+      "whenToUse": "Any precision/ambiguity story: taps, clicks, sensor readings, measurement error.",
+      "status": "missing",
+      "existing": [],
+      "plan": "TapMarker SVG: circle r animates 0 -> R with EASE.backOut, crosshair lines draw via stroke-dashoffset; pair with a key 'flash' state in TouchKeyboard.",
+      "refs": [
+        {
+          "slug": "ig-dez-ddqmwfe",
+          "title": "How a phone keyboard secretly resizes its invisible touch targets",
+          "times": [
+            4.2,
+            39.5,
+            69.6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "document-excerpt-magnify",
+      "name": "Source document fly-in with magnified excerpt",
+      "category": "label-callout",
+      "description": "A scanned paper page flies toward camera with motion blur; one line is lifted out and enlarged with key facts highlighted.",
+      "howItWorks": "Directional blur during scale/translate tween, settle; duplicate crop of the line scaled ~2x below the page with red highlight boxes.",
+      "whenToUse": "Citing a historical source or date with credibility.",
+      "status": "missing",
+      "existing": [
+        "Callout"
+      ],
+      "plan": "`DocumentCard` component: renders an original typeset page (or a licensed/public-domain scan supplied by the user), entry with CSS blur keyed to velocity, `excerpt` prop (line rect + highlight spans) that lifts and scales a clipped copy.",
+      "refs": [
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            18.3,
+            19,
+            63.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mono-spec-labels",
+      "name": "Three-line spec label with role line",
+      "category": "label-callout",
+      "description": "Small tracked caps name, then model/spec line, then the metaphor role line, joined to the object by a thin leader.",
+      "howItWorks": "Lines reveal top-down; the role line lands on the narration word that names the role.",
+      "whenToUse": "Whenever a real component stands in for a metaphor - ties the metaphor back to the real part.",
+      "status": "partial",
+      "existing": [
+        "src/components/diagrams/Callout.tsx"
+      ],
+      "plan": "Add a `lines: [{text, weight, delayWordId}]` variant to Callout with tracked-caps first line and word-synced line reveals.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            10.2,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-name-label-pop",
+      "name": "Part-name label pop",
+      "category": "label-callout",
+      "description": "A huge heavy yellow word with a dark outline pops in the upper third on the word that names the part, then shrinks out.",
+      "howItWorks": "Letters build in quickly (B, R, A… within ~0.2 s), hold ~1 s, scale down on exit; a pop SFX lands on the entrance. Also used for big numbers with a small white unit line under them.",
+      "whenToUse": "Naming each component or a key number in a build/mechanism explainer.",
+      "status": "partial",
+      "existing": [
+        "projects/keyboard-build-test/scenes/index.tsx BuildShot labels (built, not rendered)",
+        "stamp-slam"
+      ],
+      "plan": "Generic PartLabel overlay: per-letter stagger entrance, backOut scale, shrink exit, optional unit line; pop SFX via fv audio plan.",
+      "refs": [
+        {
+          "slug": "drone-vide",
+          "title": "How a drone is built from nothing, one fix at a time",
+          "times": [
+            61.1,
+            75,
+            81,
+            89
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spec-citation-microtext",
+      "name": "Primary-source citation microtext",
+      "category": "label-callout",
+      "description": "A one-line, small mono quote of the relevant standard section sits above the diagram.",
+      "howItWorks": "Low-contrast grey microtext; readable on pause, ignorable in flow.",
+      "whenToUse": "Back a surprising technical claim without slowing the edit.",
+      "status": "missing",
+      "existing": [
+        "SceneOverlays"
+      ],
+      "plan": "Add a 'source' overlay slot: mono 18px at 45% opacity, fed from the research citations file (never invented).",
+      "refs": [
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glint-sweep",
+      "name": "Light sweep across a finished surface",
+      "category": "lighting",
+      "description": "A soft vertical light band sweeps across the roof once the build-up finishes.",
+      "howItWorks": "Skewed white gradient band, additive blend, clipped to the object.",
+      "whenToUse": "Punctuate 'complete' moments.",
+      "status": "missing",
+      "existing": [],
+      "plan": "`GlintSweep` overlay: linearGradient rect translating across a clipPath of the object over ~10 frames, mixBlendMode screen.",
+      "refs": [
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            13.9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glow-emission",
+      "name": "Coloured underglow on a black void",
+      "category": "lighting",
+      "description": "Objects float in pure black with soft coloured light pools matching each actor (purple, green, gold).",
+      "howItWorks": "Radial gradients under objects plus emissive surfaces; heavy vignette top/bottom during macros.",
+      "whenToUse": "Dark-stage tech explainers.",
+      "status": "partial",
+      "existing": [
+        "src/components/backgrounds/Stage.tsx"
+      ],
+      "plan": "Add `underglow` prop: array of {x, y, r, color} radial pools tied to actor colours.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            44.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lens-flare-sun",
+      "name": "Sun entrance with star-burst flare",
+      "category": "lighting",
+      "description": "A bright sun with radial rays enters frame and the satellite panels brighten in response.",
+      "howItWorks": "Radial gradient core + thin ray quads; panel layer brightness keyed to sun position.",
+      "whenToUse": "Energy/solar beats.",
+      "status": "partial",
+      "existing": [
+        "Stage (glow, vignette)"
+      ],
+      "plan": "`SunFlare` SVG: radialGradient core, 6-8 rotated thin gradient rays, slow rotation; drive target brightness via a shared `light` prop.",
+      "refs": [
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            58.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magnifier-lens",
+      "name": "Magnifier lens",
+      "category": "macro-zoom",
+      "description": "Two uses: (1) a circle grows from the object and reveals a different map layer at the same scale underneath for a size comparison; (2) a small glass bubble with a light cone hovers over each roof zone showing that zone's icon, swapping with a blur as each stage is named.",
+      "howItWorks": "Circular mask with feathered edge animating radius; content inside is a second scene layer registered to the same coordinates. Bubble: circle with glass rim, icon inside, conic light cone to the target zone; icon swap via quick blur-out/blur-in.",
+      "whenToUse": "Scale comparisons ('as big as X') and stepping through parts of a whole on successive keywords.",
+      "status": "have",
+      "existing": [
+        "src/components/diagrams/MagnifierLens.tsx",
+        "SceneTransition (iris)",
+        "Camera"
+      ],
+      "plan": "Add `LensReveal` overlay: SVG clipPath circle with radial-gradient mask, props `center`, `radiusIn/Out`, `inner` (ReactNode rendered with the same transform as base). Add `SpotBubble` component: glass circle (two stroke rings + inner gradient), icon slot, trapezoid gradient cone; `items[{at, icon, target}]` swaps with 4-frame blur.",
+      "refs": [
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            3,
+            4.8,
+            65.1,
+            65.8
+          ]
+        }
+      ],
+      "usage": "<MagnifierLens x y r focus zoom t inside={<Inner/>}><Outer/></MagnifierLens>"
+    },
+    {
+      "id": "material-knit-cloth",
+      "name": "Knit fabric macro with conductive thread",
+      "category": "material",
+      "description": "The glove is rendered as visible knit loops; at macro scale one row of loops turns white and then glowing gold as it conducts.",
+      "howItWorks": "Repeating loop tile with ambient occlusion; emissive ramp on the conductive subset.",
+      "whenToUse": "Material-level explanations (fabric, mesh, fibre).",
+      "status": "needs-tool",
+      "existing": [],
+      "plan": "SVG pattern of V-shaped loops with gradient shading for 2D; for 3D, three.js TubeGeometry along a knit-stitch curve instanced in rows; emissive colour lerp for the conductive row.",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            68,
+            69.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "material-water-droplet",
+      "name": "Glossy water droplet",
+      "category": "material",
+      "description": "A clear dome with bright rim highlights sitting on the glass, arcs visible through it.",
+      "howItWorks": "Transparent fill, specular highlight arcs, refraction hint.",
+      "whenToUse": "Liquids on surfaces.",
+      "status": "missing",
+      "existing": [],
+      "plan": "SVG Droplet: half-ellipse with radial gradient, two white highlight arcs, slight wobble.",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            62.6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "specular-sheen-sweep",
+      "name": "Glossy sheen sweep on a hero part",
+      "category": "material",
+      "description": "A soft diagonal highlight passes across the chip lid, making it read as polished metal/glass.",
+      "howItWorks": "Gradient band masked to the object, translated diagonally over ~0.3-0.5 s.",
+      "whenToUse": "First reveal of a hero component.",
+      "status": "missing",
+      "existing": [],
+      "plan": "Wrapper `SheenSweep` using an SVG linearGradient in a mask/clipPath of the child bounds, x driven by `progress`.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            28.4,
+            29.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "slow-motion-badge",
+      "name": "Slow-motion badge",
+      "category": "pacing",
+      "description": "A small clock icon + SLOW MOTION label top-centre while the action slows for a diagram.",
+      "howItWorks": "Badge on for the diagram span; action slowed so overlays read.",
+      "whenToUse": "Fast physical events that need explaining (spin, impact, bounce).",
+      "status": "missing",
+      "existing": [],
+      "plan": "Badge overlay + time-scale helper for scene-local frames.",
+      "refs": [
+        {
+          "slug": "drone-vide",
+          "title": "How a drone is built from nothing, one fix at a time",
+          "times": [
+            32.8,
+            40.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transition-in-silence-gap",
+      "name": "Scene changes placed in narration gaps",
+      "category": "pacing",
+      "description": "Most big visual changes happen in the short digital-silence gaps between sentences.",
+      "howItWorks": "Gap 12.45-12.70 vs peak 12.4; 30.20-30.45 vs 30.167; 40.20-40.40 vs 40.1; 51.00-51.20 vs 51.1; 72.65-72.85 vs cut 72.6; 79.70-79.90 vs cut 79.633.",
+      "whenToUse": "Every section boundary; avoids visual changes stepping on words.",
+      "status": "partial",
+      "existing": [
+        "timeline.ts word timing"
+      ],
+      "plan": "Timeline helper that snaps scene boundaries to the nearest inter-sentence gap and starts the transition ~1-2 frames before the gap.",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            30.167
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ambient-particles",
+      "name": "Ambient weather / dust particles",
+      "category": "particles",
+      "description": "Sparkles rising during the pen press, snowflakes in winter shots, rain streaks in the rain beat.",
+      "howItWorks": "Sparse, slow, low-opacity particles matching scenario mood.",
+      "whenToUse": "Setting context without extra objects.",
+      "status": "have",
+      "existing": [
+        "ParticleForm drift",
+        "Stage dust",
+        "Stage (dust)"
+      ],
+      "plan": "Add snow and rain presets to Stage particle layer (seeded, deterministic).",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            3.6,
+            61
+          ]
+        }
+      ]
+    },
+    {
+      "id": "courier-traffic-flow",
+      "name": "Courier traffic on a narrow road",
+      "category": "particles",
+      "description": "Tiny vehicles carrying copies queue along one road between buildings; bandwidth labels contrast the fast local link and the slow shared bus; the road glows orange when 'waste' is said.",
+      "howItWorks": "Instanced tokens moving along a path with spacing and speed; congestion shown by tight queue; colour change for heat.",
+      "whenToUse": "Explaining bottlenecks, latency, data movement, copying overhead.",
+      "status": "have",
+      "existing": [
+        "src/components/particles/ParticleForm.tsx (FlowAlongPath)",
+        "src/components/diagrams/SignalPath.tsx"
+      ],
+      "plan": "Extend SignalPath with `tokens: {count, spacing, speed, icon}` along an SVG/three path and a `heat` prop that tints the path orange with a bloom glow.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            21.1,
+            23,
+            25
+          ]
+        }
+      ],
+      "usage": "<FlowAlongPath points=[…] speed={6} color />"
+    },
+    {
+      "id": "ticket-flood-pile",
+      "name": "Volume as a physical pile of slips",
+      "category": "particles",
+      "description": "Thousands of small red-and-white slips gush out of the server and pile up in front of it.",
+      "howItWorks": "Particle emitter at the device front; slips fall with gravity and accumulate into a mound; followed by a stat card landing on top.",
+      "whenToUse": "Make an abstract count (attempts, requests, emails) feel heavy.",
+      "status": "missing",
+      "existing": [],
+      "plan": "<SlipFlood seed count> in SVG or three: deterministic ballistic paths with per-particle landing height sampled from a mound profile (no live physics); stagger emission; textured small rects.",
+      "refs": [
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            11,
+            11.7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bed-dropout-before-turn",
+      "name": "Audio dropout before the turn",
+      "category": "sound",
+      "description": "Brief near-silence just before the pivot word.",
+      "howItWorks": "RMS falls to ~-55..-58 dBFS (vs ~-36 dBFS typical gaps) right before the turn.",
+      "whenToUse": "Before 'but' turns and the final thesis.",
+      "status": "partial",
+      "existing": [
+        "src/compositions/Production.tsx (music ducking)"
+      ],
+      "plan": "Add `musicDropouts: [{wordId, preMs}]` to the storyboard; gain to -inf for ~200-300 ms before the cue word.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            25.25,
+            59.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voice-sfx-no-music",
+      "name": "Voice + SFX, no music bed",
+      "category": "sound",
+      "description": "Narration and dense sound effects only; no music under the voice.",
+      "howItWorks": "Effects land on label pops and transitions; voice stays dry and forward.",
+      "whenToUse": "Fast, information-dense explainers.",
+      "status": "partial",
+      "existing": [
+        "fv audio plan / mix"
+      ],
+      "plan": "Brand/project audio preference: music off, SFX density high.",
+      "refs": [
+        {
+          "slug": "drone-vide",
+          "title": "How a drone is built from nothing, one fix at a time",
+          "times": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analogy-diorama",
+      "name": "Concrete analogy diorama for abstract data",
+      "category": "story",
+      "description": "Data points become homes along a road, clusters become towns, centroids become pizza shops; the actual algorithm then runs inside this miniature world.",
+      "howItWorks": "Points morph into a road-shaped layout, are re-skinned as low-poly houses up close, and pins act as centroids; HUD keeps the real metric (error, round) visible so the analogy stays honest.",
+      "whenToUse": "Explaining iterative algorithms or optimisation to non-specialists.",
+      "status": "missing",
+      "existing": [
+        "Stage",
+        "Callout"
+      ],
+      "plan": "New three scene `RoadDiorama`: plane road, instanced box-houses (LOD: points far, houses near), pin meshes, ground territory polygons; driven by a precomputed deterministic k-means/mini-batch/EMA simulation JSON so frames are reproducible.",
+      "refs": [
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            27,
+            29,
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "id": "balance-scale-dilemma",
+      "name": "Balance scale poll",
+      "category": "story",
+      "description": "A brass scale with a question medallion holds two labelled weights (positive / negative outcome) and tips as each side is named, ending balanced to invite the viewer's vote.",
+      "howItWorks": "Beam rotation keyed to option words; pans hang vertically (counter-rotate).",
+      "whenToUse": "Closing question / debate CTA.",
+      "status": "missing",
+      "existing": [],
+      "plan": "`BalanceScale` SVG: beam group rotate(angle(frame)) with spring settle; pans translate to beam ends and stay upright; labels as props; `tips[{at, side}]`.",
+      "refs": [
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            89.8,
+            90.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bookend-callback",
+      "name": "Return to the opening comparison",
+      "category": "story",
+      "description": "The 16 GB vs 32 GB devices return near the end and explode into their internal parts to show the thesis.",
+      "howItWorks": "Same layout and tags as the hook; new information layered on top.",
+      "whenToUse": "Closing the loop on a paradox hook.",
+      "status": "partial",
+      "existing": [
+        "skills fv-scriptwriting / fv-storyboard"
+      ],
+      "plan": "Storyboard rule: final beat reuses hook layout id with an added overlay; add to storyboard skill checklist.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            57.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disassemble-loop-ending",
+      "name": "Disassemble to loop",
+      "category": "story",
+      "description": "The finished object bursts into its parts, which settle into the opening shot, so the video loops.",
+      "howItWorks": "Parts scatter outward and the camera returns to the first framing as the last words end.",
+      "whenToUse": "Endings for build videos meant to replay.",
+      "status": "missing",
+      "existing": [
+        "exploded-view-stack",
+        "scatter-to-form"
+      ],
+      "plan": "Reverse scatter-to-form ending + match framing to scene 1.",
+      "refs": [
+        {
+          "slug": "drone-vide",
+          "title": "How a drone is built from nothing, one fix at a time",
+          "times": [
+            101.2,
+            101.7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "doc-range-fixtures",
+      "name": "Safe fictional fixtures",
+      "category": "story",
+      "description": "All IPs come from documentation ranges, domains are example.com subdomains, secrets are marked EXAMPLE.",
+      "howItWorks": "Realism without exposing real infrastructure.",
+      "whenToUse": "Any security or ops topic.",
+      "status": "missing",
+      "existing": [],
+      "plan": "Add a fixtures helper (doc IP ranges, example domains, fake keys) and a QC lint that flags non-documentation IPs or key-like strings in scene props.",
+      "refs": [
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            1,
+            61
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence-card-sequence",
+      "name": "Credibility card sequence",
+      "category": "story",
+      "description": "Source person card with name and role, then a book with year, then a patent drawing slid up and panned, each arriving as its noun is spoken.",
+      "howItWorks": "Cards enter from the side or bottom with ease-out; the patent card scrolls vertically to the relevant figure and highlights regions.",
+      "whenToUse": "Mid-video authority beat after the mechanism is understood, before the second trick.",
+      "status": "missing",
+      "existing": [
+        "Callout",
+        "countUp"
+      ],
+      "plan": "SourceCard / DocumentCard components with a scroll window; only use licensed or self-drawn assets (e.g. our own redrawn diagram labelled 'after patent fig.'), never scraped portraits.",
+      "refs": [
+        {
+          "slug": "ig-dez-ddqmwfe",
+          "title": "How a phone keyboard secretly resizes its invisible touch targets",
+          "times": [
+            55.7,
+            58.7,
+            59.733
+          ]
+        }
+      ]
+    },
+    {
+      "id": "metaphor-stand-ins",
+      "name": "Components re-cast as metaphor props",
+      "category": "story",
+      "description": "CPU and GPU dies become chairs around a table; memory becomes the table; data becomes a paper document; the GPU 'reads' it with a scan beam that turns text green.",
+      "howItWorks": "Keep each actor's colour and chip texture on the new prop so identity survives the metaphor change.",
+      "whenToUse": "Second-layer metaphor that shows the new behaviour, after the first metaphor showed the problem.",
+      "status": "missing",
+      "existing": [],
+      "plan": "SVG/three `MeetingTable` scene: ellipse table with rim glow, actor seats coloured from actor map, `Document` card with line rows whose fill transitions colour on a word cue, `ScanBeam` cone from seat to card.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            42.5,
+            45.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "naive-build-hook",
+      "name": "Wrong-on-purpose build hook",
+      "category": "story",
+      "description": "Opens on a deliberately naive version of the object and calls it finished, so viewers stay to see it corrected.",
+      "howItWorks": "First line states the naive build as if complete while a question-mark label pops over it; the correction starts within 3 s.",
+      "whenToUse": "Hooks for build-from-nothing explainers; works when the naive version is visibly silly.",
+      "status": "missing",
+      "existing": [
+        "question-hook"
+      ],
+      "plan": "Variant of question-hook: naive claim + '?' label; add to hook-styles.md as a user style once approved.",
+      "refs": [
+        {
+          "slug": "drone-vide",
+          "title": "How a drone is built from nothing, one fix at a time",
+          "times": [
+            0,
+            2.8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numbered-card-fan",
+      "name": "Numbered card fan",
+      "category": "story",
+      "description": "Three tilted red cards numbered 1-3 fan out on 'three things'; each chapter opens with its card lifted alone",
+      "howItWorks": "Cards rotate from a stack to a fan with stagger; chapter card scales up then shrinks into a small tab in the header",
+      "whenToUse": "Listicle structure, so viewers know how many beats remain",
+      "status": "missing",
+      "existing": [],
+      "plan": "NumberCards component: N cards, fan(t), focus(i); header ChapterTabs",
+      "refs": [
+        {
+          "slug": "ig-dgiucn-mfpg",
+          "title": "How one free GitHub repo lets an AI assistant read any website (repo-launch explainer)",
+          "times": [
+            19.8,
+            32,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problem-fix-build-chain",
+      "name": "Problem → fix build chain",
+      "category": "story",
+      "description": "The object is assembled from nothing; every new part is added because the previous build visibly fails.",
+      "howItWorks": "Each beat runs naive state → 'but' + the failure shown on screen → 'so you add' the part → the part is named. 9–10 links in 100 s; each fix exposes the next problem, so there is always an open question.",
+      "whenToUse": "Explaining any device made of parts (drones, keyboards, fridges, phones) to a general audience.",
+      "status": "missing",
+      "existing": [],
+      "plan": "Script rule in fv-scriptwriting: beat template naive→but→so→name, one visible failure per link; storyboard one scene per link.",
+      "refs": [
+        {
+          "slug": "drone-vide",
+          "title": "How a drone is built from nothing, one fix at a time",
+          "times": [
+            21.1,
+            56.7,
+            72.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "question-hook",
+      "name": "Hypothetical + instant first-person answer",
+      "category": "story",
+      "description": "Opens with a what-if, answers it at once with a precise measured number, then states the theme.",
+      "howItWorks": "Question 0-2.7 s, answer with number by 5.8 s, theme line by 7.8 s.",
+      "whenToUse": "Experiment/result stories.",
+      "status": "have",
+      "existing": [
+        "fv-scriptwriting skill"
+      ],
+      "plan": "Template: what-if / I did it / number / theme in <8 s.",
+      "refs": [
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recurring-scenario-anchor",
+      "name": "Recurring real-world scenario",
+      "category": "story",
+      "description": "The gloved winter call returns after each mechanism beat (12.4, 57.6, 66.3, 72.6) and finally resolves when the call is answered.",
+      "howItWorks": "Same framing of hand + phone each time; only the screen state changes.",
+      "whenToUse": "Long mechanism explanations needing a concrete thread.",
+      "status": "partial",
+      "existing": [
+        "storyboard scenes"
+      ],
+      "plan": "Storyboard convention: an 'anchor' scene template reused with screen-state prop.",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            72.6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recursive-cta-reveal",
+      "name": "CTA: zoom out to reveal the video playing in a phone",
+      "category": "story",
+      "description": "At the end the explainer itself is seen inside a short-video app on a phone; a finger taps Follow and Share, picks a contact and sends.",
+      "howItWorks": "Hard cut to a framed phone UI whose video area shows the last scene; UI actions timed to the CTA verbs.",
+      "whenToUse": "Endings where the CTA should be demonstrated rather than stated, and tied back to the topic (touch).",
+      "status": "missing",
+      "existing": [
+        "AppWindow"
+      ],
+      "plan": "Render previous scene into a nested <Sequence> inside PhoneFrame's video slot (Remotion nested composition), add generic original short-video UI chrome and a share sheet with placeholder avatars.",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            79.633,
+            80.9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "semantic-color-coding",
+      "name": "Semantic colour coding",
+      "category": "story",
+      "description": "CPU is always purple, GPU green, memory gold, waste/negation red. The same colours appear on buildings, die regions, chairs, glows, rays and the caption keyword boxes.",
+      "howItWorks": "A fixed palette map keyed by concept; every visual and caption keyword referencing the concept uses that hue.",
+      "whenToUse": "Any explainer with 2-4 recurring actors that change form across metaphors.",
+      "status": "have",
+      "existing": [
+        "CaptionTrack keywordColors",
+        "storyboard captions.keywordColors",
+        "src/components/captions/CaptionTrack.tsx (single selectionStroke colour)",
+        "src/components/captions/presets.ts"
+      ],
+      "plan": "Add a storyboard-level `actors` map {id: color}; let CaptionTrack accept `keywordColors: Record<wordId, color>` resolved from actor tags so the box stroke/handles take the actor colour; expose the same map to scene components via context.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            9.16,
+            12,
+            35.2,
+            38.9
+          ]
+        }
+      ],
+      "usage": "storyboard captions.keywordColors: { '<wordId>': '#hex' } + same hex in scene props"
+    },
+    {
+      "id": "ff-badge-stage-jump",
+      "name": "Fast-forward / rewind stage jump",
+      "category": "transition",
+      "description": "Instead of cutting between build stages, a ⏩ badge appears and the picture jumps ahead; ⏪ rewinds a failure back to the working state.",
+      "howItWorks": "Small white double-arrow badge top-centre for ~0.2–0.5 s while the camera keeps moving; the object changes state under it. Rewind uses the reversed arrows over a reversed move.",
+      "whenToUse": "Skipping assembly time in a continuous single-set film without hard cuts.",
+      "status": "missing",
+      "existing": [
+        "SceneTransition"
+      ],
+      "plan": "Add transition type 'ff-jump' (badge overlay + speed-ramped blend) and 'rewind' to SceneTransition.",
+      "refs": [
+        {
+          "slug": "drone-vide",
+          "title": "How a drone is built from nothing, one fix at a time",
+          "times": [
+            15.9,
+            24.7,
+            50.7,
+            98.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "follow-tilt-transition",
+      "name": "Camera follows a launched object into a new world",
+      "category": "transition",
+      "description": "A rocket launches from the roof and the camera tilts up with it, passing through the sky into black space with Earth's horizon below; later the reverse tilt-down through a star streak returns to the ground.",
+      "howItWorks": "Vertical camera move tied to the object's trajectory; background layers (ground, sky, space) stacked vertically and scrolled.",
+      "whenToUse": "Changing location while keeping causality (this thing goes there).",
+      "status": "partial",
+      "existing": [
+        "SceneTransition (whip-up, push-up)",
+        "Camera"
+      ],
+      "plan": "Add `follow-vertical` transition: both scenes in one tall stacked canvas; offsetY = trajectory(frame) with motion blur (SVG feGaussianBlur stdDeviation on y proportional to velocity) and star streaks during the move.",
+      "refs": [
+        {
+          "slug": "ig-dgsla9rh9y3",
+          "title": "Why a planned mega chip-fab is less about size than about compute demand",
+          "times": [
+            54.5,
+            62.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glitch-streak-transition",
+      "name": "Vertical streak glitch exit",
+      "category": "transition",
+      "description": "Final 3D image breaks into vertical smeared streaks for ~2 frames before the CTA UI.",
+      "howItWorks": "Vertical directional blur/slice offset on the outgoing frame.",
+      "whenToUse": "Signalling the switch from content to CTA.",
+      "status": "partial",
+      "existing": [
+        "SceneTransition blur/whip-up"
+      ],
+      "plan": "Add 'streak' type: SVG feDisplacementMap with vertical noise or column slices offset in Y, 4-6 frames.",
+      "refs": [
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            114.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iris-circle-transition",
+      "name": "Circle iris transition",
+      "category": "transition",
+      "description": "A circle grows from the centre (a ball drops, then a dark disc expands) to swap worlds",
+      "howItWorks": "Circle mask radius eased from 0 to the frame diagonal over ~6 frames",
+      "whenToUse": "Into a list/chapter beat",
+      "status": "missing",
+      "existing": [],
+      "plan": "SceneTransition type `iris` (clip-path circle) with a configurable centre",
+      "refs": [
+        {
+          "slug": "ig-dgiucn-mfpg",
+          "title": "How one free GitHub repo lets an AI assistant read any website (repo-launch explainer)",
+          "times": [
+            18.7,
+            47
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scale-into-device",
+      "name": "Chip shrinks into a see-through laptop",
+      "category": "transition",
+      "description": "The hero chip scales down and drops into a transparent laptop that then lights its screen with real workloads.",
+      "howItWorks": "Scale + translate of the chip into a slot inside a semi-transparent chassis, then screen content fades in.",
+      "whenToUse": "Returning from component detail to everyday consequence.",
+      "status": "partial",
+      "existing": [
+        "src/components/interfaces/AppWindow.tsx"
+      ],
+      "plan": "SVG laptop outline with translucent body + slot rect; chip element animates to slot rect; AppWindow content fades into screen.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            50.9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shared-element-morph",
+      "name": "Shared-element morph between windows",
+      "category": "transition",
+      "description": "One UI element survives the transition: the search box becomes a highlighted log row; a log line becomes a pill under the big number; a profile becomes a feed card.",
+      "howItWorks": "Outgoing card darkens/shrinks while the persistent element tweens position/size to its slot in the incoming card; ~0.2 s.",
+      "whenToUse": "Chain of 'this leads to that' evidence screens.",
+      "status": "missing",
+      "existing": [
+        "SceneTransition",
+        "AppWindow"
+      ],
+      "plan": "<MorphPair from to keyRect>: render both cards; interpolate the keyed element's rect and the containers' opacity/scale; usable inside a scene or as a SceneTransition type 'morph'.",
+      "refs": [
+        {
+          "slug": "ig-dgvwaobbxmv",
+          "title": "How fast bots find and probe a freshly exposed cloud server",
+          "times": [
+            40.6,
+            35.8,
+            84.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shatter-reveal",
+      "name": "Board shatters to isolate the hero part",
+      "category": "transition",
+      "description": "A ring highlights the hero chip, a grid overlays the board, then everything except the chip breaks into tilted shards and falls away.",
+      "howItWorks": "Split surrounding plate into shards; each rotates/translates outward with stagger; hero stays fixed.",
+      "whenToUse": "On a paradigm-shift line (the old layout is thrown away).",
+      "status": "missing",
+      "existing": [],
+      "plan": "SVG `ShatterReveal` wrapper: clipPath tiles (grid or seeded Voronoi via d3-delaunay if licence-checked, else grid), each tile transform = rotate/translate/opacity by `stagger` from the hero outward; hero rendered on top unclipped.",
+      "refs": [
+        {
+          "slug": "ig-dfzvd7dmpgl",
+          "title": "Why shared on-package memory beats a bigger RAM number",
+          "times": [
+            27,
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "id": "whiteout-location-change",
+      "name": "White flash location change",
+      "category": "transition",
+      "description": "A brief warm-white flash replaces the frame to move to a new location.",
+      "howItWorks": "~2–3 frames of near-white between locations.",
+      "whenToUse": "Changing location (outside → inside) without breaking the single-set feel.",
+      "status": "missing",
+      "existing": [
+        "SceneTransition"
+      ],
+      "plan": "Add 'flash' transition type (white crossfade in/out).",
+      "refs": [
+        {
+          "slug": "drone-vide",
+          "title": "How a drone is built from nothing, one fix at a time",
+          "times": [
+            90.6,
+            98.6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formula-overlay",
+      "name": "Formula chip with live substitution",
+      "category": "typography",
+      "description": "An update formula sits in a dark chip with variables tinted blue and a one-line gloss; its text changes when the narration sets parameters, collapsing to the special case.",
+      "howItWorks": "Formula rendered as typeset text; segments swap/cross-fade on keyword times; red tag marks the collapsed form.",
+      "whenToUse": "When a single equation is the core idea and its parameters drive the visual.",
+      "status": "missing",
+      "existing": [
+        "typed"
+      ],
+      "plan": "`FormulaChip` using KaTeX (MIT) pre-rendered to HTML/SVG, with segment ids that can morph/cross-fade and be colour-tagged.",
+      "refs": [
+        {
+          "slug": "ig-dgfotrkhigx",
+          "title": "How a new clustering method beats classic k-means in a tenth of the passes",
+          "times": [
+            84,
+            110,
+            113
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sourced-stat-card",
+      "name": "Stat callout with tiny source line",
+      "category": "typography",
+      "description": "Large bold number with a short unit phrase and a tiny grey attribution line underneath (scans-per-second card; less-than-1-pF callout).",
+      "howItWorks": "Number in heavy sans, unit in medium weight, source in small grey text, positioned in empty corner of the diagram.",
+      "whenToUse": "Whenever a specific figure is spoken or shown; keeps credibility without slowing pace.",
+      "status": "partial",
+      "existing": [
+        "Callout",
+        "countUp"
+      ],
+      "plan": "Extend Callout with variant 'stat' (value, unit, source) and require a research citation id so the source line is never invented.",
+      "refs": [
+        {
+          "slug": "ig-dew3kunm2v5",
+          "title": "Why a touchscreen ignores your gloves: capacitive sensing as missing charge",
+          "times": [
+            29.8,
+            75.6
+          ]
+        }
+      ]
+    }
+  ]
+}

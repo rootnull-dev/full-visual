@@ -1,0 +1,207 @@
+{
+ "engine": "kokoro",
+ "model": "hexgrad/Kokoro-82M",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lang": "a",
+ "sampleRate": 24000,
+ "duration": 8.45,
+ "tokens": [
+  {
+   "text": "Most",
+   "whitespace": " ",
+   "start": 0.275,
+   "end": 0.525,
+   "paragraph": 0
+  },
+  {
+   "text": "captions",
+   "whitespace": " ",
+   "start": 0.525,
+   "end": 1.113,
+   "paragraph": 0
+  },
+  {
+   "text": "shout",
+   "whitespace": " ",
+   "start": 1.113,
+   "end": 1.4,
+   "paragraph": 0
+  },
+  {
+   "text": "every",
+   "whitespace": " ",
+   "start": 1.4,
+   "end": 1.7,
+   "paragraph": 0
+  },
+  {
+   "text": "word",
+   "whitespace": "",
+   "start": 1.7,
+   "end": 2.3,
+   "paragraph": 0
+  },
+  {
+   "text": ".",
+   "whitespace": " ",
+   "start": 2.3,
+   "end": 2.438,
+   "paragraph": 0
+  },
+  {
+   "text": "These",
+   "whitespace": " ",
+   "start": 2.438,
+   "end": 2.75,
+   "paragraph": 0
+  },
+  {
+   "text": "follow",
+   "whitespace": " ",
+   "start": 2.75,
+   "end": 3.038,
+   "paragraph": 0
+  },
+  {
+   "text": "the",
+   "whitespace": " ",
+   "start": 3.038,
+   "end": 3.125,
+   "paragraph": 0
+  },
+  {
+   "text": "voice",
+   "whitespace": "",
+   "start": 3.125,
+   "end": 3.625,
+   "paragraph": 0
+  },
+  {
+   "text": ",",
+   "whitespace": " ",
+   "start": 3.625,
+   "end": 3.7,
+   "paragraph": 0
+  },
+  {
+   "text": "and",
+   "whitespace": " ",
+   "start": 3.7,
+   "end": 3.825,
+   "paragraph": 0
+  },
+  {
+   "text": "only",
+   "whitespace": " ",
+   "start": 3.825,
+   "end": 4.125,
+   "paragraph": 0
+  },
+  {
+   "text": "mark",
+   "whitespace": " ",
+   "start": 4.125,
+   "end": 4.362,
+   "paragraph": 0
+  },
+  {
+   "text": "the",
+   "whitespace": " ",
+   "start": 4.362,
+   "end": 4.487,
+   "paragraph": 0
+  },
+  {
+   "text": "idea",
+   "whitespace": " ",
+   "start": 4.487,
+   "end": 4.85,
+   "paragraph": 0
+  },
+  {
+   "text": "that",
+   "whitespace": " ",
+   "start": 4.85,
+   "end": 5.025,
+   "paragraph": 0
+  },
+  {
+   "text": "matters",
+   "whitespace": "",
+   "start": 5.025,
+   "end": 5.675,
+   "paragraph": 0
+  },
+  {
+   "text": ",",
+   "whitespace": " ",
+   "start": 5.675,
+   "end": 5.775,
+   "paragraph": 0
+  },
+  {
+   "text": "even",
+   "whitespace": " ",
+   "start": 5.775,
+   "end": 6.013,
+   "paragraph": 0
+  },
+  {
+   "text": "when",
+   "whitespace": " ",
+   "start": 6.013,
+   "end": 6.138,
+   "paragraph": 0
+  },
+  {
+   "text": "the",
+   "whitespace": " ",
+   "start": 6.138,
+   "end": 6.237,
+   "paragraph": 0
+  },
+  {
+   "text": "phrase",
+   "whitespace": " ",
+   "start": 6.237,
+   "end": 6.675,
+   "paragraph": 0
+  },
+  {
+   "text": "wraps",
+   "whitespace": " ",
+   "start": 6.675,
+   "end": 7.0,
+   "paragraph": 0
+  },
+  {
+   "text": "onto",
+   "whitespace": " ",
+   "start": 7.0,
+   "end": 7.287,
+   "paragraph": 0
+  },
+  {
+   "text": "two",
+   "whitespace": " ",
+   "start": 7.287,
+   "end": 7.5,
+   "paragraph": 0
+  },
+  {
+   "text": "lines",
+   "whitespace": "",
+   "start": 7.5,
+   "end": 8.2,
+   "paragraph": 0
+  },
+  {
+   "text": ".",
+   "whitespace": "",
+   "start": 8.2,
+   "end": 8.35,
+   "paragraph": 0
+  }
+ ]
+}

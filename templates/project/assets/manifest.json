@@ -1,0 +1,1 @@
+{ "assets": [], "_schema": "each asset: { file, kind, source: 'original'|'generated'|'licensed', generator?, prompt?, license, attribution?, url?, sha256 }" }

@@ -1,0 +1,12 @@
+{
+  "assets": [
+    {
+      "file": "scenes/*.tsx",
+      "kind": "procedural-3d",
+      "source": "original",
+      "generator": "Three.js r187 geometry + canvas textures built at render time (src/three kit)",
+      "license": "original",
+      "note": "generic objects (phone, transistor, lens, network nodes, battery cell); not modelled on any specific product; no downloads, no AI generation"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "criteria": ["curiosity", "specificity", "clarity", "accuracy", "visualizability"],
+  "hooks": [
+    { "id": "h1", "text": "Your headphones are secretly listening to the world, just so they can erase it.", "scores": { "curiosity": 5, "specificity": 4, "clarity": 5, "accuracy": 5, "visualizability": 5 }, "notes": "Paradox (listen → erase); tested in the 13 s benchmark." },
+    { "id": "h2", "text": "Silence is a sound your headphones have to make.", "scores": { "curiosity": 5, "specificity": 3, "clarity": 3, "accuracy": 4, "visualizability": 3 }, "notes": "Strong but abstract; 'make silence' overstates it." },
+    { "id": "h3", "text": "That quiet on the plane is two sounds fighting.", "scores": { "curiosity": 4, "specificity": 4, "clarity": 4, "accuracy": 4, "visualizability": 4 }, "notes": "Good image; 'fighting' is a loose metaphor for interference." },
+    { "id": "h4", "text": "Here's how noise-canceling headphones work.", "scores": { "curiosity": 1, "specificity": 2, "clarity": 5, "accuracy": 5, "visualizability": 2 }, "notes": "Generic; control option." }
+  ],
+  "selected": "h1",
+  "reason": "Highest combined curiosity and accuracy, maps to a concrete opening image (a 3D headphone with live mics), and continuity with the benchmark."
+}

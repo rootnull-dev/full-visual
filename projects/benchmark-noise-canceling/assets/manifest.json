@@ -1,0 +1,179 @@
+{
+ "assets": [
+  {
+   "file": "narration.wav",
+   "kind": "narration",
+   "source": "generated",
+   "generator": "Kokoro-82M via kokoro 0.9.4 (local), voice af_heart, speed 1.1",
+   "prompt": "script.md (narration text)",
+   "license": "Apache-2.0 model; output owned by the project",
+   "sha256": "0a417f6548a23e68119dd76169936c4300a4aa2c3e4b6bbd19adaea620176060"
+  },
+  {
+   "file": "public/sfx/chime.wav",
+   "kind": "sfx",
+   "source": "original",
+   "generator": "tools/python/sfx_synth.py (procedural)",
+   "license": "project-owned",
+   "sha256": "f895f95667fb75a6be9635d6d9525deaf78f86920a808eb9b4cd2bea47b9bf15"
+  },
+  {
+   "file": "public/sfx/click-soft.wav",
+   "kind": "sfx",
+   "source": "original",
+   "generator": "tools/python/sfx_synth.py (procedural)",
+   "license": "project-owned",
+   "sha256": "070913c33c465732ebbbc8a43cc3ae65079b6b920be417733ec61bd84121ddbf"
+  },
+  {
+   "file": "public/sfx/data-blips.wav",
+   "kind": "sfx",
+   "source": "original",
+   "generator": "tools/python/sfx_synth.py (procedural)",
+   "license": "project-owned",
+   "sha256": "5822cbbffb78367c2556c407b11e4956840b46a4c9dd1fdd37f8a933e80f1f1d"
+  },
+  {
+   "file": "public/sfx/hum-engine.wav",
+   "kind": "sfx",
+   "source": "original",
+   "generator": "tools/python/sfx_synth.py (procedural)",
+   "license": "project-owned",
+   "sha256": "e941f923856e32feb867eb47e2de2c5b6672725f87c785f05ce008cc6a2299ec"
+  },
+  {
+   "file": "public/sfx/impact-reveal.wav",
+   "kind": "sfx",
+   "source": "original",
+   "generator": "tools/python/sfx_synth.py (procedural)",
+   "license": "project-owned",
+   "sha256": "931f9976b4d8c1240712536d1fc5e099ec2fb4f503b5261b974b63a288271c60"
+  },
+  {
+   "file": "public/sfx/pop.wav",
+   "kind": "sfx",
+   "source": "original",
+   "generator": "tools/python/sfx_synth.py (procedural)",
+   "license": "project-owned",
+   "sha256": "86ed0a3662560bbff667e351486f57effeded134d60fe3135c19955e678a7f24"
+  },
+  {
+   "file": "public/sfx/swish.wav",
+   "kind": "sfx",
+   "source": "original",
+   "generator": "tools/python/sfx_synth.py (procedural)",
+   "license": "project-owned",
+   "sha256": "5aab4af651b7f66e612acb4fbd008954c436e119ee2eaf55fd643e712ca645d0"
+  },
+  {
+   "file": "public/sfx/tick.wav",
+   "kind": "sfx",
+   "source": "original",
+   "generator": "tools/python/sfx_synth.py (procedural)",
+   "license": "project-owned",
+   "sha256": "57b882c72a0388e25d66aae2ce16f6592f2939188c2a27be7aa63218da24ff5f"
+  },
+  {
+   "file": "public/sfx/whoosh.wav",
+   "kind": "sfx",
+   "source": "original",
+   "generator": "tools/python/sfx_synth.py (procedural)",
+   "license": "project-owned",
+   "sha256": "722a28abcb916842498b9b32e769bfe3304025cf513c335f7db4ef4379b1c974"
+  },
+  {
+   "file": "public/sfx/whoosh-soft.wav",
+   "kind": "sfx",
+   "source": "original",
+   "generator": "tools/python/sfx_synth.py (procedural)",
+   "license": "project-owned",
+   "sha256": "fb5d5634cad8b7c9ea0e71d17eac0e3702e25ca726c026841634ad41b4fd3cb9"
+  },
+  {
+   "file": "public/fonts/GoogleSans-Variable.ttf",
+   "kind": "font",
+   "source": "licensed",
+   "license": "SIL OFL 1.1 (public/fonts/GoogleSans-OFL.txt)",
+   "sha256": "d0a87d835a944b8b40d0e82a5651bb59ab97b936a2aeed5946eb57e7b2a3a90a"
+  },
+  {
+   "file": "public/fonts/JetBrainsMono-Variable.ttf",
+   "kind": "font",
+   "source": "licensed",
+   "license": "SIL OFL 1.1 (public/fonts/JetBrainsMono-OFL.txt)",
+   "sha256": "48715a42ec242c21e9f02692891e147d022299a52e48d5e413e1a942193ffeda"
+  },
+  {
+   "file": "src/components/** and projects/benchmark-noise-canceling/scenes/index.tsx",
+   "kind": "graphics (3D headphones, cutaway, engine, UI, charts, presenter)",
+   "source": "original",
+   "generator": "React/SVG/Three.js code in this repository; no image, model or footage files",
+   "license": "project-owned"
+  },
+  {
+   "file": "public/characters/host/hold-card.png",
+   "kind": "presenter",
+   "source": "licensed",
+   "generator": "tools/python/cut_sprites.py from assets/characters/host/sheet.webp",
+   "license": "user-supplied character sheet (provided by the project owner for their videos)",
+   "sha256": "55e5de29f6594c612bb72a5e770f5c6389d423298b3b767d003323f2ba933674"
+  },
+  {
+   "file": "public/characters/host/idle.png",
+   "kind": "presenter",
+   "source": "licensed",
+   "generator": "tools/python/cut_sprites.py from assets/characters/host/sheet.webp",
+   "license": "user-supplied character sheet (provided by the project owner for their videos)",
+   "sha256": "9aff219fa2ebdd329a3a60e876231dbee31039393ae88c6a4881e7f6a13e510f"
+  },
+  {
+   "file": "public/characters/host/open-palm.png",
+   "kind": "presenter",
+   "source": "licensed",
+   "generator": "tools/python/cut_sprites.py from assets/characters/host/sheet.webp",
+   "license": "user-supplied character sheet (provided by the project owner for their videos)",
+   "sha256": "cb02bb7b5faf1689581b97cb5da8672e461d96fd86910bc799867cfa818aeddd"
+  },
+  {
+   "file": "public/characters/host/point-side.png",
+   "kind": "presenter",
+   "source": "licensed",
+   "generator": "tools/python/cut_sprites.py from assets/characters/host/sheet.webp",
+   "license": "user-supplied character sheet (provided by the project owner for their videos)",
+   "sha256": "efa924d9331896cb500a477a2f3e2d214e16760922e3598dbc14600734517319"
+  },
+  {
+   "file": "public/characters/host/point-up.png",
+   "kind": "presenter",
+   "source": "licensed",
+   "generator": "tools/python/cut_sprites.py from assets/characters/host/sheet.webp",
+   "license": "user-supplied character sheet (provided by the project owner for their videos)",
+   "sha256": "6162744f8424cd79c88e0415bdf9f486198dbdeb6fd48642ae6d1abadd46b991"
+  },
+  {
+   "file": "public/characters/host/shrug.png",
+   "kind": "presenter",
+   "source": "licensed",
+   "generator": "tools/python/cut_sprites.py from assets/characters/host/sheet.webp",
+   "license": "user-supplied character sheet (provided by the project owner for their videos)",
+   "sha256": "aa1dae34db4a45707ca75fb42c245dbc29747825d39eccdea11f585dc4b7a143"
+  },
+  {
+   "file": "public/characters/host/think.png",
+   "kind": "presenter",
+   "source": "licensed",
+   "generator": "tools/python/cut_sprites.py from assets/characters/host/sheet.webp",
+   "license": "user-supplied character sheet (provided by the project owner for their videos)",
+   "sha256": "5a736df31608d28b9717d673c195c0709d64bae6c578d1e09b233d0641e958d9"
+  },
+  {
+   "file": "public/characters/host/wave.png",
+   "kind": "presenter",
+   "source": "licensed",
+   "generator": "tools/python/cut_sprites.py from assets/characters/host/sheet.webp",
+   "license": "user-supplied character sheet (provided by the project owner for their videos)",
+   "sha256": "3a31b035acf9c6701577a2c453d796a43886626565360f4ec32939c5a2b6d8a7"
+  }
+ ],
+ "referenceMaterialUsed": "none \u2014 references/reference.mp4 was used for style analysis only"
+}

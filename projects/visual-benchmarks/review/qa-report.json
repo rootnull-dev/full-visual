@@ -1,0 +1,58 @@
+{
+  "project": "visual-benchmarks",
+  "video": "projects/visual-benchmarks/out/visual-benchmarks-final.mp4",
+  "checkedAt": "2026-12-12T07:52:30.837Z",
+  "summary": {
+    "fails": 0,
+    "warns": 0
+  },
+  "checks": [
+    {
+      "name": "resolution",
+      "status": "pass",
+      "detail": "1080x1920 (expected 1080x1920)"
+    },
+    {
+      "name": "frame rate",
+      "status": "pass",
+      "detail": "30 fps (expected 30)"
+    },
+    {
+      "name": "duration",
+      "status": "pass",
+      "detail": "video 36.000s (1080 frames), container 36.000s, timeline 36.000s"
+    },
+    {
+      "name": "codecs",
+      "status": "pass",
+      "detail": "video h264/yuv420p, audio none"
+    },
+    {
+      "name": "black frames",
+      "status": "pass",
+      "detail": "none ≥0.25s",
+      "data": []
+    },
+    {
+      "name": "frozen video",
+      "status": "pass",
+      "detail": "no holds ≥1.5s",
+      "data": []
+    },
+    {
+      "name": "audio",
+      "status": "info",
+      "detail": "no audio stream"
+    },
+    {
+      "name": "empty frames",
+      "status": "pass",
+      "detail": "0 of 72 samples (every 0.5s) are near-uniform"
+    },
+    {
+      "name": "contact sheets",
+      "status": "info",
+      "detail": "projects/visual-benchmarks/review/contact-scenes.jpg, projects/visual-benchmarks/review/contact-sheet.jpg — inspect visually"
+    }
+  ]
+}

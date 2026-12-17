@@ -1,0 +1,732 @@
+{
+ "engine": "faster-whisper",
+ "model": "small.en",
+ "language": "en",
+ "duration": 38.425,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 5.26,
+   "text": "\u25cfYour headphones are secretly listening to the world, just so they can erase it. \u25cfOutside"
+  },
+  {
+   "start": 5.26,
+   "end": 10.84,
+   "text": "each earcup, a tiny microphone hears the engine's hum before it reaches you. A chip flips that"
+  },
+  {
+   "start": 10.84,
+   "end": 15.92,
+   "text": "wave upside down, and the speaker plays it back. \u25cfWhen the two waves meet, the peaks"
+  },
+  {
+   "start": 15.92,
+   "end": 20.64,
+   "text": "fill the valleys, and they cancel out. \u25cfA second microphone inside the cup hears"
+  },
+  {
+   "start": 20.64,
+   "end": 26.0,
+   "text": "what's left, so the chip can correct itself. \u25cfThis works best on steady, low sounds,"
+  },
+  {
+   "start": 26.0,
+   "end": 28.1,
+   "text": "like engines and train rumble."
+  },
+  {
+   "start": 28.6,
+   "end": 31.42,
+   "text": "High-pitched noise has waves too short to cancel reliably,"
+  },
+  {
+   "start": 31.76,
+   "end": 33.9,
+   "text": "so the soft padding blocks those instead."
+  },
+  {
+   "start": 35.06,
+   "end": 36.74,
+   "text": "Active for the lows, padding for the highs,"
+  },
+  {
+   "start": 37.0,
+   "end": 37.84,
+   "text": "and the hum is gone."
+  }
+ ],
+ "words": [
+  {
+   "text": "\u25cfYour",
+   "start": 0.0,
+   "end": 0.4,
+   "probability": 0.001
+  },
+  {
+   "text": "headphones",
+   "start": 0.4,
+   "end": 0.8,
+   "probability": 0.902
+  },
+  {
+   "text": "are",
+   "start": 0.8,
+   "end": 1.06,
+   "probability": 0.994
+  },
+  {
+   "text": "secretly",
+   "start": 1.06,
+   "end": 1.4,
+   "probability": 0.996
+  },
+  {
+   "text": "listening",
+   "start": 1.4,
+   "end": 1.82,
+   "probability": 0.998
+  },
+  {
+   "text": "to",
+   "start": 1.82,
+   "end": 2.04,
+   "probability": 0.998
+  },
+  {
+   "text": "the",
+   "start": 2.04,
+   "end": 2.14,
+   "probability": 0.999
+  },
+  {
+   "text": "world,",
+   "start": 2.14,
+   "end": 2.46,
+   "probability": 0.996
+  },
+  {
+   "text": "just",
+   "start": 2.84,
+   "end": 2.96,
+   "probability": 0.986
+  },
+  {
+   "text": "so",
+   "start": 2.96,
+   "end": 3.18,
+   "probability": 0.998
+  },
+  {
+   "text": "they",
+   "start": 3.18,
+   "end": 3.32,
+   "probability": 0.985
+  },
+  {
+   "text": "can",
+   "start": 3.32,
+   "end": 3.44,
+   "probability": 0.998
+  },
+  {
+   "text": "erase",
+   "start": 3.44,
+   "end": 3.74,
+   "probability": 0.983
+  },
+  {
+   "text": "it.",
+   "start": 3.74,
+   "end": 4.16,
+   "probability": 0.999
+  },
+  {
+   "text": "\u25cfOutside",
+   "start": 4.92,
+   "end": 5.26,
+   "probability": 0.7
+  },
+  {
+   "text": "each",
+   "start": 5.26,
+   "end": 5.54,
+   "probability": 0.998
+  },
+  {
+   "text": "earcup,",
+   "start": 5.54,
+   "end": 5.94,
+   "probability": 0.632
+  },
+  {
+   "text": "a",
+   "start": 6.28,
+   "end": 6.44,
+   "probability": 0.994
+  },
+  {
+   "text": "tiny",
+   "start": 6.44,
+   "end": 6.76,
+   "probability": 0.999
+  },
+  {
+   "text": "microphone",
+   "start": 6.76,
+   "end": 7.28,
+   "probability": 0.997
+  },
+  {
+   "text": "hears",
+   "start": 7.28,
+   "end": 7.58,
+   "probability": 0.998
+  },
+  {
+   "text": "the",
+   "start": 7.58,
+   "end": 7.78,
+   "probability": 0.998
+  },
+  {
+   "text": "engine's",
+   "start": 7.78,
+   "end": 8.3,
+   "probability": 0.909
+  },
+  {
+   "text": "hum",
+   "start": 8.3,
+   "end": 8.4,
+   "probability": 0.989
+  },
+  {
+   "text": "before",
+   "start": 8.4,
+   "end": 8.76,
+   "probability": 0.999
+  },
+  {
+   "text": "it",
+   "start": 8.76,
+   "end": 8.9,
+   "probability": 0.999
+  },
+  {
+   "text": "reaches",
+   "start": 8.9,
+   "end": 9.14,
+   "probability": 0.997
+  },
+  {
+   "text": "you.",
+   "start": 9.14,
+   "end": 9.42,
+   "probability": 1.0
+  },
+  {
+   "text": "A",
+   "start": 9.96,
+   "end": 10.1,
+   "probability": 0.476
+  },
+  {
+   "text": "chip",
+   "start": 10.1,
+   "end": 10.28,
+   "probability": 0.999
+  },
+  {
+   "text": "flips",
+   "start": 10.28,
+   "end": 10.6,
+   "probability": 0.997
+  },
+  {
+   "text": "that",
+   "start": 10.6,
+   "end": 10.84,
+   "probability": 0.987
+  },
+  {
+   "text": "wave",
+   "start": 10.84,
+   "end": 11.1,
+   "probability": 0.996
+  },
+  {
+   "text": "upside",
+   "start": 11.1,
+   "end": 11.48,
+   "probability": 0.998
+  },
+  {
+   "text": "down,",
+   "start": 11.48,
+   "end": 11.84,
+   "probability": 0.844
+  },
+  {
+   "text": "and",
+   "start": 12.2,
+   "end": 12.28,
+   "probability": 0.997
+  },
+  {
+   "text": "the",
+   "start": 12.28,
+   "end": 12.38,
+   "probability": 0.999
+  },
+  {
+   "text": "speaker",
+   "start": 12.38,
+   "end": 12.68,
+   "probability": 0.999
+  },
+  {
+   "text": "plays",
+   "start": 12.68,
+   "end": 12.96,
+   "probability": 0.999
+  },
+  {
+   "text": "it",
+   "start": 12.96,
+   "end": 13.16,
+   "probability": 0.998
+  },
+  {
+   "text": "back.",
+   "start": 13.16,
+   "end": 13.38,
+   "probability": 0.999
+  },
+  {
+   "text": "\u25cfWhen",
+   "start": 14.36,
+   "end": 14.48,
+   "probability": 0.675
+  },
+  {
+   "text": "the",
+   "start": 14.48,
+   "end": 14.6,
+   "probability": 0.999
+  },
+  {
+   "text": "two",
+   "start": 14.6,
+   "end": 14.76,
+   "probability": 0.987
+  },
+  {
+   "text": "waves",
+   "start": 14.76,
+   "end": 15.06,
+   "probability": 0.998
+  },
+  {
+   "text": "meet,",
+   "start": 15.06,
+   "end": 15.36,
+   "probability": 0.999
+  },
+  {
+   "text": "the",
+   "start": 15.66,
+   "end": 15.74,
+   "probability": 0.998
+  },
+  {
+   "text": "peaks",
+   "start": 15.74,
+   "end": 15.92,
+   "probability": 0.97
+  },
+  {
+   "text": "fill",
+   "start": 15.92,
+   "end": 16.18,
+   "probability": 0.998
+  },
+  {
+   "text": "the",
+   "start": 16.18,
+   "end": 16.34,
+   "probability": 0.999
+  },
+  {
+   "text": "valleys,",
+   "start": 16.34,
+   "end": 16.6,
+   "probability": 0.999
+  },
+  {
+   "text": "and",
+   "start": 16.86,
+   "end": 16.94,
+   "probability": 0.998
+  },
+  {
+   "text": "they",
+   "start": 16.94,
+   "end": 17.08,
+   "probability": 0.998
+  },
+  {
+   "text": "cancel",
+   "start": 17.08,
+   "end": 17.34,
+   "probability": 0.997
+  },
+  {
+   "text": "out.",
+   "start": 17.34,
+   "end": 17.68,
+   "probability": 0.997
+  },
+  {
+   "text": "\u25cfA",
+   "start": 18.46,
+   "end": 18.78,
+   "probability": 0.964
+  },
+  {
+   "text": "second",
+   "start": 18.78,
+   "end": 19.06,
+   "probability": 0.998
+  },
+  {
+   "text": "microphone",
+   "start": 19.06,
+   "end": 19.54,
+   "probability": 0.995
+  },
+  {
+   "text": "inside",
+   "start": 19.54,
+   "end": 19.94,
+   "probability": 0.996
+  },
+  {
+   "text": "the",
+   "start": 19.94,
+   "end": 20.14,
+   "probability": 0.998
+  },
+  {
+   "text": "cup",
+   "start": 20.14,
+   "end": 20.32,
+   "probability": 0.997
+  },
+  {
+   "text": "hears",
+   "start": 20.32,
+   "end": 20.64,
+   "probability": 0.997
+  },
+  {
+   "text": "what's",
+   "start": 20.64,
+   "end": 20.9,
+   "probability": 0.994
+  },
+  {
+   "text": "left,",
+   "start": 20.9,
+   "end": 21.2,
+   "probability": 0.999
+  },
+  {
+   "text": "so",
+   "start": 21.56,
+   "end": 21.72,
+   "probability": 0.999
+  },
+  {
+   "text": "the",
+   "start": 21.72,
+   "end": 21.86,
+   "probability": 0.997
+  },
+  {
+   "text": "chip",
+   "start": 21.86,
+   "end": 22.04,
+   "probability": 0.998
+  },
+  {
+   "text": "can",
+   "start": 22.04,
+   "end": 22.28,
+   "probability": 0.999
+  },
+  {
+   "text": "correct",
+   "start": 22.28,
+   "end": 22.58,
+   "probability": 0.992
+  },
+  {
+   "text": "itself.",
+   "start": 22.58,
+   "end": 22.96,
+   "probability": 0.999
+  },
+  {
+   "text": "\u25cfThis",
+   "start": 23.9,
+   "end": 24.16,
+   "probability": 0.546
+  },
+  {
+   "text": "works",
+   "start": 24.16,
+   "end": 24.36,
+   "probability": 0.998
+  },
+  {
+   "text": "best",
+   "start": 24.36,
+   "end": 24.62,
+   "probability": 0.999
+  },
+  {
+   "text": "on",
+   "start": 24.62,
+   "end": 24.9,
+   "probability": 0.998
+  },
+  {
+   "text": "steady,",
+   "start": 24.9,
+   "end": 25.22,
+   "probability": 0.996
+  },
+  {
+   "text": "low",
+   "start": 25.56,
+   "end": 25.62,
+   "probability": 0.997
+  },
+  {
+   "text": "sounds,",
+   "start": 25.62,
+   "end": 26.0,
+   "probability": 0.993
+  },
+  {
+   "text": "like",
+   "start": 26.0,
+   "end": 26.54,
+   "probability": 0.718
+  },
+  {
+   "text": "engines",
+   "start": 26.54,
+   "end": 26.94,
+   "probability": 0.992
+  },
+  {
+   "text": "and",
+   "start": 26.94,
+   "end": 27.24,
+   "probability": 0.985
+  },
+  {
+   "text": "train",
+   "start": 27.24,
+   "end": 27.48,
+   "probability": 0.995
+  },
+  {
+   "text": "rumble.",
+   "start": 27.48,
+   "end": 28.1,
+   "probability": 0.993
+  },
+  {
+   "text": "High",
+   "start": 28.6,
+   "end": 28.68,
+   "probability": 0.991
+  },
+  {
+   "text": "-pitched",
+   "start": 28.68,
+   "end": 28.92,
+   "probability": 0.856
+  },
+  {
+   "text": "noise",
+   "start": 28.92,
+   "end": 29.3,
+   "probability": 0.999
+  },
+  {
+   "text": "has",
+   "start": 29.3,
+   "end": 29.54,
+   "probability": 0.997
+  },
+  {
+   "text": "waves",
+   "start": 29.54,
+   "end": 29.84,
+   "probability": 0.998
+  },
+  {
+   "text": "too",
+   "start": 29.84,
+   "end": 30.14,
+   "probability": 0.994
+  },
+  {
+   "text": "short",
+   "start": 30.14,
+   "end": 30.44,
+   "probability": 0.997
+  },
+  {
+   "text": "to",
+   "start": 30.44,
+   "end": 30.62,
+   "probability": 0.999
+  },
+  {
+   "text": "cancel",
+   "start": 30.62,
+   "end": 30.9,
+   "probability": 0.999
+  },
+  {
+   "text": "reliably,",
+   "start": 30.9,
+   "end": 31.42,
+   "probability": 0.997
+  },
+  {
+   "text": "so",
+   "start": 31.76,
+   "end": 32.04,
+   "probability": 0.997
+  },
+  {
+   "text": "the",
+   "start": 32.04,
+   "end": 32.18,
+   "probability": 0.998
+  },
+  {
+   "text": "soft",
+   "start": 32.18,
+   "end": 32.48,
+   "probability": 0.996
+  },
+  {
+   "text": "padding",
+   "start": 32.48,
+   "end": 32.82,
+   "probability": 0.972
+  },
+  {
+   "text": "blocks",
+   "start": 32.82,
+   "end": 33.16,
+   "probability": 0.998
+  },
+  {
+   "text": "those",
+   "start": 33.16,
+   "end": 33.42,
+   "probability": 0.999
+  },
+  {
+   "text": "instead.",
+   "start": 33.42,
+   "end": 33.9,
+   "probability": 0.998
+  },
+  {
+   "text": "Active",
+   "start": 35.06,
+   "end": 35.2,
+   "probability": 0.967
+  },
+  {
+   "text": "for",
+   "start": 35.2,
+   "end": 35.38,
+   "probability": 0.998
+  },
+  {
+   "text": "the",
+   "start": 35.38,
+   "end": 35.52,
+   "probability": 0.999
+  },
+  {
+   "text": "lows,",
+   "start": 35.52,
+   "end": 35.74,
+   "probability": 0.996
+  },
+  {
+   "text": "padding",
+   "start": 36.12,
+   "end": 36.16,
+   "probability": 0.998
+  },
+  {
+   "text": "for",
+   "start": 36.16,
+   "end": 36.38,
+   "probability": 0.999
+  },
+  {
+   "text": "the",
+   "start": 36.38,
+   "end": 36.5,
+   "probability": 0.998
+  },
+  {
+   "text": "highs,",
+   "start": 36.5,
+   "end": 36.74,
+   "probability": 0.999
+  },
+  {
+   "text": "and",
+   "start": 37.0,
+   "end": 37.12,
+   "probability": 0.999
+  },
+  {
+   "text": "the",
+   "start": 37.12,
+   "end": 37.22,
+   "probability": 0.997
+  },
+  {
+   "text": "hum",
+   "start": 37.22,
+   "end": 37.38,
+   "probability": 0.981
+  },
+  {
+   "text": "is",
+   "start": 37.38,
+   "end": 37.58,
+   "probability": 0.994
+  },
+  {
+   "text": "gone.",
+   "start": 37.58,
+   "end": 37.84,
+   "probability": 0.999
+  }
+ ]
+}

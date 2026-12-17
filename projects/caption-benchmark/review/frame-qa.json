@@ -1,0 +1,71 @@
+{
+ "captionChecks": [
+  {
+   "t": 1.9,
+   "text": "Most captions shout every word.",
+   "contrast": 11.33,
+   "contextContrast": 4.27,
+   "glyphLum": 0.967,
+   "bgLum": 0.0049,
+   "touchesEdge": false
+  },
+  {
+   "t": 3.3333333333333335,
+   "text": "These follow the voice,",
+   "contrast": 11.33,
+   "contextContrast": 4.27,
+   "glyphLum": 0.941,
+   "bgLum": 0.0049,
+   "touchesEdge": false
+  },
+  {
+   "t": 4.7,
+   "text": "and only mark the idea",
+   "contrast": 11.33,
+   "contextContrast": 4.27,
+   "glyphLum": 0.887,
+   "bgLum": 0.0049,
+   "touchesEdge": false
+  },
+  {
+   "t": 5.233333333333333,
+   "text": "that matters,",
+   "contrast": 11.49,
+   "contextContrast": 4.33,
+   "glyphLum": 0.972,
+   "bgLum": 0.0042,
+   "touchesEdge": false
+  },
+  {
+   "t": 6.433333333333334,
+   "text": "even when the phrase",
+   "contrast": 11.35,
+   "contextContrast": 4.28,
+   "glyphLum": 0.97,
+   "bgLum": 0.0048,
+   "touchesEdge": false
+  },
+  {
+   "t": 7.7,
+   "text": "wraps onto two lines.",
+   "contrast": 11.35,
+   "contextContrast": 4.28,
+   "glyphLum": 0.864,
+   "bgLum": 0.0048,
+   "touchesEdge": false
+  }
+ ],
+ "flatFrames": [
+  {
+   "t": 0.25,
+   "std": 0.0029,
+   "mean": 0.003
+  },
+  {
+   "t": 5.75,
+   "std": 0.00264,
+   "mean": 0.003
+  }
+ ],
+ "edgeClipping": []
+}

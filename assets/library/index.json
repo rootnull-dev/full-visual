@@ -1,0 +1,81 @@
+{
+  "generated": "fv asset index (do not edit by hand)",
+  "count": 3,
+  "assets": [
+    {
+      "id": "cassette-player",
+      "kind": "model",
+      "title": "Cassette Player",
+      "tags": [
+        "walkman",
+        "vintage",
+        "device",
+        "audio",
+        "retro",
+        "music",
+        "gadget",
+        "nostalgia",
+        "portable",
+        "cassette tape",
+        "analog",
+        "old school",
+        "classic"
+      ],
+      "provider": "polyhaven",
+      "license": "CC0-1.0",
+      "thumbnail": "model/cassette-player/thumb.jpg",
+      "parts": 6,
+      "animations": [
+        "reveal+explode+highlight:draft"
+      ]
+    },
+    {
+      "id": "earbud-generic",
+      "kind": "model",
+      "title": "Generic wireless earbud (procedural, exploded-ready)",
+      "tags": [
+        "earbud",
+        "earbuds",
+        "earphone",
+        "earphones",
+        "in-ear",
+        "wireless",
+        "anc",
+        "noise cancelling",
+        "microphone",
+        "speaker",
+        "driver",
+        "battery",
+        "chip",
+        "ear tip",
+        "exploded"
+      ],
+      "provider": "procedural",
+      "license": "original",
+      "thumbnail": "model/earbud-generic/thumb.jpg",
+      "parts": 6,
+      "animations": [
+        "reveal+highlight+highlight:draft",
+        "explode+highlight+highlight+highlight:draft"
+      ]
+    },
+    {
+      "id": "studio-small-09",
+      "kind": "hdri",
+      "title": "Studio Small 09",
+      "tags": [
+        "umbrella",
+        "softbox",
+        "infinity",
+        "lamp",
+        "studio",
+        "photo"
+      ],
+      "provider": "polyhaven",
+      "license": "CC0-1.0",
+      "thumbnail": "hdri/studio-small-09/thumb.jpg",
+      "parts": 0,
+      "animations": []
+    }
+  ]
+}

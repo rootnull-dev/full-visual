@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "id": "default",
+  "name": "My Channel",
+  "colors": {
+    "bg": "#08080C",
+    "ink": "#F4F5F7",
+    "inkMuted": "#8A8A8D",
+    "accent": "#56C98B",
+    "accentDeep": "#38835A"
+  },
+  "captions": {
+    "colors": {
+      "active": "#F4F5F7",
+      "context": "#7E7F82",
+      "keywordText": "#F4F5F7",
+      "selectionStroke": "#56C98B",
+      "handleFill": "#56C98B",
+      "handleRing": "#C4ECD6",
+      "selectionFill": "#193228"
+    },
+    "lightColors": {
+      "active": "#0C0D12",
+      "context": "#6F7079",
+      "keywordText": "#0C0D12",
+      "selectionFill": "rgba(86,201,139,0.22)",
+      "selectionStroke": "#2E9E63",
+      "handleFill": "#2E9E63",
+      "handleRing": "#D6F2E2"
+    }
+  },
+  "look": {
+    "background": "stage",
+    "lines": "light",
+    "style": "studio",
+    "keyword": "box"
+  },
+  "presenter": {
+    "enabled": true,
+    "character": "nova"
+  },
+  "voice": {
+    "provider": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.15
+  },
+  "audio": {
+    "transitions": "whoosh",
+    "music": {
+      "enabled": false
+    },
+    "intensity": "rich"
+  }
+}

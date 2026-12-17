@@ -1,0 +1,402 @@
+{
+ "captionChecks": [
+  {
+   "t": 0.7666666666666667,
+   "text": "Press a key,",
+   "contrast": 10.49,
+   "contextContrast": 3.95,
+   "glyphLum": 0.715,
+   "bgLum": 0.0093,
+   "touchesEdge": false
+  },
+  {
+   "t": 1.9333333333333333,
+   "text": "and your keyboard has to",
+   "contrast": 10.49,
+   "contextContrast": 3.95,
+   "glyphLum": 0.194,
+   "bgLum": 0.0093,
+   "touchesEdge": false
+  },
+  {
+   "t": 2.7666666666666666,
+   "text": "work out which one you",
+   "contrast": 10.49,
+   "contextContrast": 3.95,
+   "glyphLum": 0.192,
+   "bgLum": 0.0093,
+   "touchesEdge": false
+  },
+  {
+   "t": 3.066666666666667,
+   "text": "hit.",
+   "contrast": 10.49,
+   "contextContrast": 3.95,
+   "glyphLum": 0.01,
+   "bgLum": 0.0093,
+   "touchesEdge": false
+  },
+  {
+   "t": 4.1,
+   "text": "It finds it on a",
+   "contrast": 10.49,
+   "contextContrast": 3.95,
+   "glyphLum": 0.183,
+   "bgLum": 0.0093,
+   "touchesEdge": false
+  },
+  {
+   "t": 4.4,
+   "text": "grid.",
+   "contrast": 10.49,
+   "contextContrast": 3.95,
+   "glyphLum": 0.911,
+   "bgLum": 0.0093,
+   "touchesEdge": false
+  },
+  {
+   "t": 6.066666666666666,
+   "text": "Under the key,",
+   "contrast": 10.73,
+   "contextContrast": 4.04,
+   "glyphLum": 0.564,
+   "bgLum": 0.008,
+   "touchesEdge": false
+  },
+  {
+   "t": 7.7,
+   "text": "two contacts touch and close",
+   "contrast": 10.73,
+   "contextContrast": 4.04,
+   "glyphLum": 0.947,
+   "bgLum": 0.008,
+   "touchesEdge": false
+  },
+  {
+   "t": 8.066666666666666,
+   "text": "a circuit.",
+   "contrast": 10.61,
+   "contextContrast": 4.0,
+   "glyphLum": 0.97,
+   "bgLum": 0.0087,
+   "touchesEdge": false
+  },
+  {
+   "t": 10.266666666666667,
+   "text": "Wiring every key on its",
+   "contrast": 11.09,
+   "contextContrast": 4.18,
+   "glyphLum": 0.196,
+   "bgLum": 0.0061,
+   "touchesEdge": false
+  },
+  {
+   "t": 11.266666666666667,
+   "text": "own would take a thick",
+   "contrast": 10.98,
+   "contextContrast": 4.14,
+   "glyphLum": 0.196,
+   "bgLum": 0.0067,
+   "touchesEdge": false
+  },
+  {
+   "t": 12,
+   "text": "bundle of wires.",
+   "contrast": 11.33,
+   "contextContrast": 4.27,
+   "glyphLum": 0.962,
+   "bgLum": 0.0049,
+   "touchesEdge": false
+  },
+  {
+   "t": 13.666666666666666,
+   "text": "So the switches sit where",
+   "contrast": 10.07,
+   "contextContrast": 3.79,
+   "glyphLum": 0.195,
+   "bgLum": 0.0118,
+   "touchesEdge": false
+  },
+  {
+   "t": 15,
+   "text": "rows and columns cross.",
+   "contrast": 10.23,
+   "contextContrast": 3.86,
+   "glyphLum": 0.962,
+   "bgLum": 0.0108,
+   "touchesEdge": false
+  },
+  {
+   "t": 17.266666666666666,
+   "text": "Sixteen wires can cover sixty-four",
+   "contrast": 9.66,
+   "contextContrast": 3.64,
+   "glyphLum": 0.982,
+   "bgLum": 0.0144,
+   "touchesEdge": false
+  },
+  {
+   "t": 17.866666666666667,
+   "text": "keys.",
+   "contrast": 11.33,
+   "contextContrast": 4.27,
+   "glyphLum": 0.951,
+   "bgLum": 0.0049,
+   "touchesEdge": false
+  },
+  {
+   "t": 19.966666666666665,
+   "text": "A tiny chip sends a",
+   "contrast": 10.5,
+   "contextContrast": 3.95,
+   "glyphLum": 0.187,
+   "bgLum": 0.0093,
+   "touchesEdge": false
+  },
+  {
+   "t": 21.2,
+   "text": "signal down one column at",
+   "contrast": 10.1,
+   "contextContrast": 3.81,
+   "glyphLum": 0.971,
+   "bgLum": 0.0116,
+   "touchesEdge": false
+  },
+  {
+   "t": 21.566666666666666,
+   "text": "a time,",
+   "contrast": 10.5,
+   "contextContrast": 3.95,
+   "glyphLum": 0.912,
+   "bgLum": 0.0093,
+   "touchesEdge": false
+  },
+  {
+   "t": 22.966666666666665,
+   "text": "and reads every row at",
+   "contrast": 10.5,
+   "contextContrast": 3.95,
+   "glyphLum": 0.313,
+   "bgLum": 0.0093,
+   "touchesEdge": false
+  },
+  {
+   "t": 23.266666666666666,
+   "text": "once.",
+   "contrast": 10.5,
+   "contextContrast": 3.95,
+   "glyphLum": 0.922,
+   "bgLum": 0.0093,
+   "touchesEdge": false
+  },
+  {
+   "t": 24.833333333333332,
+   "text": "When a row lights up,",
+   "contrast": 10.21,
+   "contextContrast": 3.85,
+   "glyphLum": 0.98,
+   "bgLum": 0.011,
+   "touchesEdge": false
+  },
+  {
+   "t": 26.166666666666668,
+   "text": "that crossing is your key.",
+   "contrast": 10.5,
+   "contextContrast": 3.95,
+   "glyphLum": 0.565,
+   "bgLum": 0.0093,
+   "touchesEdge": false
+  },
+  {
+   "t": 28.166666666666668,
+   "text": "But the contacts bounce,",
+   "contrast": 8.72,
+   "contextContrast": 3.29,
+   "glyphLum": 0.971,
+   "bgLum": 0.0214,
+   "touchesEdge": false
+  },
+  {
+   "t": 29.766666666666666,
+   "text": "flickering on and off before",
+   "contrast": 8.67,
+   "contextContrast": 3.27,
+   "glyphLum": 0.203,
+   "bgLum": 0.0218,
+   "touchesEdge": false
+  },
+  {
+   "t": 30.2,
+   "text": "they settle.",
+   "contrast": 8.74,
+   "contextContrast": 3.29,
+   "glyphLum": 0.97,
+   "bgLum": 0.0212,
+   "touchesEdge": false
+  },
+  {
+   "t": 31.666666666666668,
+   "text": "So the chip waits for",
+   "contrast": 8.67,
+   "contextContrast": 3.27,
+   "glyphLum": 0.202,
+   "bgLum": 0.0218,
+   "touchesEdge": false
+  },
+  {
+   "t": 32.36666666666667,
+   "text": "a steady signal,",
+   "contrast": 8.67,
+   "contextContrast": 3.27,
+   "glyphLum": 0.994,
+   "bgLum": 0.0218,
+   "touchesEdge": false
+  },
+  {
+   "t": 33.833333333333336,
+   "text": "or one tap could type",
+   "contrast": 8.67,
+   "contextContrast": 3.27,
+   "glyphLum": 0.947,
+   "bgLum": 0.0218,
+   "touchesEdge": false
+  },
+  {
+   "t": 34.46666666666667,
+   "text": "several letters.",
+   "contrast": 8.67,
+   "contextContrast": 3.27,
+   "glyphLum": 0.97,
+   "bgLum": 0.0218,
+   "touchesEdge": false
+  },
+  {
+   "t": 36.6,
+   "text": "Press three keys at the",
+   "contrast": 10.49,
+   "contextContrast": 3.95,
+   "glyphLum": 0.196,
+   "bgLum": 0.0093,
+   "touchesEdge": false
+  },
+  {
+   "t": 37.43333333333333,
+   "text": "corners of a square,",
+   "contrast": 10.52,
+   "contextContrast": 3.96,
+   "glyphLum": 0.972,
+   "bgLum": 0.0091,
+   "touchesEdge": false
+  },
+  {
+   "t": 39,
+   "text": "and current can sneak around",
+   "contrast": 10.52,
+   "contextContrast": 3.96,
+   "glyphLum": 0.971,
+   "bgLum": 0.0091,
+   "touchesEdge": false
+  },
+  {
+   "t": 39.5,
+   "text": "to the fourth.",
+   "contrast": 10.53,
+   "contextContrast": 3.97,
+   "glyphLum": 0.969,
+   "bgLum": 0.0091,
+   "touchesEdge": false
+  },
+  {
+   "t": 40.96666666666667,
+   "text": "That's a ghost key.",
+   "contrast": 10.49,
+   "contextContrast": 3.95,
+   "glyphLum": 0.982,
+   "bgLum": 0.0093,
+   "touchesEdge": false
+  },
+  {
+   "t": 42.46666666666667,
+   "text": "A diode at each switch",
+   "contrast": 10.49,
+   "contextContrast": 3.95,
+   "glyphLum": 0.97,
+   "bgLum": 0.0093,
+   "touchesEdge": false
+  },
+  {
+   "t": 43.166666666666664,
+   "text": "blocks the detour.",
+   "contrast": 10.52,
+   "contextContrast": 3.96,
+   "glyphLum": 0.97,
+   "bgLum": 0.0091,
+   "touchesEdge": false
+  },
+  {
+   "t": 45.1,
+   "text": "Then the chip sends a",
+   "contrast": 9.99,
+   "contextContrast": 3.76,
+   "glyphLum": 0.195,
+   "bgLum": 0.0123,
+   "touchesEdge": false
+  },
+  {
+   "t": 46.266666666666666,
+   "text": "code for that key over",
+   "contrast": 9.99,
+   "contextContrast": 3.76,
+   "glyphLum": 0.194,
+   "bgLum": 0.0123,
+   "touchesEdge": false
+  },
+  {
+   "t": 46.56666666666667,
+   "text": "USB,",
+   "contrast": 9.99,
+   "contextContrast": 3.76,
+   "glyphLum": 0.965,
+   "bgLum": 0.0123,
+   "touchesEdge": false
+  },
+  {
+   "t": 48.333333333333336,
+   "text": "and your computer shows the",
+   "contrast": 9.88,
+   "contextContrast": 3.72,
+   "glyphLum": 0.196,
+   "bgLum": 0.013,
+   "touchesEdge": false
+  },
+  {
+   "t": 48.63333333333333,
+   "text": "letter.",
+   "contrast": 9.99,
+   "contextContrast": 3.76,
+   "glyphLum": 0.97,
+   "bgLum": 0.0123,
+   "touchesEdge": false
+  },
+  {
+   "t": 50.56666666666667,
+   "text": "All of that happens so",
+   "contrast": 10.37,
+   "contextContrast": 3.91,
+   "glyphLum": 0.193,
+   "bgLum": 0.01,
+   "touchesEdge": false
+  },
+  {
+   "t": 51.833333333333336,
+   "text": "fast, you never notice.",
+   "contrast": 10.18,
+   "contextContrast": 3.84,
+   "glyphLum": 0.971,
+   "bgLum": 0.0111,
+   "touchesEdge": false
+  }
+ ],
+ "flatFrames": [],
+ "edgeClipping": []
+}

@@ -1,0 +1,797 @@
+{
+  "slug": "drone-vide",
+  "title": "How a drone is built from nothing, one fix at a time",
+  "topic": "Building a quadcopter part by part; each part fixes the failure left by the last",
+  "duration": 102.0,
+  "measured": {
+    "wordsPerMinute": 210.6,
+    "words": 357,
+    "motionPeaks": 36,
+    "hardCuts": 1,
+    "integratedLufs": -14.2,
+    "truePeakDbfs": -0.4,
+    "speechMedianDb": -18.6,
+    "gapMedianDb": -30.9,
+    "audioOnsets": 124
+  },
+  "structure": {
+    "hookEndsSec": 3.0,
+    "beats": [
+      {
+        "start": 0,
+        "end": 3,
+        "role": "hook",
+        "summary": "naive build declared finished"
+      },
+      {
+        "start": 3,
+        "end": 13,
+        "role": "setup",
+        "summary": "board too heavy, cut to a frame"
+      },
+      {
+        "start": 13,
+        "end": 29,
+        "role": "mechanism",
+        "summary": "motors, then a speed controller to drive the coils"
+      },
+      {
+        "start": 29,
+        "end": 51,
+        "role": "mechanism",
+        "summary": "spin problem, propeller directions, mirrored props"
+      },
+      {
+        "start": 51,
+        "end": 72,
+        "role": "mechanism",
+        "summary": "steering needs a flight computer; tilt and turn logic; callback to the spin joke"
+      },
+      {
+        "start": 72,
+        "end": 90,
+        "role": "mechanism",
+        "summary": "wind: gyroscope sensing, then GPS outdoors"
+      },
+      {
+        "start": 90,
+        "end": 98,
+        "role": "reveal",
+        "summary": "indoors: a floor camera holds position"
+      },
+      {
+        "start": 98,
+        "end": 102,
+        "role": "payoff",
+        "summary": "shell snaps on; object disassembles to loop"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "start": 0,
+      "end": 15.9,
+      "visual": "backyard picnic table, plain board with props, then cut down to an X frame",
+      "techniques": [
+        "naive-build-hook",
+        "one-set-drifting-camera"
+      ],
+      "camera": "slow drift then orbit (strip s001)",
+      "captions": "1\u20132 white outlined words low-centre",
+      "sync": "question label on the hook",
+      "transition_out": "ff badge jump (s002)",
+      "observed": [
+        "single set"
+      ],
+      "inferred": []
+    },
+    {
+      "start": 15.9,
+      "end": 30.0,
+      "visual": "motors added; glass-cased motor macro; battery; controller board",
+      "techniques": [
+        "ff-badge-stage-jump",
+        "dolly-in-macro",
+        "transparent-surface-reveal",
+        "part-name-label-pop"
+      ],
+      "camera": "push to macro and back",
+      "captions": "same",
+      "sync": "label on the part name",
+      "transition_out": "ff badge",
+      "observed": [],
+      "inferred": []
+    },
+    {
+      "start": 30.0,
+      "end": 51.0,
+      "visual": "take-off, spin, slow-motion arrows, mirrored props, flip, rewind",
+      "techniques": [
+        "rotation-direction-arrows",
+        "slow-motion-badge",
+        "ff-badge-stage-jump"
+      ],
+      "camera": "rise to top-down, lower to eye level",
+      "captions": "same",
+      "sync": "arrows draw on the spin words",
+      "transition_out": "rewind badge",
+      "observed": [],
+      "inferred": []
+    },
+    {
+      "start": 51.0,
+      "end": 72.3,
+      "visual": "controller input fails; flight computer added; tilt/turn force arrows",
+      "techniques": [
+        "failed-input-trajectory",
+        "part-name-label-pop",
+        "force-arrows-on-object"
+      ],
+      "camera": "low behind the transmitter, then top-down",
+      "captions": "same",
+      "sync": "X on the failure word",
+      "transition_out": "continuous",
+      "observed": [],
+      "inferred": []
+    },
+    {
+      "start": 72.3,
+      "end": 90.6,
+      "visual": "gust tips it; gyroscope chip macro; rate counter; GPS satellites",
+      "techniques": [
+        "transparent-surface-reveal",
+        "pull-back-reveal",
+        "count-up-number",
+        "part-name-label-pop"
+      ],
+      "camera": "macro then pull back",
+      "captions": "same",
+      "sync": "counter on the number",
+      "transition_out": "white flash",
+      "observed": [],
+      "inferred": []
+    },
+    {
+      "start": 90.6,
+      "end": 102.0,
+      "visual": "living room, vision cone on a rug; back outside, shell snaps on, disassembles",
+      "techniques": [
+        "whiteout-location-change",
+        "vision-cone-sensor",
+        "disassemble-loop-ending"
+      ],
+      "camera": "top-down on the cone, then wide",
+      "captions": "same",
+      "sync": "final label on the last noun",
+      "transition_out": "loops to start",
+      "observed": [
+        "hard cut 98.7 s"
+      ],
+      "inferred": []
+    }
+  ],
+  "techniques": [
+    {
+      "id": "problem-fix-build-chain",
+      "name": "Problem \u2192 fix build chain",
+      "category": "story",
+      "description": "The object is assembled from nothing; every new part is added because the previous build visibly fails.",
+      "howItWorks": "Each beat runs naive state \u2192 'but' + the failure shown on screen \u2192 'so you add' the part \u2192 the part is named. 9\u201310 links in 100 s; each fix exposes the next problem, so there is always an open question.",
+      "whenToUse": "Explaining any device made of parts (drones, keyboards, fridges, phones) to a general audience.",
+      "evidence": [
+        {
+          "t": 21.1,
+          "source": "transcript.json + strip s003",
+          "note": "battery hooked up, motor marked with a red X before the fix"
+        },
+        {
+          "t": 56.7,
+          "source": "strip s013 tiles 9-11",
+          "note": "red arc and X: input does nothing before the controller is added"
+        },
+        {
+          "t": 72.3,
+          "source": "strip s017",
+          "note": "gust tips the drone before the gyroscope beat"
+        }
+      ],
+      "observed": [
+        "narration alternates contrast words and fix words throughout (transcript.json)",
+        "every named part is followed by a new failure"
+      ],
+      "inferred": [
+        "scripted as a fixed template, then visuals planned per link"
+      ],
+      "implementation": {
+        "status": "missing",
+        "existing": [],
+        "plan": "Script rule in fv-scriptwriting: beat template naive\u2192but\u2192so\u2192name, one visible failure per link; storyboard one scene per link."
+      }
+    },
+    {
+      "id": "naive-build-hook",
+      "name": "Wrong-on-purpose build hook",
+      "category": "story",
+      "description": "Opens on a deliberately naive version of the object and calls it finished, so viewers stay to see it corrected.",
+      "howItWorks": "First line states the naive build as if complete while a question-mark label pops over it; the correction starts within 3 s.",
+      "whenToUse": "Hooks for build-from-nothing explainers; works when the naive version is visibly silly.",
+      "evidence": [
+        {
+          "t": 0.0,
+          "source": "strip s000",
+          "note": "plain board with props on a picnic table; caption builds word by word"
+        },
+        {
+          "t": 2.8,
+          "source": "sheet-00 tile 2s-3s",
+          "note": "question-mark title over the board"
+        }
+      ],
+      "observed": [
+        "hook ends near 3 s with the first contrast word (transcript.json)"
+      ],
+      "inferred": [],
+      "implementation": {
+        "status": "missing",
+        "existing": [
+          "question-hook"
+        ],
+        "plan": "Variant of question-hook: naive claim + '?' label; add to hook-styles.md as a user style once approved."
+      }
+    },
+    {
+      "id": "part-name-label-pop",
+      "name": "Part-name label pop",
+      "category": "label-callout",
+      "description": "A huge heavy yellow word with a dark outline pops in the upper third on the word that names the part, then shrinks out.",
+      "howItWorks": "Letters build in quickly (B, R, A\u2026 within ~0.2 s), hold ~1 s, scale down on exit; a pop SFX lands on the entrance. Also used for big numbers with a small white unit line under them.",
+      "whenToUse": "Naming each component or a key number in a build/mechanism explainer.",
+      "evidence": [
+        {
+          "t": 61.1,
+          "source": "strip s015 tiles 1-4",
+          "note": "letters build in, full word, then shrinks"
+        },
+        {
+          "t": 75.0,
+          "source": "sheet-03 tile 75s",
+          "note": "yellow label over the chip"
+        },
+        {
+          "t": 81.0,
+          "source": "sheet-03 tiles 81-82s",
+          "note": "number with unit line under it, value increases"
+        },
+        {
+          "t": 89.0,
+          "source": "sheet-03 tile 89s",
+          "note": "label between the satellites"
+        }
+      ],
+      "observed": [
+        "yellow fill with dark outline, centred, upper third",
+        "letter-by-letter build on entrance"
+      ],
+      "inferred": [
+        "font is a heavy rounded display face (unknown)"
+      ],
+      "implementation": {
+        "status": "partial",
+        "existing": [
+          "projects/keyboard-build-test/scenes/index.tsx BuildShot labels (built, not rendered)",
+          "stamp-slam"
+        ],
+        "plan": "Generic PartLabel overlay: per-letter stagger entrance, backOut scale, shrink exit, optional unit line; pop SFX via fv audio plan."
+      }
+    },
+    {
+      "id": "outlined-word-captions",
+      "name": "1\u20132-word outlined captions",
+      "category": "caption",
+      "description": "Captions show one or two words at a time in white bold type with a thin dark outline, low-centre, over a busy illustrated picture.",
+      "howItWorks": "No box or scrim; outline keeps contrast on any background; words replace each other at speech pace (210 wpm).",
+      "whenToUse": "Fast narration over detailed pictures where a caption band would hide the action.",
+      "evidence": [
+        {
+          "t": 0.0,
+          "source": "strip s000",
+          "note": "single words replace each other at the same position"
+        },
+        {
+          "t": 31.1,
+          "source": "strip s007",
+          "note": "1\u20132 words per caption"
+        }
+      ],
+      "observed": [
+        "position stays fixed low-centre",
+        "white with dark outline, no background"
+      ],
+      "inferred": [],
+      "implementation": {
+        "status": "partial",
+        "existing": [
+          "src/components/captions/presets.ts BUILD_PRESET + CaptionTrack outline (typecheck/tests pass, not yet rendered)"
+        ],
+        "plan": "Render a test with preset 'build', check contrast QA, then mark have."
+      }
+    },
+    {
+      "id": "ff-badge-stage-jump",
+      "name": "Fast-forward / rewind stage jump",
+      "category": "transition",
+      "description": "Instead of cutting between build stages, a \u23e9 badge appears and the picture jumps ahead; \u23ea rewinds a failure back to the working state.",
+      "howItWorks": "Small white double-arrow badge top-centre for ~0.2\u20130.5 s while the camera keeps moving; the object changes state under it. Rewind uses the reversed arrows over a reversed move.",
+      "whenToUse": "Skipping assembly time in a continuous single-set film without hard cuts.",
+      "evidence": [
+        {
+          "t": 15.9,
+          "source": "strip s002 tiles 0-1",
+          "note": "\u23e9 badge, stage jump to motors"
+        },
+        {
+          "t": 24.7,
+          "source": "strip s005 tiles 0-2",
+          "note": "\u23e9 then push into the motor"
+        },
+        {
+          "t": 50.7,
+          "source": "strip s012 tiles 3-8",
+          "note": "\u23ea rewind after the flip"
+        },
+        {
+          "t": 98.1,
+          "source": "strip s023",
+          "note": "\u23e9 while the shell snaps on"
+        }
+      ],
+      "observed": [
+        "only 1 hard cut in 102 s (motion.json)",
+        "badges recur at every stage change"
+      ],
+      "inferred": [
+        "hides joins between separately generated clips"
+      ],
+      "implementation": {
+        "status": "missing",
+        "existing": [
+          "SceneTransition"
+        ],
+        "plan": "Add transition type 'ff-jump' (badge overlay + speed-ramped blend) and 'rewind' to SceneTransition."
+      }
+    },
+    {
+      "id": "rotation-direction-arrows",
+      "name": "Spin-direction arrows",
+      "category": "diagram",
+      "description": "Curved arrows drawn around each rotor show spin direction, colour coded per direction, with one large arrow for the body's counter-spin.",
+      "howItWorks": "Arrows draw on around the rotors in slow motion; blue vs orange marks clockwise vs counter-clockwise; a big red arc shows the reaction.",
+      "whenToUse": "Torque, rotation and balance explanations.",
+      "evidence": [
+        {
+          "t": 32.9,
+          "source": "strip s008 tiles 4-11",
+          "note": "blue arcs draw on around all rotors"
+        },
+        {
+          "t": 40.3,
+          "source": "strip s009",
+          "note": "blue and orange arcs on opposite corners"
+        }
+      ],
+      "observed": [
+        "arrowheads at arc ends",
+        "colours swap per direction"
+      ],
+      "inferred": [],
+      "implementation": {
+        "status": "missing",
+        "existing": [
+          "Callout",
+          "SignalPath"
+        ],
+        "plan": "SVG/three arc-arrow component with draw-on progress and per-instance colour; anchors projected from 3D."
+      }
+    },
+    {
+      "id": "slow-motion-badge",
+      "name": "Slow-motion badge",
+      "category": "pacing",
+      "description": "A small clock icon + SLOW MOTION label top-centre while the action slows for a diagram.",
+      "howItWorks": "Badge on for the diagram span; action slowed so overlays read.",
+      "whenToUse": "Fast physical events that need explaining (spin, impact, bounce).",
+      "evidence": [
+        {
+          "t": 32.8,
+          "source": "strip s008 tile 3",
+          "note": "badge appears"
+        },
+        {
+          "t": 40.3,
+          "source": "strip s009",
+          "note": "badge gone once the diagram is done"
+        }
+      ],
+      "observed": [
+        "badge top-centre, white, outlined"
+      ],
+      "inferred": [],
+      "implementation": {
+        "status": "missing",
+        "existing": [],
+        "plan": "Badge overlay + time-scale helper for scene-local frames."
+      }
+    },
+    {
+      "id": "force-arrows-on-object",
+      "name": "Thrust/force arrows on parts",
+      "category": "diagram",
+      "description": "Orange arrows sized by force sit on individual motors to show which ones push harder (forward tilt, turning).",
+      "howItWorks": "Arrow length = relative thrust; changes on the word naming the manoeuvre; halos glow on the active motors.",
+      "whenToUse": "Showing control logic: which parts work harder to produce a motion.",
+      "evidence": [
+        {
+          "t": 64.6,
+          "source": "strip s016 tiles 0-5",
+          "note": "long arrows on the back motors, drone tilts"
+        },
+        {
+          "t": 65.4,
+          "source": "strip s016 tiles 6-11",
+          "note": "top-down with arrows on a diagonal pair"
+        }
+      ],
+      "observed": [],
+      "inferred": [],
+      "implementation": {
+        "status": "missing",
+        "existing": [
+          "Callout"
+        ],
+        "plan": "Arrow glyph component attached to projected 3D anchors with animated length."
+      }
+    },
+    {
+      "id": "failed-input-trajectory",
+      "name": "Failed input mark",
+      "category": "diagram",
+      "description": "A hand works the controller; rings rise from the stick and a red arc lands on the object with a red X: the input does nothing.",
+      "howItWorks": "Rings pulse on the input, red path draws to the target, X stamps on arrival.",
+      "whenToUse": "Showing a missing link between input and output.",
+      "evidence": [
+        {
+          "t": 55.8,
+          "source": "strip s013 tiles 0-11",
+          "note": "rings, red arc, red X"
+        }
+      ],
+      "observed": [],
+      "inferred": [],
+      "implementation": {
+        "status": "missing",
+        "existing": [
+          "stamp-slam"
+        ],
+        "plan": "Rings + path draw + X stamp composite overlay."
+      }
+    },
+    {
+      "id": "transparent-surface-reveal",
+      "name": "Transparent casing reveal",
+      "category": "cutaway",
+      "description": "A part's lid or casing turns to glass to show the mechanism inside, then the camera pushes in.",
+      "howItWorks": "Opacity crossfade of the lid over ~0.2 s, then macro.",
+      "whenToUse": "Showing hidden internals (motor coils, chip die).",
+      "evidence": [
+        {
+          "t": 76.1,
+          "source": "strip s018 tiles 4-6",
+          "note": "chip lid fades transparent"
+        },
+        {
+          "t": 16.6,
+          "source": "strip s002 tiles 6-8",
+          "note": "motor shown with a glass casing"
+        }
+      ],
+      "observed": [],
+      "inferred": [],
+      "implementation": {
+        "status": "have",
+        "existing": [
+          "existing technique transparent-surface-reveal"
+        ],
+        "plan": "Reuse."
+      }
+    },
+    {
+      "id": "dolly-in-macro",
+      "name": "Dolly into macro",
+      "category": "camera",
+      "description": "Continuous push from the wide table shot to a macro of one part.",
+      "howItWorks": "~0.5 s push with ease-out landing on the part.",
+      "whenToUse": "Zooming from the whole object to the part being explained.",
+      "evidence": [
+        {
+          "t": 16.4,
+          "source": "strip s002 tiles 5-8",
+          "note": "push to motor macro"
+        },
+        {
+          "t": 24.9,
+          "source": "strip s005 tiles 3-6",
+          "note": "push to coils"
+        }
+      ],
+      "observed": [],
+      "inferred": [],
+      "implementation": {
+        "status": "have",
+        "existing": [
+          "src/animation/Camera3D.tsx"
+        ],
+        "plan": "Reuse."
+      }
+    },
+    {
+      "id": "pull-back-reveal",
+      "name": "Pull back to the whole",
+      "category": "camera",
+      "description": "After a macro, the camera pulls back to the full object to show the result.",
+      "howItWorks": "Continuous pull with slight orbit.",
+      "whenToUse": "Returning from a detail to its effect on the whole.",
+      "evidence": [
+        {
+          "t": 78.1,
+          "source": "strip s020",
+          "note": "pull back from the chip"
+        },
+        {
+          "t": 79.1,
+          "source": "strip s021",
+          "note": "back to the drone on the table"
+        }
+      ],
+      "observed": [],
+      "inferred": [],
+      "implementation": {
+        "status": "have",
+        "existing": [
+          "existing technique pull-back-reveal"
+        ],
+        "plan": "Reuse."
+      }
+    },
+    {
+      "id": "one-set-drifting-camera",
+      "name": "One set, camera never stops",
+      "category": "composition",
+      "description": "The whole film stays on one physical set (a backyard table) with a constantly moving camera; locations change only twice.",
+      "howItWorks": "Orbits, rises to top-down for diagrams, lowers to eye level for flight; 1 hard cut, other changes are flashes or ff jumps.",
+      "whenToUse": "Build-from-nothing films where continuity of the object is the point.",
+      "evidence": [
+        {
+          "t": 5.2,
+          "source": "strip s001",
+          "note": "orbit around the board"
+        },
+        {
+          "t": 31.9,
+          "source": "strip s007 tiles 8-11",
+          "note": "rise to top-down"
+        },
+        {
+          "t": 40.5,
+          "source": "strip s009 tiles 2-3",
+          "note": "lower to eye level"
+        }
+      ],
+      "observed": [
+        "motion p50 0.0027 (motion.json) = constant gentle motion",
+        "1 hard cut at 98.7 s"
+      ],
+      "inferred": [],
+      "implementation": {
+        "status": "partial",
+        "existing": [
+          "src/animation/Camera3D.tsx presets"
+        ],
+        "plan": "Camera3D path presets chained across scenes on one persistent set (see persistent-world-morph)."
+      }
+    },
+    {
+      "id": "whiteout-location-change",
+      "name": "White flash location change",
+      "category": "transition",
+      "description": "A brief warm-white flash replaces the frame to move to a new location.",
+      "howItWorks": "~2\u20133 frames of near-white between locations.",
+      "whenToUse": "Changing location (outside \u2192 inside) without breaking the single-set feel.",
+      "evidence": [
+        {
+          "t": 90.6,
+          "source": "strip s022 tiles 5-6",
+          "note": "flash to living room"
+        },
+        {
+          "t": 98.6,
+          "source": "strip s023 tile 5 / motion cut 98.7",
+          "note": "flash back outside"
+        }
+      ],
+      "observed": [],
+      "inferred": [],
+      "implementation": {
+        "status": "missing",
+        "existing": [
+          "SceneTransition"
+        ],
+        "plan": "Add 'flash' transition type (white crossfade in/out)."
+      }
+    },
+    {
+      "id": "vision-cone-sensor",
+      "name": "Sensor vision cone",
+      "category": "diagram",
+      "description": "A translucent cone projects from a sensor to the floor; arrows show drift and the correction.",
+      "howItWorks": "Cone fades in on the sensor word; red arrows for drift, green for correction.",
+      "whenToUse": "Explaining what a sensor sees.",
+      "evidence": [
+        {
+          "t": 93.0,
+          "source": "sheet-03 tiles 93-95s",
+          "note": "cone grows onto the rug"
+        },
+        {
+          "t": 98.1,
+          "source": "strip s023 tiles 0-4",
+          "note": "green correction arrow"
+        }
+      ],
+      "observed": [],
+      "inferred": [],
+      "implementation": {
+        "status": "missing",
+        "existing": [],
+        "plan": "Three.js cone mesh with additive material + arrow overlays."
+      }
+    },
+    {
+      "id": "disassemble-loop-ending",
+      "name": "Disassemble to loop",
+      "category": "story",
+      "description": "The finished object bursts into its parts, which settle into the opening shot, so the video loops.",
+      "howItWorks": "Parts scatter outward and the camera returns to the first framing as the last words end.",
+      "whenToUse": "Endings for build videos meant to replay.",
+      "evidence": [
+        {
+          "t": 101.2,
+          "source": "strip s024 tiles 5-8",
+          "note": "drone bursts into parts"
+        },
+        {
+          "t": 101.7,
+          "source": "strip s024 tiles 10-11",
+          "note": "opening table shot returns"
+        }
+      ],
+      "observed": [],
+      "inferred": [],
+      "implementation": {
+        "status": "missing",
+        "existing": [
+          "exploded-view-stack",
+          "scatter-to-form"
+        ],
+        "plan": "Reverse scatter-to-form ending + match framing to scene 1."
+      }
+    },
+    {
+      "id": "count-up-number",
+      "name": "Count-up number",
+      "category": "data-viz",
+      "description": "Big number counts up with a unit line.",
+      "howItWorks": "Value increases across ~1.5 s.",
+      "whenToUse": "One memorable rate or quantity.",
+      "evidence": [
+        {
+          "t": 81.0,
+          "source": "sheet-03 tiles 81-82s",
+          "note": "number increases with TIMES/SEC line"
+        }
+      ],
+      "observed": [],
+      "inferred": [],
+      "implementation": {
+        "status": "have",
+        "existing": [
+          "countUp"
+        ],
+        "plan": "Reuse with part-name-label-pop styling."
+      }
+    },
+    {
+      "id": "voice-sfx-no-music",
+      "name": "Voice + SFX, no music bed",
+      "category": "sound",
+      "description": "Narration and dense sound effects only; no music under the voice.",
+      "howItWorks": "Effects land on label pops and transitions; voice stays dry and forward.",
+      "whenToUse": "Fast, information-dense explainers.",
+      "evidence": [
+        {
+          "t": 0.0,
+          "source": "audio-stats.json",
+          "note": "124 onsets; gap median -30.9 dB vs speech -18.6 dB"
+        }
+      ],
+      "observed": [
+        "124 audio onsets in 102 s"
+      ],
+      "inferred": [
+        "no music bed (rea-video stem separation, 2026-12-13)"
+      ],
+      "implementation": {
+        "status": "partial",
+        "existing": [
+          "fv audio plan / mix"
+        ],
+        "plan": "Brand/project audio preference: music off, SFX density high."
+      }
+    }
+  ],
+  "captions": {
+    "position": "low-centre (~2/3 height)",
+    "font": "rounded geometric sans, bold (unknown family)",
+    "highlight": "none",
+    "lineBreaks": "1\u20132 words per caption",
+    "observed": [
+      "white fill, thin dark outline, no background"
+    ],
+    "inferred": []
+  },
+  "camera": {
+    "summary": "never-still camera on one set; orbits, rises to top-down for diagrams, pushes into macros",
+    "moves": [
+      "orbit",
+      "rise to top-down",
+      "dolly-in macro",
+      "pull-back",
+      "ff jumps"
+    ]
+  },
+  "lighting": {
+    "summary": "soft warm daylight, flat cel-style shading with ink outlines and painted textures",
+    "palette": [
+      "estimated: honey wood",
+      "lawn green",
+      "signal yellow labels",
+      "blue/orange/red diagram arrows"
+    ]
+  },
+  "sound": {
+    "summary": "TTS-like voice at 210 wpm with dense SFX",
+    "musicBed": "absent (rea-video stem separation 2026-12-13; not measured by ingest)",
+    "sfx": "pops on labels, whooshes on jumps, dings on reveals",
+    "observed": [
+      "124 onsets",
+      "-14.2 LUFS"
+    ],
+    "inferred": [
+      "TTS voice-over"
+    ]
+  },
+  "storytelling": {
+    "summary": "problem\u2192fix chain with a naive hook, a mid-video callback, and a loop ending",
+    "retentionDevices": [
+      "open problem at every link",
+      "failure shown as a joke",
+      "callback",
+      "loop ending"
+    ]
+  },
+  "lessons": [
+    "Every new part must be introduced by a visible failure of the previous build.",
+    "Name each part once, with a big label on the naming word.",
+    "Jump between build stages with an ff badge instead of a hard cut on single-set films.",
+    "End by returning to the opening frame so the video loops."
+  ]
+}

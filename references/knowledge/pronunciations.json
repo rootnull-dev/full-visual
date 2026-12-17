@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "words": {
+    "1Password": {
+      "say": null,
+      "at": "2026-12-14"
+    },
+    "1Password's": {
+      "say": null,
+      "at": "2026-12-14"
+    },
+    "34-character": {
+      "say": null,
+      "at": "2026-12-14"
+    },
+    "Amar": {
+      "say": "uh-MAR",
+      "at": "2026-12-12",
+      "note": "first name (Amar Bose); approved by user 2026-12-11"
+    },
+    "Americans'": {
+      "say": null,
+      "at": "2026-12-17"
+    },
+    "ANC": {
+      "say": "ay-en-SEE",
+      "at": "2026-12-12",
+      "note": "initialism: spell the letters; approved by user"
+    },
+    "Arup": {
+      "say": "AH-rup",
+      "at": "2026-12-15"
+    },
+    "Bose": {
+      "say": "BOHZ",
+      "at": "2026-12-12",
+      "note": "surname / brand, rhymes with nose; approved by user"
+    },
+    "GitHub": {
+      "say": null,
+      "at": "2026-12-14"
+    },
+    "Hong": {
+      "say": null,
+      "at": "2026-12-15"
+    },
+    "Kong": {
+      "say": null,
+      "at": "2026-12-15"
+    },
+    "LinkedIn": {
+      "say": "LINKT-in",
+      "at": "2026-12-13"
+    },
+    "M1": {
+      "say": "M one",
+      "at": "2026-12-16",
+      "note": "Apple chip, said 'em one'"
+    },
+    "MacBook": {
+      "say": "MAK-buk",
+      "at": "2026-12-16",
+      "note": "user approved everything 2026-12-16; standard reading"
+    },
+    "MGM": {
+      "say": "em-jee-EM",
+      "at": "2026-12-13"
+    },
+    "pentest": {
+      "say": "pen test",
+      "at": "2026-12-17",
+      "note": "user picked PEN-test sample 2026-12-16"
+    },
+    "STRIX": {
+      "say": "strix",
+      "at": "2026-12-17",
+      "note": "user picked STRIKS sample 2026-12-16"
+    },
+    "USB": {
+      "say": "yoo-ess-BEE",
+      "at": "2026-12-11",
+      "note": "initialism: spell the letters"
+    }
+  }
+}

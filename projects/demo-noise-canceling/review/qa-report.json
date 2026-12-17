@@ -1,0 +1,108 @@
+{
+  "project": "demo-noise-canceling",
+  "video": "projects/demo-noise-canceling/out/demo-noise-canceling-final.mp4",
+  "checkedAt": "2026-12-11T08:52:55.031Z",
+  "summary": {
+    "fails": 0,
+    "warns": 0
+  },
+  "checks": [
+    {
+      "name": "resolution",
+      "status": "pass",
+      "detail": "1080x1920 (expected 1080x1920)"
+    },
+    {
+      "name": "frame rate",
+      "status": "pass",
+      "detail": "30 fps (expected 30)"
+    },
+    {
+      "name": "duration",
+      "status": "pass",
+      "detail": "video 39.233s (1177 frames), container 39.233s, timeline 39.233s"
+    },
+    {
+      "name": "codecs",
+      "status": "pass",
+      "detail": "video h264/yuv420p, audio aac 48000Hz 2ch"
+    },
+    {
+      "name": "black frames",
+      "status": "pass",
+      "detail": "none ≥0.25s",
+      "data": []
+    },
+    {
+      "name": "frozen video",
+      "status": "pass",
+      "detail": "no holds ≥1.5s",
+      "data": []
+    },
+    {
+      "name": "silence",
+      "status": "pass",
+      "detail": "1 gap(s) ≥0.8s below -50dB: 38.391271-39.233292",
+      "data": [
+        {
+          "start": 38.391271,
+          "end": 39.233292
+        }
+      ]
+    },
+    {
+      "name": "loudness",
+      "status": "pass",
+      "detail": "-14 LUFS integrated (target -14 ±1), LRA 2.5 LU"
+    },
+    {
+      "name": "true peak",
+      "status": "pass",
+      "detail": "-1 dBTP (target ≤ -1)"
+    },
+    {
+      "name": "narration placement",
+      "status": "pass",
+      "detail": "narration offset in render 0 ms (≤ 33 ms = 1 frame), envelope correlation 0.753",
+      "data": {
+        "lagMs": 0,
+        "corr": 0.753
+      }
+    },
+    {
+      "name": "narration sync (render vs source)",
+      "status": "pass",
+      "detail": "113/113 words matched; |Δ| median 0ms, p95 20ms"
+    },
+    {
+      "name": "word timing vs words.json",
+      "status": "info",
+      "detail": "109/111 words; |Δ| median 80ms, p95 265ms, signed mean -93ms (whisper base.en places starts early after pauses)"
+    },
+    {
+      "name": "caption contrast (active word)",
+      "status": "pass",
+      "detail": "min 9.04:1 at 29.47s (\"High-pitched noise has\"), 0/31 phrases below 4.5:1"
+    },
+    {
+      "name": "caption contrast (context words)",
+      "status": "pass",
+      "detail": "min 3.41:1 at 29.47s (\"High-pitched noise has\"), 0/31 phrases below 3:1 (WCAG AA large text)"
+    },
+    {
+      "name": "caption edge clipping",
+      "status": "pass",
+      "detail": "no caption band content touches frame edges"
+    },
+    {
+      "name": "empty frames",
+      "status": "pass",
+      "detail": "0 of 78 samples (every 0.5s) are near-uniform"
+    },
+    {
+      "name": "contact sheets",
+      "status": "info",
+      "detail": "projects/demo-noise-canceling/review/contact-scenes.jpg, projects/demo-noise-canceling/review/contact-sheet.jpg — inspect visually"
+    }
+  ]
+}

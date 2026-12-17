@@ -1,0 +1,87 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "captionChecks": [
+    {
+      "t": 1.9,
+      "activeLum": 0.5722945081359865,
+      "contextLum": 0.184474994500441,
+      "band": [
+        304,
+        504
+      ],
+      "text": "Most captions shout every word."
+    },
+    {
+      "t": 3.3333333333333335,
+      "activeLum": 0.5722945081359865,
+      "contextLum": 0.184474994500441,
+      "band": [
+        304,
+        504
+      ],
+      "text": "These follow the voice,"
+    },
+    {
+      "t": 4.7,
+      "activeLum": 0.5722945081359865,
+      "contextLum": 0.184474994500441,
+      "band": [
+        304,
+        504
+      ],
+      "text": "and only mark the idea"
+    },
+    {
+      "t": 5.233333333333333,
+      "activeLum": 0.5722945081359865,
+      "contextLum": 0.184474994500441,
+      "band": [
+        304,
+        504
+      ],
+      "text": "that matters,"
+    },
+    {
+      "t": 6.433333333333334,
+      "activeLum": 0.5722945081359865,
+      "contextLum": 0.184474994500441,
+      "band": [
+        304,
+        504
+      ],
+      "text": "even when the phrase"
+    },
+    {
+      "t": 7.7,
+      "activeLum": 0.5722945081359865,
+      "contextLum": 0.184474994500441,
+      "band": [
+        304,
+        504
+      ],
+      "text": "wraps onto two lines."
+    }
+  ],
+  "sampleTimes": [
+    0.25,
+    0.75,
+    1.25,
+    1.75,
+    2.25,
+    2.75,
+    3.25,
+    3.75,
+    4.25,
+    4.75,
+    5.25,
+    5.75,
+    6.25,
+    6.75,
+    7.25,
+    7.75,
+    8.25,
+    8.75
+  ]
+}

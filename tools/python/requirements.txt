@@ -1,0 +1,9 @@
+# Local, free Python tools for Full Visual Studio. Install with:
+#   uv venv .venv --python 3.12 && uv pip install --python .venv/bin/python -r tools/python/requirements.txt
+# (or: npm run -s fv -- setup-python)
+# Versions are the ones tested in PROGRESS.md; newer patch versions are expected to work.
+numpy>=2.0
+pillow>=10.0
+soundfile>=0.12
+kokoro>=0.9.4          # Kokoro-82M TTS (Apache-2.0 code + weights); pulls misaki, torch, phonemizer-fork, espeakng-loader
+faster-whisper>=1.1    # word-timestamp transcription for alignment and QA (MIT)

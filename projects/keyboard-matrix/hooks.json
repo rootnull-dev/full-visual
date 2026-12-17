@@ -1,0 +1,11 @@
+{
+  "criteria": ["curiosity", "specificity", "clarity", "accuracy", "visualizability"],
+  "hooks": [
+    { "id": "h1", "text": "Press a key, and your keyboard has to work out which one you hit. It finds it on a grid.", "scores": { "curiosity": 4, "specificity": 4, "clarity": 5, "accuracy": 5, "visualizability": 5 }, "notes": "Poses the question and teases the answer (grid) with a direct visual: keycap press → grid reveal." },
+    { "id": "h2", "text": "Your keyboard is playing a very fast game of Battleship.", "scores": { "curiosity": 5, "specificity": 3, "clarity": 3, "accuracy": 4, "visualizability": 4 }, "notes": "Fun analogy but names a trademarked game; row/column guess is close but scanning is not guessing." },
+    { "id": "h3", "text": "Sixteen wires. Sixty-four keys. Here's the trick.", "scores": { "curiosity": 4, "specificity": 5, "clarity": 3, "accuracy": 5, "visualizability": 4 }, "notes": "Strong number, but jumps ahead before the viewer knows why wires matter." },
+    { "id": "h4", "text": "Here's how a keyboard works.", "scores": { "curiosity": 1, "specificity": 1, "clarity": 5, "accuracy": 5, "visualizability": 2 }, "notes": "Generic control option." }
+  ],
+  "selected": "h1",
+  "reason": "Highest accuracy + visualizability; opens on a concrete action (a key press) and sets up the grid that carries the whole video. The 16→64 number from h3 is kept for the matrix scene."
+}

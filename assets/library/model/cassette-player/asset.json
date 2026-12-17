@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "id": "cassette-player",
+  "kind": "model",
+  "title": "Cassette Player",
+  "tags": [
+    "walkman",
+    "vintage",
+    "device",
+    "audio",
+    "retro",
+    "music",
+    "gadget",
+    "nostalgia",
+    "portable",
+    "cassette tape",
+    "analog",
+    "old school",
+    "classic"
+  ],
+  "categories": [
+    "props",
+    "electronics"
+  ],
+  "source": {
+    "provider": "polyhaven",
+    "url": "https://polyhaven.com/a/cassette_player",
+    "providerId": "cassette_player",
+    "authors": [
+      "Oday Abuzaeed"
+    ],
+    "retrievedAt": "2026-12-12T05:31:35.341Z"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://polyhaven.com/license",
+    "notes": "Poly Haven assets are CC0. Library UI credits Poly Haven per the API terms."
+  },
+  "files": [
+    {
+      "path": "source/cassette_player_2k.gltf",
+      "role": "main",
+      "format": "gltf",
+      "bytes": 7549,
+      "sha256": "cdcf14188143c2b8f95447dcf020b32f5f1821218e3e7d4038e344ca6a9d71f9",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/cassette_player/cassette_player_2k.gltf"
+    },
+    {
+      "path": "source/textures/cassette_player_body_arm_2k.jpg",
+      "role": "texture",
+      "format": "jpg",
+      "bytes": 594696,
+      "sha256": "fdb8bfff859c022f0f7ececb0a676a2101c0dfdda459d70ffce199a6288cb826",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cassette_player/cassette_player_body_arm_2k.jpg"
+    },
+    {
+      "path": "source/textures/cassette_player_tape_arm_2k.jpg",
+      "role": "texture",
+      "format": "jpg",
+      "bytes": 308284,
+      "sha256": "af86af4ccc3bed8586d2cfbc0f2ec9dda6c248bb10e2d9db59e56ca060c9c97d",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cassette_player/cassette_player_tape_arm_2k.jpg"
+    },
+    {
+      "path": "source/textures/cassette_player_body_nor_gl_2k.jpg",
+      "role": "texture",
+      "format": "jpg",
+      "bytes": 399091,
+      "sha256": "f0800b44ba1db32d4ee38cbfd860d6f9568780ca8ee7f82c6c2ee0d546739705",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cassette_player/cassette_player_body_nor_gl_2k.jpg"
+    },
+    {
+      "path": "source/cassette_player.bin",
+      "role": "texture",
+      "format": "bin",
+      "bytes": 147476,
+      "sha256": "5ebf8d2361d54fa9640b50c28f38a516135a39e0030e513a8cd3fd3096b335f8",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/cassette_player/cassette_player.bin"
+    },
+    {
+      "path": "source/textures/cassette_player_tape_orangeblue_diff_2k.jpg",
+      "role": "texture",
+      "format": "jpg",
+      "bytes": 436178,
+      "sha256": "f2b84e0a056662975e0c5abb0ef081a0f9a3391da91f6c2ad1d62b62e50d8388",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cassette_player/cassette_player_tape_orangeblue_diff_2k.jpg"
+    },
+    {
+      "path": "source/textures/cassette_player_body_diff_2k.jpg",
+      "role": "texture",
+      "format": "jpg",
+      "bytes": 371331,
+      "sha256": "fcbc01c9e943cf213b07716dfa4d02ac8a1f5184ed47a6ec8a55930305f70767",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cassette_player/cassette_player_body_diff_2k.jpg"
+    },
+    {
+      "path": "source/textures/cassette_player_tape_nor_gl_2k.jpg",
+      "role": "texture",
+      "format": "jpg",
+      "bytes": 331736,
+      "sha256": "0fa2b242b65d994cdd94c11692843f2902d35139540f01b5e622c972b8975b11",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cassette_player/cassette_player_tape_nor_gl_2k.jpg"
+    }
+  ],
+  "thumbnail": "thumb.jpg",
+  "materials": [
+    "cassette_player_body",
+    "cassette_player_flap",
+    "cassette_player_tape"
+  ],
+  "parts": [
+    {
+      "name": "part_00_cassette_player_body",
+      "vertices": 1282
+    },
+    {
+      "name": "part_01_cassette_player_flap",
+      "vertices": 282
+    },
+    {
+      "name": "part_02_cassette_player_tape",
+      "vertices": 772
+    },
+    {
+      "name": "part_03_cassette_player_body",
+      "vertices": 457
+    },
+    {
+      "name": "part_04_cassette_player_body",
+      "vertices": 804
+    },
+    {
+      "name": "part_05_cassette_player_body",
+      "vertices": 106
+    }
+  ],
+  "dimensions": [
+    0.12946044923640443,
+    0.04887991246855705,
+    0.23681783676147464
+  ],
+  "stats": {
+    "polycount": 4830
+  },
+  "animations": [
+    {
+      "preset": "reveal+explode+highlight",
+      "project": "cassette-exploded",
+      "scene": "explode",
+      "status": "draft",
+      "params": {
+        "asset": "cassette-player",
+        "hdri": "studio-small-09",
+        "hdriStrength": 0.55,
+        "look": "realistic",
+        "lighting": "studio-rim",
+        "parts": {
+          "split": "auto",
+          "max": 8,
+          "layers": 4
+        },
+        "camera": {
+          "move": "pull-orbit",
+          "lens": 70,
+          "start_deg": -62,
+          "end_deg": -36,
+          "elevation_deg": 12,
+          "dolly": 0.3,
+          "frame_y": 0.42,
+          "fill_w": 0.9,
+          "fill_h": 0.6,
+          "dof": true,
+          "fstop": 5.6
+        },
+        "particles": {
+          "count": 30,
+          "seed": 3,
+          "size": 0.0025,
+          "glow": 1
+        },
+        "animation": [
+          {
+            "type": "reveal",
+            "start": "start",
+            "end": "reveal-end",
+            "turn_deg": -20
+          },
+          {
+            "type": "explode",
+            "start": "explode",
+            "end": "explode-end",
+            "spread": 1.1,
+            "stagger": 0.35
+          },
+          {
+            "type": "highlight",
+            "part": "part_02",
+            "start": "tape",
+            "duration": 0.8,
+            "strength": 0.35,
+            "hold": 0.08
+          }
+        ]
+      },
+      "at": "2026-12-12T05:49:56.177Z"
+    }
+  ]
+}

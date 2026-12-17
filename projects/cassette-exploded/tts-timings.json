@@ -1,0 +1,151 @@
+{
+ "engine": "kokoro",
+ "model": "hexgrad/Kokoro-82M",
+ "voice": "am_fenrir",
+ "speed": 1.0,
+ "lang": "a",
+ "sampleRate": 24000,
+ "duration": 5.25,
+ "tokens": [
+  {
+   "text": "Take",
+   "whitespace": " ",
+   "start": 0.175,
+   "end": 0.362,
+   "paragraph": 0
+  },
+  {
+   "text": "a",
+   "whitespace": " ",
+   "start": 0.362,
+   "end": 0.425,
+   "paragraph": 0
+  },
+  {
+   "text": "cassette",
+   "whitespace": " ",
+   "start": 0.425,
+   "end": 0.825,
+   "paragraph": 0
+  },
+  {
+   "text": "player",
+   "whitespace": " ",
+   "start": 0.825,
+   "end": 1.15,
+   "paragraph": 0
+  },
+  {
+   "text": "apart",
+   "whitespace": "",
+   "start": 1.15,
+   "end": 1.475,
+   "paragraph": 0
+  },
+  {
+   "text": ",",
+   "whitespace": " ",
+   "start": 1.475,
+   "end": 1.525,
+   "paragraph": 0
+  },
+  {
+   "text": "layer",
+   "whitespace": " ",
+   "start": 1.525,
+   "end": 1.85,
+   "paragraph": 0
+  },
+  {
+   "text": "by",
+   "whitespace": " ",
+   "start": 1.85,
+   "end": 2.05,
+   "paragraph": 0
+  },
+  {
+   "text": "layer",
+   "whitespace": "",
+   "start": 2.05,
+   "end": 2.5,
+   "paragraph": 0
+  },
+  {
+   "text": ".",
+   "whitespace": " ",
+   "start": 2.5,
+   "end": 2.6,
+   "paragraph": 0
+  },
+  {
+   "text": "The",
+   "whitespace": " ",
+   "start": 2.6,
+   "end": 2.725,
+   "paragraph": 0
+  },
+  {
+   "text": "door",
+   "whitespace": "",
+   "start": 2.725,
+   "end": 3.075,
+   "paragraph": 0
+  },
+  {
+   "text": ".",
+   "whitespace": " ",
+   "start": 3.075,
+   "end": 3.15,
+   "paragraph": 0
+  },
+  {
+   "text": "The",
+   "whitespace": " ",
+   "start": 3.15,
+   "end": 3.263,
+   "paragraph": 0
+  },
+  {
+   "text": "tape",
+   "whitespace": "",
+   "start": 3.263,
+   "end": 3.625,
+   "paragraph": 0
+  },
+  {
+   "text": ".",
+   "whitespace": " ",
+   "start": 3.625,
+   "end": 3.7,
+   "paragraph": 0
+  },
+  {
+   "text": "The",
+   "whitespace": " ",
+   "start": 3.7,
+   "end": 3.825,
+   "paragraph": 0
+  },
+  {
+   "text": "speaker",
+   "whitespace": " ",
+   "start": 3.825,
+   "end": 4.275,
+   "paragraph": 0
+  },
+  {
+   "text": "grille",
+   "whitespace": "",
+   "start": 4.275,
+   "end": 5.0,
+   "paragraph": 0
+  },
+  {
+   "text": ".",
+   "whitespace": "",
+   "start": 5.0,
+   "end": 5.15,
+   "paragraph": 0
+  }
+ ]
+}

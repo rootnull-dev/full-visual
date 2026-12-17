@@ -1,0 +1,107 @@
+{
+  "inline-emoji-caption": {
+    "name": "Inline icon before a caption keyword",
+    "ids": [
+      "caption-emoji-glyph",
+      "caption-emoji-inline",
+      "caption-inline-emoji"
+    ]
+  },
+  "presenter-prop": {
+    "name": "Presenter holds a prop that literalises the idea",
+    "ids": [
+      "presenter-prop-gesture",
+      "presenter-prop-metaphor"
+    ]
+  },
+  "presenter-corner-react": {
+    "name": "Presenter reacts / acts out the keyword",
+    "ids": [
+      "presenter-gesture-mirror"
+    ]
+  },
+  "persistent-world-morph": {
+    "name": "One continuous world, morph instead of cut",
+    "ids": [
+      "no-hard-cuts-continuous"
+    ]
+  },
+  "live-readout-numbers": {
+    "name": "Live numeric readouts on the object",
+    "ids": [
+      "live-metric-readout"
+    ]
+  },
+  "honesty-footnote": {
+    "name": "Honesty micro-label (illustration / values illustrative)",
+    "ids": [
+      "disclaimer-microlabel"
+    ]
+  },
+  "scan-plane-sweep": {
+    "name": "Scan line / plane sweep with counter",
+    "ids": [
+      "scan-line-sweep"
+    ]
+  },
+  "dimension-ruler-math": {
+    "name": "Dimension rulers and size math",
+    "ids": [
+      "dimension-marker"
+    ]
+  },
+  "cta-ui-mock": {
+    "name": "Acted-out CTA inside a UI mock",
+    "ids": [
+      "comment-sheet-cta",
+      "cta-comment-mock",
+      "cta-share-sheet-mock",
+      "cta-follow-toggle",
+      "acted-out-cta"
+    ]
+  },
+  "exploded-view-stack": {
+    "ids": [],
+    "name": "Exploded view stack"
+  },
+  "perspective-tilt-flip": {
+    "ids": [],
+    "name": "Tilt from flat to oblique"
+  },
+  "dolly-in-macro": {
+    "ids": [],
+    "name": "Dolly in to macro"
+  },
+  "street-level-dive": {
+    "ids": [],
+    "name": "Fast dive to detail level"
+  },
+  "x-ray-cutaway": {
+    "ids": [],
+    "name": "X-ray cutaway"
+  },
+  "magnifier-lens": {
+    "ids": [],
+    "name": "Magnifier lens"
+  },
+  "scatter-to-form": {
+    "ids": [],
+    "name": "Particles assemble into a form"
+  },
+  "field-line-arcs": {
+    "ids": [],
+    "name": "Field-line arcs bend to a cause"
+  },
+  "axis-rescale-overshoot": {
+    "ids": [],
+    "name": "Bar overshoots, then axis rescales"
+  },
+  "small-multiples-grid": {
+    "ids": [],
+    "name": "Small multiples grid"
+  },
+  "semantic-color-coding": {
+    "ids": [],
+    "name": "Semantic colour coding"
+  }
+}

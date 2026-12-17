@@ -1,0 +1,9 @@
+{
+  "assets": [
+    { "file": "../../../assets/library/model/cassette-player/source/cassette_player_2k.gltf (+ .bin, 6 textures)", "kind": "model", "source": "licensed", "license": "CC0-1.0", "url": "https://polyhaven.com/a/cassette_player", "library": "cassette-player", "sha256": "see assets/library/model/cassette-player/asset.json", "note": "Poly Haven, CC0, no attribution required. Front panel shows a small 'Dixons' retailer logo from the original object — cover/retexture before brand promotion." },
+    { "file": "../../../assets/library/hdri/studio-small-09/source/studio_small_09_1k.hdr", "kind": "hdri", "source": "licensed", "license": "CC0-1.0", "url": "https://polyhaven.com/a/studio_small_09", "library": "studio-small-09", "note": "reflections/lighting only; background is transparent" },
+    { "file": "renders/explode/*", "kind": "render", "source": "original", "generator": "Blender 5.3 via tools/blender/fv_blender.py", "license": "original", "note": "rendered here from the assets above" },
+    { "file": "public/sfx/*", "kind": "sfx", "source": "original", "license": "original", "note": "procedural SFX library (fv sfx)" }
+  ],
+  "_schema": "each asset: { file, kind, source: 'original'|'generated'|'licensed', generator?, prompt?, license, attribution?, url?, sha256 }"
+}

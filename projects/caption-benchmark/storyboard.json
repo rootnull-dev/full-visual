@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "caption-benchmark",
+  "title": "Caption benchmark — reference preset",
+  "mode": "narrated",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "narration": {
+    "audio": "narration.wav",
+    "words": "words.json"
+  },
+  "tailSec": 0.6,
+  "captions": {
+    "enabled": true,
+    "preset": "reference",
+    "keywords": [
+      8,
+      13
+    ],
+    "breaksBefore": [
+      5,
+      9,
+      16,
+      20
+    ]
+  },
+  "scenes": [
+    {
+      "id": "caption-stage",
+      "component": "Stage",
+      "props": {
+        "tint": "black",
+        "dust": 14
+      },
+      "intent": "Isolate the caption treatment on the reference's near-black stage",
+      "sees": "Only captions",
+      "changes": "Progressive words, two keyword selection boxes, a two-line phrase",
+      "why": "Benchmark against reference caption frames"
+    }
+  ],
+  "sfx": []
+}

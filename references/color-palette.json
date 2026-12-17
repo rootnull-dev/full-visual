@@ -1,0 +1,30 @@
+{
+  "$comment": "Colors sampled from references/reference.mp4 frames (median-cut quantization + saturated-hue histograms). 'observed' = pixel-sampled; roles are our interpretation. Our house palette (src/themes) is derived from these roles, not a pixel copy.",
+  "observed": {
+    "stageBlack": { "hex": "#08080C", "where": "caption band / most scene backgrounds" },
+    "stageCharcoal": { "hex": "#14151A", "where": "panels, laptop body shadows" },
+    "indigoGridDeep": { "hex": "#0E0B1D", "where": "architecture scene background (15-21s)" },
+    "indigoGridMid": { "hex": "#131428", "where": "perspective grid field" },
+    "greenGridDeep": { "hex": "#030706", "where": "inference scene background (36-42s)" },
+    "deskBrown": { "hex": "#2B231C", "where": "night desk scene (27-50s)" },
+    "deskAmber": { "hex": "#B3895D", "where": "cardboard box / desk highlights" },
+    "paperWhite": { "hex": "#F9F9F1", "where": "blog article, message cards" },
+    "uiWhite": { "hex": "#FFFFFF", "where": "phone browser UI (50-60s)" },
+    "mintGreen": { "hex": "#4DB87F", "where": "isometric model blocks, bars, highlighted code" },
+    "deepGreen": { "hex": "#469369", "where": "processing stack" },
+    "editorialPink": { "hex": "#E2759E", "where": "competitor editorial panel (8-12s)" },
+    "magenta": { "hex": "#D84EA9", "where": "competitor badge" },
+    "captionGray": { "hex": "#737378", "where": "spoken caption words" },
+    "captionWhite": { "hex": "#FAFDFF", "where": "active caption word" },
+    "selectionNavy": { "hex": "#111A30", "where": "keyword box fill" },
+    "selectionBlue": { "hex": "#406FC3", "where": "keyword box stroke" },
+    "presenterSkin": { "hex": "#E6986A", "where": "illustrated presenter (do not reuse character)" }
+  },
+  "roles": {
+    "background": "near-black with cool tint; per-scene tinted variants (indigo for architecture, green for computation, warm brown for real-world desk)",
+    "accentPrimary": "mint green = 'the model / success / processing'",
+    "accentContrast": "pink/magenta = 'the competitor / external evidence' (scene-specific)",
+    "light": "off-white paper and white UI used as high-contrast relief scenes",
+    "text": "off-white primary, muted gray secondary"
+  }
+}

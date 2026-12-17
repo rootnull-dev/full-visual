@@ -1,0 +1,36 @@
+{
+  "project": "demo-noise-canceling",
+  "stages": {
+    "voice": {
+      "provider": "kokoro",
+      "cached": false,
+      "meta": {
+        "provider": "kokoro",
+        "model": "hexgrad/Kokoro-82M",
+        "voice": "af_heart",
+        "speed": 1.1,
+        "options": {
+          "voice": "af_heart",
+          "speed": 1.1,
+          "pauseMs": 220
+        },
+        "createdAt": "2026-12-11T08:11:01.549Z"
+      },
+      "sha256": "7f6a7199d4e170722103e2dcf0e18fc2a0a41cea7daaaa1e0697188fcd03d6de",
+      "at": "2026-12-11T08:11:01.553Z"
+    },
+    "align": {
+      "stats": {
+        "words": 111,
+        "interpolated": 0,
+        "meanWhisperDrift": 0.058
+      },
+      "status": "ok",
+      "at": "2026-12-11T08:11:07.599Z"
+    },
+    "render-final": {
+      "file": "projects/demo-noise-canceling/out/demo-noise-canceling-final.mp4",
+      "at": "2026-12-11T08:52:34.497Z"
+    }
+  }
+}

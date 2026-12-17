@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "id": "studio-small-09",
+  "kind": "hdri",
+  "title": "Studio Small 09",
+  "tags": [
+    "umbrella",
+    "softbox",
+    "infinity",
+    "lamp",
+    "studio",
+    "photo"
+  ],
+  "categories": [
+    "medium contrast",
+    "indoor",
+    "urban",
+    "artificial light",
+    "studio"
+  ],
+  "source": {
+    "provider": "polyhaven",
+    "url": "https://polyhaven.com/a/studio_small_09",
+    "providerId": "studio_small_09",
+    "authors": [
+      "Sergej Majboroda"
+    ],
+    "retrievedAt": "2026-12-12T05:31:36.168Z"
+  },
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://polyhaven.com/license",
+    "notes": "Poly Haven assets are CC0. Library UI credits Poly Haven per the API terms."
+  },
+  "files": [
+    {
+      "path": "source/studio_small_09_1k.hdr",
+      "role": "main",
+      "format": "hdr",
+      "bytes": 1615248,
+      "sha256": "e7cfda5f4e98e623db12b8bfd0184e048488e4855d9c83e2751fb44a32e80c45",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_small_09_1k.hdr"
+    }
+  ],
+  "thumbnail": "thumb.jpg",
+  "materials": [],
+  "parts": [],
+  "stats": {},
+  "animations": []
+}

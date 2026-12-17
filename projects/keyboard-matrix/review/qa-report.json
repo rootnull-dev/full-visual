@@ -1,0 +1,103 @@
+{
+  "project": "keyboard-matrix",
+  "video": "projects/keyboard-matrix/out/keyboard-matrix-final.mp4",
+  "checkedAt": "2026-12-11T08:52:08.420Z",
+  "summary": {
+    "fails": 0,
+    "warns": 0
+  },
+  "checks": [
+    {
+      "name": "resolution",
+      "status": "pass",
+      "detail": "1080x1920 (expected 1080x1920)"
+    },
+    {
+      "name": "frame rate",
+      "status": "pass",
+      "detail": "30 fps (expected 30)"
+    },
+    {
+      "name": "duration",
+      "status": "pass",
+      "detail": "video 53.333s (1600 frames), container 53.333s, timeline 53.333s"
+    },
+    {
+      "name": "codecs",
+      "status": "pass",
+      "detail": "video h264/yuv420p, audio aac 48000Hz 2ch"
+    },
+    {
+      "name": "black frames",
+      "status": "pass",
+      "detail": "none ≥0.25s",
+      "data": []
+    },
+    {
+      "name": "frozen video",
+      "status": "pass",
+      "detail": "no holds ≥1.5s",
+      "data": []
+    },
+    {
+      "name": "silence",
+      "status": "pass",
+      "detail": "none",
+      "data": []
+    },
+    {
+      "name": "loudness",
+      "status": "pass",
+      "detail": "-14 LUFS integrated (target -14 ±1), LRA 2.6 LU"
+    },
+    {
+      "name": "true peak",
+      "status": "pass",
+      "detail": "-1 dBTP (target ≤ -1)"
+    },
+    {
+      "name": "narration placement",
+      "status": "pass",
+      "detail": "narration offset in render 0 ms (≤ 33 ms = 1 frame), envelope correlation 0.887",
+      "data": {
+        "lagMs": 0,
+        "corr": 0.887
+      }
+    },
+    {
+      "name": "narration sync (render vs source)",
+      "status": "pass",
+      "detail": "169/169 words matched; |Δ| median 0ms, p95 40ms"
+    },
+    {
+      "name": "word timing vs words.json",
+      "status": "info",
+      "detail": "165/167 words; |Δ| median 52ms, p95 245ms, signed mean -78ms (whisper base.en places starts early after pauses)"
+    },
+    {
+      "name": "caption contrast (active word)",
+      "status": "pass",
+      "detail": "min 8.67:1 at 29.77s (\"flickering on and off before\"), 0/44 phrases below 4.5:1"
+    },
+    {
+      "name": "caption contrast (context words)",
+      "status": "pass",
+      "detail": "min 3.27:1 at 29.77s (\"flickering on and off before\"), 0/44 phrases below 3:1 (WCAG AA large text)"
+    },
+    {
+      "name": "caption edge clipping",
+      "status": "pass",
+      "detail": "no caption band content touches frame edges"
+    },
+    {
+      "name": "empty frames",
+      "status": "pass",
+      "detail": "0 of 106 samples (every 0.5s) are near-uniform"
+    },
+    {
+      "name": "contact sheets",
+      "status": "info",
+      "detail": "projects/keyboard-matrix/review/contact-scenes.jpg, projects/keyboard-matrix/review/contact-sheet.jpg — inspect visually"
+    }
+  ]
+}

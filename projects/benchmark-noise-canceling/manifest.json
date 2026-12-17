@@ -1,0 +1,36 @@
+{
+  "project": "benchmark-noise-canceling",
+  "stages": {
+    "voice": {
+      "provider": "kokoro",
+      "cached": false,
+      "meta": {
+        "provider": "kokoro",
+        "model": "hexgrad/Kokoro-82M",
+        "voice": "af_heart",
+        "speed": 1.1,
+        "options": {
+          "voice": "af_heart",
+          "speed": 1.1,
+          "pauseMs": 180
+        },
+        "createdAt": "2026-12-11T07:52:10.949Z"
+      },
+      "sha256": "0a417f6548a23e68119dd76169936c4300a4aa2c3e4b6bbd19adaea620176060",
+      "at": "2026-12-11T07:52:10.951Z"
+    },
+    "align": {
+      "stats": {
+        "words": 37,
+        "interpolated": 0,
+        "meanWhisperDrift": 0.053
+      },
+      "status": "ok",
+      "at": "2026-12-11T07:52:13.563Z"
+    },
+    "render-final": {
+      "file": "projects/benchmark-noise-canceling/out/benchmark-noise-canceling-final.mp4",
+      "at": "2026-12-11T08:53:06.909Z"
+    }
+  }
+}

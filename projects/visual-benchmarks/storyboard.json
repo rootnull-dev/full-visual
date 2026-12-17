@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "id": "visual-benchmarks",
+  "title": "Visual benchmark library (Three.js engine)",
+  "mode": "silent-fixture",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": "reference-cinematic-technical",
+  "brand": "default",
+  "meta": {
+    "topic": "Visual benchmarks for the Three.js-first engine",
+    "audience": "internal quality bar",
+    "targetSeconds": 36,
+    "language": "en"
+  },
+  "durationSec": 36,
+  "captions": {
+    "enabled": false,
+    "preset": "reference",
+    "keywords": [],
+    "breaksBefore": []
+  },
+  "presenter": {
+    "enabled": false,
+    "character": "nova",
+    "side": "right",
+    "keys": [
+      {
+        "at": 0,
+        "pose": "hidden"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "explode",
+      "from": 0,
+      "component": "ExplodePhone",
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      },
+      "intent": "Show what is inside a phone and how the layers stack",
+      "sees": "A photoreal generic phone lifts into six labelled layers while the camera pulls back and orbits",
+      "changes": "Assembled → exploded stack; labels draw on one by one",
+      "why": "Hardware is physical and layered; real depth, materials and shadows explain the stacking order",
+      "render": {
+        "engine": "mixed",
+        "skill": "fv-3d",
+        "concept": "Exploded stack: cover glass, OLED, frame, logic board, battery, back + cameras",
+        "assets": [
+          "procedural: projects/visual-benchmarks/scenes/ExplodePhone.tsx (original, no download)"
+        ],
+        "technique": "staggered explodeOffset along Y + push-orbit camera (inOutSine) + projected column callouts with drawn-on leaders",
+        "reason": "Physical layered object: Three.js gives true perspective, PBR reflections and contact shadows; 2D only for the crisp labels",
+        "components": [
+          "Scene3D",
+          "Lights",
+          "ContactShadows",
+          "Callouts3D",
+          "explodeOffset",
+          "material presets"
+        ]
+      }
+    },
+    {
+      "id": "micro",
+      "from": 6,
+      "component": "MicroTransistor",
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      },
+      "intent": "Show how a transistor switches: the gate opens a channel and electrons flow",
+      "sees": "A sectioned NMOS transistor; holes retreat, a glowing channel forms under the gate, electrons stream source to drain",
+      "changes": "Gate off → on; channel forms; current starts",
+      "why": "The mechanism is spatial and sub-microscopic: a lit 3D section with particles shows cause and effect that a flat diagram hides",
+      "render": {
+        "engine": "mixed",
+        "skill": "fv-3d",
+        "concept": "Cross-section of an NMOS transistor with electron/hole particles",
+        "assets": [
+          "procedural: scenes/MicroTransistor.tsx"
+        ],
+        "technique": "section model + deterministic particle populations + gate emissive + depth of field focused on the channel + column callouts",
+        "reason": "Microscopic mechanism needs depth, lighting and thousands of moving charges; Three.js Points + DOF; labels/readout as 2D overlay",
+        "components": [
+          "Scene3D",
+          "Particles",
+          "Callouts3D",
+          "Lights",
+          "DOF post"
+        ]
+      }
+    },
+    {
+      "id": "reveal",
+      "from": 12,
+      "component": "RevealLens",
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      },
+      "intent": "Premium first look at a product",
+      "sees": "A camera lens emerges from black as a rim light sweeps behind it; the light rises and the camera swings to a hero angle; the name locks up",
+      "changes": "Silhouette → fully lit hero → glint → lockup",
+      "why": "Reveals sell material quality (glass coating, rubber, metal); only physically based rendering shows it",
+      "render": {
+        "engine": "mixed",
+        "skill": "fv-3d",
+        "concept": "Reveal from black: rim sweep, light rise, profile → 3/4 hero orbit, glint, lockup",
+        "assets": [
+          "procedural: scenes/RevealLens.tsx (lathe + knurl geometry, canvas engravings)"
+        ],
+        "technique": "animated env intensity + exposure ramp + sweeping spot rim + orbit/push camera + HDR glint bloom + dust motes",
+        "reason": "Material realism and light choreography are 3D-only; the lockup is crisp 2D type",
+        "components": [
+          "Scene3D",
+          "ContactShadows",
+          "Particles",
+          "Environment"
+        ]
+      }
+    },
+    {
+      "id": "network",
+      "from": 18,
+      "component": "NetworkFlow",
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      },
+      "intent": "Explain how a web request is served from a nearby CDN copy",
+      "sees": "Six nodes on an isometric stage; links draw on; a packet hops phone→router→ISP→DNS→ISP→CDN edge; a stream returns; the origin stays dark",
+      "changes": "Links draw, request travels, cache hit, response streams back",
+      "why": "Routing is spatial (near vs far); an orthographic 3D stage keeps distances honest while staying diagram-clean",
+      "render": {
+        "engine": "mixed",
+        "skill": "fv-3d",
+        "concept": "Isometric network stage with packets along arcs and a step ticker",
+        "assets": [
+          "procedural: scenes/NetworkFlow.tsx"
+        ],
+        "technique": "orthographic iso camera + draw-on tube links (drawRange) + HDR packets with trails + node pulse rings + projected labels",
+        "reason": "Depth and placement show distance; 3D packets/shadows give physicality; 2D only for labels and the step list",
+        "components": [
+          "Scene3D",
+          "ContactShadows",
+          "projectPoint",
+          "orthographic CamPose"
+        ]
+      }
+    },
+    {
+      "id": "particles",
+      "from": 24,
+      "component": "WaveInterference",
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      },
+      "intent": "Show why two waves can add up or cancel out",
+      "sees": "A field of ~34,000 points ripples from one source; a second source switches on and the pattern splits into bright ridges and still lines",
+      "changes": "One source → two sources → interference pattern; labels mark adding and cancelling",
+      "why": "Interference is a spatial field; particles sampled from the exact superposition show it truthfully",
+      "render": {
+        "engine": "mixed",
+        "skill": "fv-3d",
+        "concept": "Two-source interference surface as a particle field",
+        "assets": [
+          "procedural: scenes/WaveInterference.tsx (analytic wave field)"
+        ],
+        "technique": "deterministic per-point superposition with expanding fronts + height colour ramp + HDR crests bloom + orbit camera + callouts at computed nodal/antinodal points",
+        "reason": "Tens of thousands of points in perspective need WebGL; callouts placed from the physics, not by eye",
+        "components": [
+          "Scene3D",
+          "Particles",
+          "Callouts3D"
+        ]
+      }
+    },
+    {
+      "id": "combo",
+      "from": 30,
+      "component": "BatteryCombo",
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      },
+      "intent": "Connect what happens inside a battery to the charging curve",
+      "sees": "A battery cell opens a quarter cutaway; lithium ions cross between layers; below, the CC-CV chart draws in sync and the charge % climbs",
+      "changes": "Cutaway opens; ions flow fast (constant current) then slow as current tapers (constant voltage)",
+      "why": "One model, two views: the ion rate in 3D is literally the current on the chart",
+      "render": {
+        "engine": "mixed",
+        "skill": "fv-3d",
+        "concept": "Quarter-cut cylindrical cell + synced CC-CV chart + state-of-charge counter",
+        "assets": [
+          "procedural: scenes/BatteryCombo.tsx"
+        ],
+        "technique": "two-plane clipIntersection cutaway + particle ion hops with rate = I(t) + SVG chart drawn to the same playhead + tabular counter",
+        "reason": "Internal structure needs a 3D cutaway; quantities need a precise 2D chart; both read the same model",
+        "components": [
+          "Scene3D",
+          "Particles",
+          "Lights",
+          "clipping planes",
+          "SVG chart"
+        ]
+      }
+    }
+  ]
+}

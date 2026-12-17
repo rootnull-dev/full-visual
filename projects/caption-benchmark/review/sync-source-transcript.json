@@ -1,0 +1,159 @@
+{
+ "engine": "faster-whisper",
+ "model": "base.en",
+ "language": "en",
+ "duration": 8.45,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 7.72,
+   "text": "Most captions shout every word. These follow the voice and only mark the idea that matters, even when the phrase wraps onto two lines."
+  }
+ ],
+ "words": [
+  {
+   "text": "Most",
+   "start": 0.0,
+   "end": 0.5,
+   "probability": 0.884
+  },
+  {
+   "text": "captions",
+   "start": 0.5,
+   "end": 1.0,
+   "probability": 0.994
+  },
+  {
+   "text": "shout",
+   "start": 1.0,
+   "end": 1.24,
+   "probability": 0.983
+  },
+  {
+   "text": "every",
+   "start": 1.24,
+   "end": 1.54,
+   "probability": 0.987
+  },
+  {
+   "text": "word.",
+   "start": 1.54,
+   "end": 1.9,
+   "probability": 1.0
+  },
+  {
+   "text": "These",
+   "start": 2.54,
+   "end": 2.58,
+   "probability": 0.988
+  },
+  {
+   "text": "follow",
+   "start": 2.58,
+   "end": 2.96,
+   "probability": 0.994
+  },
+  {
+   "text": "the",
+   "start": 2.96,
+   "end": 3.12,
+   "probability": 0.997
+  },
+  {
+   "text": "voice",
+   "start": 3.12,
+   "end": 3.34,
+   "probability": 0.998
+  },
+  {
+   "text": "and",
+   "start": 3.34,
+   "end": 3.78,
+   "probability": 0.789
+  },
+  {
+   "text": "only",
+   "start": 3.78,
+   "end": 3.94,
+   "probability": 0.998
+  },
+  {
+   "text": "mark",
+   "start": 3.94,
+   "end": 4.28,
+   "probability": 0.995
+  },
+  {
+   "text": "the",
+   "start": 4.28,
+   "end": 4.46,
+   "probability": 0.998
+  },
+  {
+   "text": "idea",
+   "start": 4.46,
+   "end": 4.76,
+   "probability": 0.998
+  },
+  {
+   "text": "that",
+   "start": 4.76,
+   "end": 4.96,
+   "probability": 0.999
+  },
+  {
+   "text": "matters,",
+   "start": 4.96,
+   "end": 5.34,
+   "probability": 0.998
+  },
+  {
+   "text": "even",
+   "start": 5.72,
+   "end": 5.94,
+   "probability": 0.995
+  },
+  {
+   "text": "when",
+   "start": 5.94,
+   "end": 6.14,
+   "probability": 0.998
+  },
+  {
+   "text": "the",
+   "start": 6.14,
+   "end": 6.22,
+   "probability": 0.997
+  },
+  {
+   "text": "phrase",
+   "start": 6.22,
+   "end": 6.42,
+   "probability": 0.997
+  },
+  {
+   "text": "wraps",
+   "start": 6.42,
+   "end": 6.86,
+   "probability": 0.703
+  },
+  {
+   "text": "onto",
+   "start": 6.86,
+   "end": 7.18,
+   "probability": 0.746
+  },
+  {
+   "text": "two",
+   "start": 7.18,
+   "end": 7.42,
+   "probability": 0.985
+  },
+  {
+   "text": "lines.",
+   "start": 7.42,
+   "end": 7.72,
+   "probability": 0.998
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "id": "cassette-exploded",
+  "title": "Cassette player — exploded view (Blender PoC)",
+  "mode": "narrated",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": "reference-cinematic-technical",
+  "brand": "default",
+  "meta": {
+    "topic": "Exploded view of a cassette player",
+    "audience": "tech enthusiasts, global",
+    "targetSeconds": 6,
+    "language": "en"
+  },
+  "tailSec": 1.2,
+  "narration": {
+    "audio": "narration.wav",
+    "words": "words.json"
+  },
+  "captions": {
+    "enabled": true,
+    "preset": "reference",
+    "keywords": [
+      4
+    ],
+    "breaksBefore": [
+      8
+    ]
+  },
+  "presenter": {
+    "enabled": false,
+    "character": "nova",
+    "side": "right",
+    "keys": [
+      {
+        "at": 0,
+        "pose": "hidden"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "explode",
+      "component": "BlenderShot",
+      "props": {
+        "tint": "black",
+        "floorGlow": 0.45,
+        "blender": {
+          "asset": "cassette-player",
+          "hdri": "studio-small-09",
+          "hdriStrength": 0.55,
+          "look": "realistic",
+          "lighting": "studio-rim",
+          "parts": {
+            "split": "auto",
+            "max": 8,
+            "layers": 4
+          },
+          "camera": {
+            "move": "pull-orbit",
+            "lens": 70,
+            "start_deg": -62,
+            "end_deg": -36,
+            "elevation_deg": 12,
+            "dolly": 0.3,
+            "frame_y": 0.42,
+            "fill_w": 0.9,
+            "fill_h": 0.6,
+            "dof": true,
+            "fstop": 5.6
+          },
+          "particles": {
+            "count": 30,
+            "seed": 3,
+            "size": 0.0025,
+            "glow": 1
+          },
+          "animation": [
+            {
+              "type": "reveal",
+              "start": "start",
+              "end": "reveal-end",
+              "turn_deg": -20
+            },
+            {
+              "type": "explode",
+              "start": "explode",
+              "end": "explode-end",
+              "spread": 1.1,
+              "stagger": 0.35
+            },
+            {
+              "type": "highlight",
+              "part": "part_02",
+              "start": "tape",
+              "duration": 0.8,
+              "strength": 0.35,
+              "hold": 0.08
+            }
+          ]
+        },
+        "callouts": [
+          {
+            "part": "part_01",
+            "label": "DOOR",
+            "event": "door",
+            "side": "right",
+            "dx": 40,
+            "dy": 150
+          },
+          {
+            "part": "part_02",
+            "label": "TAPE",
+            "event": "tape",
+            "side": "right",
+            "dx": 60,
+            "dy": -170
+          },
+          {
+            "part": "part_00",
+            "label": "SPEAKER GRILLE",
+            "event": "speaker",
+            "side": "left",
+            "dx": -60,
+            "dy": -260,
+            "anchor": [
+              0,
+              -120
+            ]
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "reveal-end",
+          "at": "w2",
+          "action": "lights up, model turns to three-quarter"
+        },
+        {
+          "id": "explode",
+          "at": "w4",
+          "action": "layers start to separate on 'apart'"
+        },
+        {
+          "id": "explode-end",
+          "at": "w7.end",
+          "action": "fully exploded by 'layer.'"
+        },
+        {
+          "id": "door",
+          "at": "w9",
+          "action": "door callout"
+        },
+        {
+          "id": "tape",
+          "at": "w11",
+          "action": "tape callout + brief accent glow"
+        },
+        {
+          "id": "speaker",
+          "at": "w13",
+          "action": "speaker grille callout"
+        }
+      ],
+      "intent": "Show what is inside a cassette player by pulling it apart into layers.",
+      "sees": "A photoreal cassette player lights up, turns, then separates into layers along its depth while the camera pushes and orbits; labels pin to the door, tape and speaker grille.",
+      "changes": "Assembled → exploded layers on 'apart … layer by layer'; callouts appear on each named part.",
+      "why": "An exploded view makes hidden structure readable at a glance — the core visual of a teardown explainer.",
+      "captions": {
+        "baselineY": 1600
+      },
+      "protect": [
+        {
+          "x": 60,
+          "y": 260,
+          "w": 960,
+          "h": 1100,
+          "label": "model + callouts"
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "at": "w4-0.1",
+      "sound": "whoosh-soft",
+      "gainDb": -12
+    },
+    {
+      "at": "w9",
+      "sound": "tick",
+      "gainDb": -14
+    },
+    {
+      "at": "w11",
+      "sound": "tick",
+      "gainDb": -14
+    },
+    {
+      "at": "w13",
+      "sound": "tick",
+      "gainDb": -14
+    }
+  ]
+}

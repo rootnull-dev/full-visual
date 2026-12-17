@@ -1,0 +1,107 @@
+{
+ "engine": "faster-whisper",
+ "model": "small.en",
+ "vad": false,
+ "promptUsed": true,
+ "language": "en",
+ "duration": 5.25,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.66,
+   "text": "Take a cassette player apart, layer by layer. The door. The tape. The speaker grille."
+  }
+ ],
+ "words": [
+  {
+   "text": "Take",
+   "start": 0.0,
+   "end": 0.36,
+   "probability": 0.908
+  },
+  {
+   "text": "a",
+   "start": 0.36,
+   "end": 0.48,
+   "probability": 0.998
+  },
+  {
+   "text": "cassette",
+   "start": 0.48,
+   "end": 0.74,
+   "probability": 0.995
+  },
+  {
+   "text": "player",
+   "start": 0.74,
+   "end": 1.14,
+   "probability": 0.999
+  },
+  {
+   "text": "apart,",
+   "start": 1.14,
+   "end": 1.46,
+   "probability": 0.994
+  },
+  {
+   "text": "layer",
+   "start": 1.6,
+   "end": 1.76,
+   "probability": 0.996
+  },
+  {
+   "text": "by",
+   "start": 1.76,
+   "end": 2.02,
+   "probability": 0.974
+  },
+  {
+   "text": "layer.",
+   "start": 2.02,
+   "end": 2.4,
+   "probability": 0.999
+  },
+  {
+   "text": "The",
+   "start": 2.68,
+   "end": 2.76,
+   "probability": 0.862
+  },
+  {
+   "text": "door.",
+   "start": 2.76,
+   "end": 2.98,
+   "probability": 0.987
+  },
+  {
+   "text": "The",
+   "start": 3.24,
+   "end": 3.28,
+   "probability": 0.908
+  },
+  {
+   "text": "tape.",
+   "start": 3.28,
+   "end": 3.56,
+   "probability": 0.992
+  },
+  {
+   "text": "The",
+   "start": 3.82,
+   "end": 3.86,
+   "probability": 0.987
+  },
+  {
+   "text": "speaker",
+   "start": 3.86,
+   "end": 4.2,
+   "probability": 0.968
+  },
+  {
+   "text": "grille.",
+   "start": 4.2,
+   "end": 4.66,
+   "probability": 0.654
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+  "$comment": "Reference caption treatment, measured from references/reference.mp4 (720x1280) and scaled x1.5 to a 1080x1920 canvas. 'observed' values were measured from pixels or consecutive frames; 'estimated' values are inferred and tuned visually. Exact original font and curves are NOT known.",
+  "canvas": { "width": 1080, "height": 1920 },
+  "font": {
+    "family": "Google Sans (OFL, vendored in public/fonts)",
+    "evidence": "observed: geometric grotesk with double-storey 'a', flat-terminal 't', round 'e' — closest open match is Google Sans. estimated: exact family unknown.",
+    "sizePx": 70,
+    "sizeEvidence": "observed: gray cap height 35px @720 -> 52px @1080; Google Sans cap-height ~0.72em -> ~70px",
+    "activeWeight": 700,
+    "contextWeight": 400,
+    "letterSpacingEm": -0.01,
+    "lineHeightPx": 82,
+    "lineHeightEvidence": "observed: line centers at y=240 and y=295 @720 -> 82px pitch @1080"
+  },
+  "position": {
+    "anchor": "center-x",
+    "firstLineBaselineY": 384,
+    "baselineEvidence": "observed: cap top y=221 @720, baseline ~256 @720 -> 332..384 @1080",
+    "maxWidthPx": 860,
+    "maxLines": 2,
+    "note": "Stays at the same band through the whole video; scenes compose their subject below it."
+  },
+  "colors": {
+    "active": "#FAFDFF",
+    "context": "#737378",
+    "contextEvidence": "observed pixel core median (115,115,120)",
+    "selectionFill": "#111A30",
+    "selectionFillEvidence": "observed median (17,26,48)",
+    "selectionStroke": "#406FC3",
+    "selectionStrokeEvidence": "observed median (64,111,195)",
+    "handleFill": "#3D7BE0",
+    "handleRing": "#B1D6FF",
+    "handleEvidence": "observed: blue dot with lighter inner highlight; ring color estimated",
+    "background": "#08080C"
+  },
+  "phrasing": {
+    "observed": "Phrases of 1-5 words, max 2 lines; breaks at commas/sentence ends and natural pauses; a new phrase replaces the previous one entirely.",
+    "maxWordsPerPhrase": 5,
+    "maxCharsPerLine": 18,
+    "breakOnPauseSec": 0.25
+  },
+  "wordStates": {
+    "upcoming": "not rendered (progressive build)",
+    "active": "bold white",
+    "spoken": "regular weight, muted gray",
+    "keyword": "stays bold white inside selection box after being spoken",
+    "evidence": "observed frame-by-frame at 15.6-17.2s: 'So' (bold white) -> 'So' gray + 'Kev' bold white -> ..."
+  },
+  "timing": {
+    "wordEnterFrames": 2,
+    "wordEnterEvidence": "observed: incoming word frame 1 is blurred/semi-opaque, frame 2 sharp",
+    "wordEnterBlurPx": 6,
+    "deactivateFrames": 1,
+    "layoutRecenter": "observed: the line re-centers to include the incoming word on the frame it starts entering (no slide animation visible at 30fps)",
+    "phraseExitFrames": 2,
+    "phraseExitEvidence": "observed: all words dim towards gray over ~2 frames then vanish",
+    "selection": {
+      "delayAfterWordFrames": 1,
+      "handlesPopFrames": 1,
+      "edgesGrowFrames": 3,
+      "sidesAndFillFrames": 2,
+      "evidence": "observed 16.17-16.37s: handles appear at TL/BR corners, then top+bottom edges grow from the center outwards, then sides + navy fill complete (~5 frames total)"
+    }
+  },
+  "selectionBox": {
+    "paddingXPx": 9,
+    "paddingTopPx": 14,
+    "paddingBottomPx": 18,
+    "strokePx": 2.25,
+    "cornerRadiusPx": 0,
+    "handleDiameterPx": 13,
+    "handleCorners": ["top-left", "bottom-right"],
+    "frequency": "observed: roughly every second phrase has one boxed semantic keyword; never more than one per phrase"
+  }
+}

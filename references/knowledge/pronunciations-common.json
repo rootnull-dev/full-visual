@@ -1,0 +1,318 @@
+{
+  "version": 1,
+  "about": "Starter pack shipped with Full Visual Studio: common tech, brand and news terms whose reading by the local Kokoro voice (misaki G2P) was checked on 2026-12-11. say=null means the voice's own reading is right (e.g. initialisms it spells letter by letter); otherwise a respelling (UPPER-CASE = stressed) or IPA in slashes. Read-only: the user's own answers in pronunciations.json override it. Country-dependent or disputed words (GIF, FAQ, SQL, Hyundai, Porsche, Adidas, Nike) are deliberately left out so the user is asked.",
+  "words": {
+    "2FA": {
+      "say": "too-ef-AY",
+      "note": "the voice reads 'two fah'"
+    },
+    "API": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "ASUS": {
+      "say": "AY-soos",
+      "note": "company's own pronunciation; the voice spelled the letters"
+    },
+    "ATM": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "AWS": {
+      "say": "ay-dub-ul-yoo-ESS",
+      "note": "the voice reads it as 'awz'"
+    },
+    "Canva": {
+      "say": "KAN-vuh",
+      "note": "unknown to the voice"
+    },
+    "CEO": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "ChatGPT": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "CIA": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "CPU": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "CSS": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "DNS": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "eSIM": {
+      "say": "EE-sim",
+      "note": "the voice spelled every letter"
+    },
+    "EU": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "FBI": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "Figma": {
+      "say": "FIG-muh",
+      "note": "unknown to the voice"
+    },
+    "Flipkart": {
+      "say": "FLIP-kart",
+      "note": "unknown to the voice"
+    },
+    "GDPR": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "GPS": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "GPT": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "GPU": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "HDD": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "HDMI": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "HDR": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "HTML": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "Huawei": {
+      "say": "WAH-way",
+      "note": "company's English pronunciation"
+    },
+    "IKEA": {
+      "say": "eye-KEE-uh",
+      "note": "English pronunciation (Swedish differs); the voice spelled the letters"
+    },
+    "Infosys": {
+      "say": "IN-foh-sis",
+      "note": "unknown to the voice"
+    },
+    "IP": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "ISP": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "Jio": {
+      "say": "JEE-oh",
+      "note": "unknown to the voice"
+    },
+    "JSON": {
+      "say": "JAY-son",
+      "note": "the voice spelled every letter"
+    },
+    "Kubernetes": {
+      "say": "koo-ber-NET-eez",
+      "note": "unknown to the voice"
+    },
+    "LCD": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "LED": {
+      "say": "el-ee-DEE",
+      "note": "the voice reads it as the word 'led'"
+    },
+    "Lenovo": {
+      "say": "leh-NOH-voh",
+      "note": "unknown to the voice"
+    },
+    "LiDAR": {
+      "say": "LY-dar",
+      "note": "mixed case was spelled out letter by letter"
+    },
+    "LLM": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "macOS": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "Medibank": {
+      "say": "MED-ee-bank",
+      "note": "unknown to the voice"
+    },
+    "MFA": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "NFC": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "nginx": {
+      "say": "EN-jin-eks",
+      "note": "'engine X'"
+    },
+    "NVMe": {
+      "say": "en-vee-em-EE",
+      "note": "unknown to the voice"
+    },
+    "OpenAI": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "Optus": {
+      "say": "OP-tus",
+      "note": "unknown to the voice"
+    },
+    "OTP": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "PayPal": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "Paytm": {
+      "say": "pay-tee-EM",
+      "note": "'pay T M'"
+    },
+    "PCIe": {
+      "say": "pee-see-eye-EE",
+      "note": "unknown to the voice"
+    },
+    "PDF": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "PNG": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "PostgreSQL": {
+      "say": "POHST-gres-kyoo-el",
+      "note": "'post-gres-Q-L'"
+    },
+    "Qantas": {
+      "say": "KWON-tus",
+      "note": "unknown to the voice"
+    },
+    "Qualcomm": {
+      "say": "KWAHL-kom",
+      "note": "unknown to the voice"
+    },
+    "Reddit": {
+      "say": "RED-it",
+      "note": "unknown to the voice"
+    },
+    "RGB": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "Samsung": {
+      "say": "SAM-sung",
+      "note": "unknown to the voice"
+    },
+    "Shopify": {
+      "say": "SHOP-ih-fy",
+      "note": "unknown to the voice"
+    },
+    "Spotify": {
+      "say": "SPOT-ih-fy",
+      "note": "unknown to the voice"
+    },
+    "SQLite": {
+      "say": "ess-kyoo-el-ight",
+      "note": "'S-Q-L-ite'"
+    },
+    "SSD": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "Swiggy": {
+      "say": "SWIG-ee",
+      "note": "unknown to the voice"
+    },
+    "TCP": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "Telstra": {
+      "say": "TEL-struh",
+      "note": "unknown to the voice"
+    },
+    "TikTok": {
+      "say": "TIK-tok",
+      "note": "unknown to the voice"
+    },
+    "UEFI": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "UK": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "UN": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "URL": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "USB": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "VPN": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "WhatsApp": {
+      "say": null,
+      "note": "initialism/name: the voice's own reading is right"
+    },
+    "WiFi": {
+      "say": "WY-fy",
+      "note": "unknown to the voice without the hyphen"
+    },
+    "Wipro": {
+      "say": "WIP-roh",
+      "note": "unknown to the voice"
+    },
+    "Woolworths": {
+      "say": "WOOL-werths",
+      "note": "unknown to the voice"
+    },
+    "Xiaomi": {
+      "say": "/ʃˈWmi/",
+      "note": "SHAO-mee; IPA because 'show' reads as the English word"
+    },
+    "Zomato": {
+      "say": "zoh-MAH-toh",
+      "note": "unknown to the voice"
+    }
+  }
+}

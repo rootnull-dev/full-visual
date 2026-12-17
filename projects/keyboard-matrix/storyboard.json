@@ -1,0 +1,687 @@
+{
+  "version": 1,
+  "id": "keyboard-matrix",
+  "title": "How your keyboard knows which key you pressed",
+  "mode": "narrated",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": "reference-cinematic-technical",
+  "brand": "default",
+  "meta": {
+    "topic": "Keyboard switch matrix scanning, debouncing and ghosting",
+    "audience": "curious general viewers",
+    "targetSeconds": 50,
+    "language": "en"
+  },
+  "narration": {
+    "audio": "narration.wav",
+    "words": "words.json"
+  },
+  "tailSec": 0.8,
+  "captions": {
+    "enabled": true,
+    "preset": "reference",
+    "keywords": [
+      19,
+      29,
+      56,
+      66,
+      79,
+      89,
+      103,
+      131,
+      134,
+      151,
+      157,
+      166
+    ],
+    "breaksBefore": []
+  },
+  "presenter": {
+    "enabled": true,
+    "character": "nova",
+    "side": "right",
+    "keys": [
+      {
+        "at": 0,
+        "pose": "wave"
+      },
+      {
+        "at": "w13",
+        "pose": "point-up"
+      },
+      {
+        "at": "w20",
+        "pose": "point-side"
+      },
+      {
+        "at": "w30",
+        "pose": "think"
+      },
+      {
+        "at": "w43",
+        "pose": "open-palm"
+      },
+      {
+        "at": "w52",
+        "pose": "point-up"
+      },
+      {
+        "at": "w58",
+        "pose": "point-side"
+      },
+      {
+        "at": "w86",
+        "pose": "shrug"
+      },
+      {
+        "at": "w97",
+        "pose": "think"
+      },
+      {
+        "at": "w112",
+        "pose": "point-side",
+        "side": "left"
+      },
+      {
+        "at": "w129",
+        "pose": "point-up",
+        "side": "left"
+      },
+      {
+        "at": "w133",
+        "pose": "open-palm",
+        "side": "left"
+      },
+      {
+        "at": "w141",
+        "pose": "point-side",
+        "side": "right"
+      },
+      {
+        "at": "w154",
+        "pose": "open-palm"
+      },
+      {
+        "at": "w158",
+        "pose": "wave"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "component": "Hook3D",
+      "events": [
+        {
+          "id": "press",
+          "at": "w0",
+          "action": "G key presses down and glows"
+        },
+        {
+          "id": "which",
+          "at": "w10",
+          "action": "'WHICH KEY?' chip"
+        },
+        {
+          "id": "hit",
+          "at": "w13",
+          "action": "camera pushes in on the G key"
+        },
+        {
+          "id": "grid",
+          "at": "w19",
+          "action": "x-ray: caps fade, row/column matrix appears; G's row and column light"
+        }
+      ],
+      "camera": [
+        {
+          "at": {
+            "scene": "start",
+            "offset": 0
+          },
+          "zoom": 1,
+          "x": 540,
+          "y": 940
+        },
+        {
+          "at": "w19",
+          "zoom": 1.06,
+          "x": 540,
+          "y": 920
+        }
+      ],
+      "intent": "Hook: one key press, and the question of how the keyboard knows which one",
+      "sees": "A procedural 3D keyboard on an indigo grid; the G key presses and glows",
+      "changes": "On 'grid' the keyboard turns x-ray and the row/column wires under G light up",
+      "why": "Starts on a familiar action and immediately reveals the hidden grid the video explains"
+    },
+    {
+      "id": "switch",
+      "from": "w20-0.3",
+      "component": "SwitchScene",
+      "transition": {
+        "type": "zoom-through",
+        "frames": 10
+      },
+      "events": [
+        {
+          "id": "under",
+          "at": "w20",
+          "action": "cutaway of one key switch slides in"
+        },
+        {
+          "id": "contacts",
+          "at": "w24",
+          "action": "'CONTACTS' callout on the two metal leaves"
+        },
+        {
+          "id": "touch",
+          "at": "w25",
+          "action": "keycap pushes down, leaves touch"
+        },
+        {
+          "id": "close",
+          "at": "w27",
+          "action": "loop on the board lights, current flows, 'CIRCUIT CLOSED' chip"
+        }
+      ],
+      "camera": [
+        {
+          "at": {
+            "scene": "start",
+            "offset": 0
+          },
+          "zoom": 1.04,
+          "x": 540,
+          "y": 900
+        },
+        {
+          "at": {
+            "scene": "end",
+            "offset": 0
+          },
+          "zoom": 1,
+          "x": 540,
+          "y": 920
+        }
+      ],
+      "intent": "Show what physically happens under the key",
+      "sees": "Side cross-section: keycap, stem, spring, two contact leaves, circuit board loop",
+      "changes": "Leaves touch on 'touch'; the loop lights and current flows on 'close'",
+      "why": "Makes 'a key press is a closed circuit' concrete before the grid"
+    },
+    {
+      "id": "wiring",
+      "from": "w30-0.35",
+      "component": "WiringScene",
+      "transition": {
+        "type": "push-left",
+        "frames": 10
+      },
+      "events": [
+        {
+          "id": "wiring",
+          "at": "w30",
+          "action": "64 keys each draw their own wire to the chip"
+        },
+        {
+          "id": "bundle",
+          "at": "w39",
+          "action": "wires thicken into a bundle; counter climbs to 64 wires"
+        },
+        {
+          "id": "grid",
+          "at": "w43",
+          "action": "wires fade; rows and columns draw through the keys"
+        },
+        {
+          "id": "cross",
+          "at": "w51",
+          "action": "crossings pulse"
+        },
+        {
+          "id": "sixteen",
+          "at": "w52",
+          "action": "counter drops 64 → 16 wires"
+        },
+        {
+          "id": "sixtyfour",
+          "at": "w56",
+          "action": "all 64 keys light in a wave; '64 keys' label"
+        }
+      ],
+      "intent": "Why a matrix: far fewer wires",
+      "sees": "An 8×8 key grid, first with one wire per key, then with 8 rows and 8 columns, plus a big wire counter",
+      "changes": "The bundle collapses into the grid on 'So'; 64 → 16 on 'Sixteen wires'",
+      "why": "The wire count is the reason the grid exists; the number makes it memorable"
+    },
+    {
+      "id": "scan",
+      "from": "w58-0.35",
+      "component": "ScanScene",
+      "transition": {
+        "type": "blur",
+        "frames": 8
+      },
+      "events": [
+        {
+          "id": "chip",
+          "at": "w60",
+          "action": "controller window appears"
+        },
+        {
+          "id": "column",
+          "at": "w66",
+          "action": "columns are driven one at a time (drive bits sweep)"
+        },
+        {
+          "id": "rows",
+          "at": "w71",
+          "action": "row read bits appear; controller logs each column"
+        },
+        {
+          "id": "lights",
+          "at": "w79",
+          "action": "scan reaches column 5; row 3 reads 1"
+        },
+        {
+          "id": "crossing",
+          "at": "w82",
+          "action": "ring on the G crossing"
+        },
+        {
+          "id": "key",
+          "at": "w85",
+          "action": "'ROW 3 × COL 5 = G' result"
+        }
+      ],
+      "intent": "Explain scanning: drive one column, read all rows",
+      "sees": "A 4×5 matrix with column drive bits above, row read bits at the side and a controller log",
+      "changes": "Drive bit sweeps across columns; when it reaches G's column, row 3 lights and the crossing is ringed",
+      "why": "Scanning is the core mechanism; the log shows the chip's point of view"
+    },
+    {
+      "id": "bounce",
+      "from": "w86-0.4",
+      "component": "BounceScene",
+      "transition": {
+        "type": "push-up",
+        "frames": 10
+      },
+      "events": [
+        {
+          "id": "bounce",
+          "at": "w89",
+          "action": "raw contact trace draws with bounces"
+        },
+        {
+          "id": "flicker",
+          "at": "w90",
+          "action": "edge counter ticks up per bounce"
+        },
+        {
+          "id": "settle",
+          "at": "w96",
+          "action": "trace settles high"
+        },
+        {
+          "id": "waits",
+          "at": "w100",
+          "action": "debounce window bracket; clean channel waits"
+        },
+        {
+          "id": "steady",
+          "at": "w103",
+          "action": "clean channel rises once"
+        },
+        {
+          "id": "tap",
+          "at": "w107",
+          "action": "two editors: raw types 'gggg', debounced types 'g'"
+        }
+      ],
+      "intent": "Contact bounce and why debouncing is needed",
+      "sees": "A two-channel scope (raw contact, debounced) and two text fields",
+      "changes": "Bounces count up on 'flickering'; the clean channel rises only after the steady window",
+      "why": "Shows the problem (many presses) and the fix (wait for steady) side by side"
+    },
+    {
+      "id": "ghost",
+      "from": "w112-0.4",
+      "component": "GhostScene",
+      "transition": {
+        "type": "zoom-through",
+        "frames": 10
+      },
+      "events": [
+        {
+          "id": "three",
+          "at": "w113",
+          "action": "A, B and D press"
+        },
+        {
+          "id": "sneak",
+          "at": "w122",
+          "action": "current path draws from column 1 through A, B and D"
+        },
+        {
+          "id": "fourth",
+          "at": "w128",
+          "action": "row 2 reads 1 while column 1 is driven"
+        },
+        {
+          "id": "ghost",
+          "at": "w131",
+          "action": "C shows as a ghost key"
+        },
+        {
+          "id": "diode",
+          "at": "w134",
+          "action": "a diode pops in at every switch"
+        },
+        {
+          "id": "blocks",
+          "at": "w138",
+          "action": "path replays and stops at B's diode; ghost disappears"
+        }
+      ],
+      "intent": "Ghosting and the diode fix",
+      "sees": "A large 2×2 matrix with drive/read bits and an animated current path",
+      "changes": "The sneak path makes C light falsely on 'ghost'; diodes block it on 'blocks the detour'",
+      "why": "The path makes an abstract electrical effect visible"
+    },
+    {
+      "id": "usb",
+      "from": "w141-0.45",
+      "component": "UsbScene",
+      "transition": {
+        "type": "blur",
+        "frames": 8
+      },
+      "events": [
+        {
+          "id": "code",
+          "at": "w146",
+          "action": "'KEY CODE' packet leaves the keyboard"
+        },
+        {
+          "id": "usb",
+          "at": "w151",
+          "action": "packet rides the USB cable"
+        },
+        {
+          "id": "computer",
+          "at": "w154",
+          "action": "packet reaches the editor window"
+        },
+        {
+          "id": "letter",
+          "at": "w157",
+          "action": "'g' is typed and highlighted"
+        }
+      ],
+      "intent": "Close the loop: a code goes to the computer, which shows the letter",
+      "sees": "The 3D keyboard, a cable, and a text editor",
+      "changes": "A packet travels the cable; the editor types the letter on 'letter'",
+      "why": "Connects the hidden mechanism back to what the viewer sees on screen"
+    },
+    {
+      "id": "outro",
+      "from": "w158-0.45",
+      "component": "Outro3D",
+      "transition": {
+        "type": "zoom-through",
+        "frames": 10
+      },
+      "events": [
+        {
+          "id": "burst",
+          "at": "w158",
+          "action": "rapid typing: keys fire with matrix flashes"
+        },
+        {
+          "id": "fast",
+          "at": "w162",
+          "action": "typed text fills the editor"
+        },
+        {
+          "id": "notice",
+          "at": "w166",
+          "action": "final glow"
+        }
+      ],
+      "intent": "Payoff: all of it happens on every key, too fast to notice",
+      "sees": "The keyboard typing rapidly in half x-ray while 'never notice' types out",
+      "changes": "Each key flash lights its row and column",
+      "why": "Returns to the opening object, now understood"
+    }
+  ],
+  "sfx": [
+    {
+      "at": 0,
+      "sound": "room-tone",
+      "gainDb": -30,
+      "until": "w166.end+0.6",
+      "fadeIn": 0.4,
+      "fadeOut": 0.6,
+      "loop": true
+    },
+    {
+      "at": "w0",
+      "sound": "key-1",
+      "gainDb": -6
+    },
+    {
+      "at": "w10",
+      "sound": "tick",
+      "gainDb": -14
+    },
+    {
+      "at": "w19",
+      "sound": "swish",
+      "gainDb": -12
+    },
+    {
+      "at": "w20-0.4",
+      "sound": "whoosh",
+      "gainDb": -15
+    },
+    {
+      "at": "w25",
+      "sound": "mech-clack",
+      "gainDb": -7
+    },
+    {
+      "at": "w27",
+      "sound": "data-blips",
+      "gainDb": -18
+    },
+    {
+      "at": "w30-0.4",
+      "sound": "whoosh-soft",
+      "gainDb": -15
+    },
+    {
+      "at": "w39",
+      "sound": "riser",
+      "gainDb": -20
+    },
+    {
+      "at": "w43",
+      "sound": "swish",
+      "gainDb": -12
+    },
+    {
+      "at": "w52",
+      "sound": "thump",
+      "gainDb": -12
+    },
+    {
+      "at": "w56",
+      "sound": "impact-reveal",
+      "gainDb": -14
+    },
+    {
+      "at": "w58-0.4",
+      "sound": "whoosh-soft",
+      "gainDb": -15
+    },
+    {
+      "at": "w66",
+      "sound": "tick",
+      "gainDb": -16,
+      "until": "w79",
+      "loop": true,
+      "fadeOut": 0.1
+    },
+    {
+      "at": "w79",
+      "sound": "pop",
+      "gainDb": -12
+    },
+    {
+      "at": "w85",
+      "sound": "chime",
+      "gainDb": -16
+    },
+    {
+      "at": "w86-0.4",
+      "sound": "whoosh-soft",
+      "gainDb": -15
+    },
+    {
+      "at": "w89",
+      "sound": "key-2",
+      "gainDb": -10
+    },
+    {
+      "at": "w90",
+      "sound": "click-soft",
+      "gainDb": -14
+    },
+    {
+      "at": "w91",
+      "sound": "click-soft",
+      "gainDb": -15
+    },
+    {
+      "at": "w93",
+      "sound": "click-soft",
+      "gainDb": -16
+    },
+    {
+      "at": "w103",
+      "sound": "pop",
+      "gainDb": -13
+    },
+    {
+      "at": "w107",
+      "sound": "key-3",
+      "gainDb": -12
+    },
+    {
+      "at": "w112-0.4",
+      "sound": "whoosh",
+      "gainDb": -15
+    },
+    {
+      "at": "w113",
+      "sound": "key-1",
+      "gainDb": -10
+    },
+    {
+      "at": "w114",
+      "sound": "key-2",
+      "gainDb": -11
+    },
+    {
+      "at": "w117",
+      "sound": "key-3",
+      "gainDb": -11
+    },
+    {
+      "at": "w122",
+      "sound": "data-blips",
+      "gainDb": -18
+    },
+    {
+      "at": "w131",
+      "sound": "thump",
+      "gainDb": -12
+    },
+    {
+      "at": "w134",
+      "sound": "click-soft",
+      "gainDb": -12
+    },
+    {
+      "at": "w138",
+      "sound": "pop",
+      "gainDb": -12
+    },
+    {
+      "at": "w141-0.45",
+      "sound": "whoosh-soft",
+      "gainDb": -15
+    },
+    {
+      "at": "w146",
+      "sound": "data-blips",
+      "gainDb": -17
+    },
+    {
+      "at": "w151",
+      "sound": "whoosh-soft",
+      "gainDb": -16
+    },
+    {
+      "at": "w157",
+      "sound": "key-2",
+      "gainDb": -9
+    },
+    {
+      "at": "w158-0.45",
+      "sound": "whoosh",
+      "gainDb": -15
+    },
+    {
+      "at": "w158",
+      "sound": "key-1",
+      "gainDb": -11
+    },
+    {
+      "at": "w159",
+      "sound": "key-3",
+      "gainDb": -12
+    },
+    {
+      "at": "w160",
+      "sound": "key-2",
+      "gainDb": -12
+    },
+    {
+      "at": "w161",
+      "sound": "key-1",
+      "gainDb": -12
+    },
+    {
+      "at": "w162",
+      "sound": "key-3",
+      "gainDb": -12
+    },
+    {
+      "at": "w163",
+      "sound": "key-2",
+      "gainDb": -12
+    },
+    {
+      "at": "w166",
+      "sound": "chime",
+      "gainDb": -14
+    }
+  ]
+}

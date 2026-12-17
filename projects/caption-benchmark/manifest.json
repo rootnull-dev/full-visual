@@ -1,0 +1,35 @@
+{
+  "project": "caption-benchmark",
+  "stages": {
+    "voice": {
+      "provider": "kokoro",
+      "cached": false,
+      "meta": {
+        "provider": "kokoro",
+        "model": "hexgrad/Kokoro-82M",
+        "voice": "af_heart",
+        "speed": 1.1,
+        "options": {
+          "voice": "af_heart",
+          "speed": 1.1
+        },
+        "createdAt": "2026-12-11T07:46:18.193Z"
+      },
+      "sha256": "926851cb47b36efce499eda74e4fa1fb26a82a80da025b3b4e08ba1667ad841c",
+      "at": "2026-12-11T07:46:18.195Z"
+    },
+    "align": {
+      "stats": {
+        "words": 24,
+        "interpolated": 0,
+        "meanWhisperDrift": 0.058
+      },
+      "status": "ok",
+      "at": "2026-12-11T07:46:20.865Z"
+    },
+    "render-final": {
+      "file": "projects/caption-benchmark/out/caption-benchmark-final.mp4",
+      "at": "2026-12-11T08:24:31.193Z"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "repo-explainer",
+  "name": "Repo explainer (cream / serif-box)",
+  "colors": {
+    "bg": "#1A1A1F",
+    "ink": "#F2F2F0",
+    "inkMuted": "#919192",
+    "accent": "#56C98B",
+    "accentDeep": "#38835A"
+  },
+  "captions": {
+    "preset": "serif-box"
+  },
+  "look": {
+    "background": "stage",
+    "lines": "light",
+    "style": "studio",
+    "keyword": "box"
+  },
+  "presenter": {
+    "enabled": true,
+    "character": "nova"
+  },
+  "voice": {
+    "provider": "kokoro",
+    "voice": "am_fenrir",
+    "speed": 1
+  },
+  "$comment": "GitHub-repo explainer look (references/library/agent-sync-style): serif-box captions with the preset's own blue selection box and light-tone variant on cream. Copy of default otherwise."
+}

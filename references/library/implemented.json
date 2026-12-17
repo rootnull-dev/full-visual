@@ -1,0 +1,210 @@
+{
+  "perspective-tilt-flip": {
+    "status": "have",
+    "components": [
+      "src/animation/Camera3D.tsx (World3D, cam3Preset, Block3D)"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'camera-rig'",
+    "usage": "<World3D keys={cam3Preset('tilt-to-oblique', from, 20)}>\u2026</World3D>"
+  },
+  "dolly-in-macro": {
+    "status": "have",
+    "components": [
+      "src/animation/Camera3D.tsx (World3D, cam3Preset, Block3D)"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'camera-rig'",
+    "usage": "<World3D keys={cam3Preset('dolly-in', from, 30, { focus })}>"
+  },
+  "street-level-dive": {
+    "status": "have",
+    "components": [
+      "src/animation/Camera3D.tsx (World3D, cam3Preset, Block3D)"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'camera-rig'",
+    "usage": "cam3Preset('dive', from, 12, { start: {tilt: 50}, focus }) then 'rise' to return"
+  },
+  "grid-dive-to-one": {
+    "status": "partial",
+    "components": [
+      "src/animation/Camera3D.tsx (World3D, cam3Preset, Block3D)"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'camera-rig'"
+  },
+  "board-to-city-metaphor": {
+    "status": "partial",
+    "components": [
+      "src/animation/Camera3D.tsx (World3D, cam3Preset, Block3D)"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'camera-rig'"
+  },
+  "pull-back-reveal": {
+    "status": "have",
+    "components": [
+      "src/animation/Camera3D.tsx (World3D, cam3Preset, Block3D)",
+      "tools/blender/fv_blender.py camera move 'pull-orbit' (Blender shots)"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'camera-rig'",
+    "usage": "cam3Preset('pull-back', from, 25)"
+  },
+  "exploded-view-stack": {
+    "status": "have",
+    "components": [
+      "src/components/objects/ExplodedStack.tsx",
+      "src/components/three-dimensional/BlenderShot.tsx + tools/blender/fv_blender.py (photoreal: animation type 'explode', layered along the thin axis; callouts follow parts)"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'exploded-stack'; photoreal Blender variant rendered in projects/cassette-exploded (fv blender, 2026-12-11)",
+    "usage": "<ExplodedStack layers=[\u2026] explode={p('split',30)} labels={p('labels',40)} focus={i} />"
+  },
+  "leader-line-labels": {
+    "status": "have",
+    "components": [
+      "src/components/diagrams/Callout.tsx",
+      "ExplodedStack"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'exploded-stack'",
+    "usage": "<Callout ax ay lx ly title sub t /> inside an <svg>"
+  },
+  "scatter-to-form": {
+    "status": "have",
+    "components": [
+      "src/components/particles/ParticleForm.tsx (ParticleForm)"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'particles'",
+    "usage": "<ParticleForm count from={{kind:'scatter'}} to={{kind:'grid'|'disc'|'points',\u2026}} t={p('form',40)} />"
+  },
+  "courier-traffic-flow": {
+    "status": "have",
+    "components": [
+      "src/components/particles/ParticleForm.tsx (FlowAlongPath)"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'particles'",
+    "usage": "<FlowAlongPath points=[\u2026] speed={6} color />"
+  },
+  "ambient-particles": {
+    "status": "have",
+    "components": [
+      "ParticleForm drift",
+      "Stage dust"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'particles'"
+  },
+  "magnifier-lens": {
+    "status": "have",
+    "components": [
+      "src/components/diagrams/MagnifierLens.tsx"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'magnifier'",
+    "usage": "<MagnifierLens x y r focus zoom t inside={<Inner/>}><Outer/></MagnifierLens>"
+  },
+  "x-ray-cutaway": {
+    "status": "have",
+    "components": [
+      "src/components/diagrams/CutawayReveal.tsx",
+      "MagnifierLens inside="
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'cutaway-field'",
+    "usage": "<CutawayReveal outer={\u2026} inner={\u2026} t mode='wipe'|'iris'|'window' />"
+  },
+  "transparent-surface-reveal": {
+    "status": "have",
+    "components": [
+      "src/components/diagrams/CutawayReveal.tsx"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'cutaway-field'",
+    "usage": "<CutawayReveal mode='wipe' angle={90} \u2026/>"
+  },
+  "field-line-arcs": {
+    "status": "have",
+    "components": [
+      "src/components/diagrams/FieldLines.tsx"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'cutaway-field'",
+    "usage": "<FieldLines emitters=[x\u2026] y attractor={{x,y,strength}} t />"
+  },
+  "live-readout-numbers": {
+    "status": "have",
+    "components": [
+      "src/components/charts/DataViz.tsx (LiveReadout, valueAt)"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'cutaway-field'",
+    "usage": "<LiveReadout x y keys=[{frame,value}\u2026] alertBelow />"
+  },
+  "honesty-footnote": {
+    "status": "have",
+    "components": [
+      "src/components/charts/DataViz.tsx (MicroNote)"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'cutaway-field'",
+    "usage": "<MicroNote text='illustration \u00b7 values illustrative' />"
+  },
+  "scan-plane-sweep": {
+    "status": "have",
+    "components": [
+      "src/components/diagrams/ScanSweep.tsx"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'scan-sweep'",
+    "usage": "<ScanSweep x y w h t total unit />"
+  },
+  "small-multiples-grid": {
+    "status": "have",
+    "components": [
+      "src/components/charts/DataViz.tsx (TileGrid, shareState)"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'tile-grid'",
+    "usage": "<TileGrid x y w cols rows t state={shareState(0.46)} />"
+  },
+  "grid-fill-construct": {
+    "status": "partial",
+    "components": [
+      "TileGrid"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'tile-grid'"
+  },
+  "stamp-slam": {
+    "status": "have",
+    "components": [
+      "src/components/charts/DataViz.tsx (StampSlam)"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'tile-grid'",
+    "usage": "<StampSlam text t={p('verdict',12)} />"
+  },
+  "axis-rescale-overshoot": {
+    "status": "have",
+    "components": [
+      "src/components/charts/DataViz.tsx (IsoBars)"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'iso-bars'",
+    "usage": "<IsoBars bars t maxBefore maxAfter rescale={p('rescale',20)} />"
+  },
+  "iso-skyscraper-bars": {
+    "status": "have",
+    "components": [
+      "IsoBars"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'iso-bars'",
+    "usage": "<IsoBars \u2026 />"
+  },
+  "semantic-color-coding": {
+    "status": "have",
+    "components": [
+      "CaptionTrack keywordColors",
+      "storyboard captions.keywordColors"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'caption-colors'",
+    "usage": "storyboard captions.keywordColors: { '<wordId>': '#hex' } + same hex in scene props"
+  },
+  "method-color-coding": {
+    "status": "partial",
+    "components": [
+      "CaptionTrack keywordColors"
+    ],
+    "tested": "rendered in previews/techniques/contact-sheet.jpg (fv technique-sheet, 2026-12-11) and inspected; demo 'caption-colors'"
+  },
+  "persistent-watermark-handle": {
+    "status": "have",
+    "components": [
+      "src/components/overlays/BrandHandle.tsx"
+    ],
+    "tested": "2026-12-16: brand.handle bottom-center @yourhandle, fv stills characterai-chats-sold frames 60/420/900/1320/1700 inspected"
+  }
+}

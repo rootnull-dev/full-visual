@@ -1,0 +1,271 @@
+{
+ "source": "references/reference.mp4",
+ "duration": 68.635,
+ "resolution": [
+  720,
+  1280
+ ],
+ "fps": 30,
+ "sceneDetectChangesSec": [
+  0.867,
+  1.4,
+  3.1,
+  3.6,
+  5.43,
+  9.27,
+  12.4,
+  12.57,
+  15.67,
+  21.23,
+  27.2,
+  35.93,
+  36.5,
+  42.03,
+  47.8,
+  48.17,
+  48.73,
+  49.5,
+  50.4,
+  56.13,
+  56.83,
+  58.8,
+  59.67,
+  60.37
+ ],
+ "sceneDetectNote": "ffmpeg select=gt(scene,0.08); includes large in-scene changes, only 3 exceed 0.25 (12.4, 15.67, 50.37) - most transitions are continuous (morphs, crossfades, pushes), not hard cuts",
+ "averageSceneLengthSec": 4.9,
+ "scenes": [
+  {
+   "index": 1,
+   "id": "hook-physical",
+   "start": 0.0,
+   "end": 5.0,
+   "narration": "Imagine an AI so fast that the answer shows up before your finger leaves the button.",
+   "visual": "Physical cutaway: oversized illustrated finger presses a laptop Return key; laptop sliced open showing logic board/chip; stopwatch readout '0.032 s' then decision readouts (score %, yes/no %, choice %) stack beside the key; '0.495 s' timer.",
+   "motion": "Push-in on key; finger press with anticipation and overshoot; readouts slide/fade in staggered (~4f apart).",
+   "purpose": "Question established through a physical action + measured timing.",
+   "wordTriggers": [
+    "fast -> stopwatch value appears",
+    "button -> finger lifts"
+   ],
+   "transitionOut": "cut on 'Someone' (scene detect 5.43s)",
+   "evidence": "observed from 1fps frames, 2s contact sheet and 10fps transition strips; start/end are approximate (aligned to narration segments and scene-detect times), not verified edit points"
+  },
+  {
+   "index": 2,
+   "id": "open-source-reveal",
+   "start": 5.0,
+   "end": 7.4,
+   "narration": "Someone just open -sourced one, and it's free.",
+   "visual": "Same laptop internals, camera lower; a stack of translucent violet layers assembles bottom-up on the board; then file tree card 'LICENSE / model.py / serve.py ...'.",
+   "motion": "Staggered layer assembly (~3f per layer) with slight upward settle; file list slides in.",
+   "purpose": "Mechanism shown as physical object on hardware.",
+   "wordTriggers": [
+    "open-sourced -> stack assembles",
+    "free -> license panel"
+   ],
+   "transitionOut": "hard cut at 9.27",
+   "evidence": "observed from 1fps frames, 2s contact sheet and 10fps transition strips; start/end are approximate (aligned to narration segments and scene-detect times), not verified edit points"
+  },
+  {
+   "index": 3,
+   "id": "repo-and-competitor",
+   "start": 7.4,
+   "end": 12.4,
+   "narration": "It's called Kev, and it copies Jev, a decision AI that companies pay type -safe to use.",
+   "visual": "Dark repo page UI (logo wordmark, README, curl snippet); presenter character enters bottom-right; pink editorial panel with pixel-texture slides over showing competitor logo, token counter and price.",
+   "motion": "UI slides up; pink panel wipes in from right; numbers count up; presenter waves/points.",
+   "purpose": "Evidence + context: who made it, what it copies, what that costs.",
+   "wordTriggers": [
+    "copies -> second card overlays",
+    "pay -> price counts up"
+   ],
+   "transitionOut": "pink card expands into next scene (12.4)",
+   "evidence": "observed from 1fps frames, 2s contact sheet and 10fps transition strips; start/end are approximate (aligned to narration segments and scene-detect times), not verified edit points"
+  },
+  {
+   "index": 4,
+   "id": "blog-evidence",
+   "start": 12.4,
+   "end": 15.6,
+   "narration": "A blogger worked out how Jev is built and posted it online.",
+   "visual": "Light editorial blog article inside a browser frame (title, chart 'server time', figure), presenter bottom-left pointing.",
+   "motion": "Card-to-fullscreen expansion (~0.3s), page scrolls slightly; figure highlighted.",
+   "purpose": "Source evidence shown as a real-looking document.",
+   "wordTriggers": [
+    "blogger -> article appears",
+    "posted -> browser chrome visible"
+   ],
+   "transitionOut": "slide down + darken to indigo grid (15.6)",
+   "evidence": "observed from 1fps frames, 2s contact sheet and 10fps transition strips; start/end are approximate (aligned to narration segments and scene-detect times), not verified edit points"
+  },
+  {
+   "index": 5,
+   "id": "architecture-iso",
+   "start": 15.6,
+   "end": 21.2,
+   "narration": "So Kev rebuilt that design on top of free Quen models, and it even works with Jev's own code.",
+   "visual": "Indigo perspective grid; isometric mint-green block stacks next to gray/white stacks with glass overlay; then tall tower stack with callout labels (license tag, 'pointer head', adapter, base model) and a small bar chart; code-editor window overlays.",
+   "motion": "3D-ish isometric assembly with stagger; slow camera drift/rotation; labels draw on with leader lines; code types.",
+   "purpose": "Architecture explained spatially: rebuilt design on top of base models.",
+   "wordTriggers": [
+    "rebuilt -> stacks assemble",
+    "Qwen models -> labels",
+    "code -> editor slides in"
+   ],
+   "transitionOut": "soft blur crossfade (21.2)",
+   "evidence": "observed from 1fps frames, 2s contact sheet and 10fps transition strips; start/end are approximate (aligned to narration segments and scene-detect times), not verified edit points"
+  },
+  {
+   "index": 6,
+   "id": "decides-not-chats",
+   "start": 21.2,
+   "end": 26.7,
+   "narration": "Like Jev, it never chats. It only decides. Yes or no. Pick one. Or rate it.",
+   "visual": "Dark green-tinted grid floor; flat stack with 'nothing is generated / 1 pass' labels; scattered word tokens float along a path; yes/no answer card; presenter holds small card.",
+   "motion": "Tokens drift in arc; single pass highlight sweeps through stack; answer card pops.",
+   "purpose": "Contrast chat vs. single-pass decision.",
+   "wordTriggers": [
+    "chats -> tokens scatter",
+    "decides -> one pass glow",
+    "yes or no -> answer card"
+   ],
+   "transitionOut": "dissolve to desk",
+   "evidence": "observed from 1fps frames, 2s contact sheet and 10fps transition strips; start/end are approximate (aligned to narration segments and scene-detect times), not verified edit points"
+  },
+  {
+   "index": 7,
+   "id": "complaint-desk",
+   "start": 26.7,
+   "end": 33.6,
+   "narration": "Give it a complaint. Shoes arrived two weeks late in the wrong size and two charges on my card. Then ask, which team handles this?",
+   "visual": "Warm brown desk at night; laptop inbox; white customer-message card types the complaint with underlined key phrases; shoe box with size label (expected vs. actual); phone showing two identical charges.",
+   "motion": "Card scales in from small with thump; text types word-synced; underline draws under 'two weeks late', 'wrong size', 'two charges'; props slide in from bottom.",
+   "purpose": "Turn the abstract model into a recognisable real situation.",
+   "wordTriggers": [
+    "two weeks -> underline",
+    "wrong size -> shoe label",
+    "two charges -> phone shows two lines"
+   ],
+   "transitionOut": "zoom/whip to terminal",
+   "evidence": "observed from 1fps frames, 2s contact sheet and 10fps transition strips; start/end are approximate (aligned to narration segments and scene-detect times), not verified edit points"
+  },
+  {
+   "index": 8,
+   "id": "terminal-questions",
+   "start": 33.6,
+   "end": 36.1,
+   "narration": "Is it urgent? How angry is the customer?",
+   "visual": "Terminal window with a curl JSON request typing the three questions; keyboard at bottom with finger pressing return.",
+   "motion": "Typing synced to speech; keycap depress; return press triggers next scene.",
+   "purpose": "Show the actual interface used to ask.",
+   "wordTriggers": [
+    "team -> 'department' field",
+    "urgent -> 'escalate' field",
+    "angry -> 'frustration' field"
+   ],
+   "transitionOut": "zoom-blur push into stack (36.1)",
+   "evidence": "observed from 1fps frames, 2s contact sheet and 10fps transition strips; start/end are approximate (aligned to narration segments and scene-detect times), not verified edit points"
+  },
+  {
+   "index": 9,
+   "id": "inference-results",
+   "start": 36.1,
+   "end": 42.2,
+   "narration": "In about half a second on a laptop, it answers all three. Yes, it's urgent and pretty frustrated.",
+   "visual": "Green processing stack with scanning bars; large '0.495 s' timer; results panel with three rows (choice/yes-no/score), bars and percentages.",
+   "motion": "Scan-line sweeps through layers; count-up timer; bars grow staggered; percentages count.",
+   "purpose": "Reveal results progressively with measurement.",
+   "wordTriggers": [
+    "half a second -> timer",
+    "all three -> three rows reveal",
+    "urgent -> 93% bar"
+   ],
+   "transitionOut": "blur crossfade back to desk",
+   "evidence": "observed from 1fps frames, 2s contact sheet and 10fps transition strips; start/end are approximate (aligned to narration segments and scene-detect times), not verified edit points"
+  },
+  {
+   "index": 10,
+   "id": "confidence-routing",
+   "start": 42.2,
+   "end": 47.2,
+   "narration": "Each answer comes with a percentage. So the sure ones get handled and the unsure ones go to a person.",
+   "visual": "Desk: order queue list, customer card, three score cards with bars; 'URGENT' stamp; wire tray labelled 'needs a person'; coffee mug with steam.",
+   "motion": "Stamp slams with small shake; card flies into tray; bars animate.",
+   "purpose": "Explain confidence-based routing.",
+   "wordTriggers": [
+    "percentage -> bars",
+    "handled -> stamp",
+    "person -> card into tray"
+   ],
+   "transitionOut": "continuous",
+   "evidence": "observed from 1fps frames, 2s contact sheet and 10fps transition strips; start/end are approximate (aligned to narration segments and scene-detect times), not verified edit points"
+  },
+  {
+   "index": 11,
+   "id": "other-uses",
+   "start": 47.2,
+   "end": 50.4,
+   "narration": "Same trick for spam, reviews, or any message you need sorted.",
+   "visual": "Same desk; message card swaps to a news article then reviews; row of labelled trays (needs a person, spam, reviews, business).",
+   "motion": "Card swap with slide; trays light as items sorted.",
+   "purpose": "Generalise the trick.",
+   "wordTriggers": [
+    "spam -> spam tray",
+    "reviews -> reviews tray",
+    "sorted -> trays fill"
+   ],
+   "transitionOut": "phone whips up from bottom (50.4)",
+   "evidence": "observed from 1fps frames, 2s contact sheet and 10fps transition strips; start/end are approximate (aligned to narration segments and scene-detect times), not verified edit points"
+  },
+  {
+   "index": 12,
+   "id": "try-it-phone",
+   "start": 50.4,
+   "end": 60.0,
+   "narration": "And you can try it free in your browser. Search Kev on hugging face. Open the demo and tap the support triage example, or paste your own message, change the questions and hit decide.",
+   "visual": "Light phone UI: browser address bar typing, search results list, model page with Decide button, text field with editable message, JSON questions editor.",
+   "motion": "Phone slides up; on-screen keyboard; typing; taps with oversized finger; scrolling.",
+   "purpose": "Concrete how-to demonstration.",
+   "wordTriggers": [
+    "search -> typing",
+    "demo -> page",
+    "decide -> button press"
+   ],
+   "transitionOut": "cut to dark grid (60.0)",
+   "evidence": "observed from 1fps frames, 2s contact sheet and 10fps transition strips; start/end are approximate (aligned to narration segments and scene-detect times), not verified edit points"
+  },
+  {
+   "index": 13,
+   "id": "limits-recap",
+   "start": 60.0,
+   "end": 64.8,
+   "narration": "It can't chat or look things up, but for fast decisions, it's hard to beat free.",
+   "visual": "Dark grid with decision stack + pointer head; limitation note card; recap readouts and '0.495 s'.",
+   "motion": "Readouts reassemble; stack pulses.",
+   "purpose": "Honest limitation + summary.",
+   "wordTriggers": [
+    "chat -> 'options: none' card",
+    "fast -> timer"
+   ],
+   "transitionOut": "cut to CTA",
+   "evidence": "observed from 1fps frames, 2s contact sheet and 10fps transition strips; start/end are approximate (aligned to narration segments and scene-detect times), not verified edit points"
+  },
+  {
+   "index": 14,
+   "id": "cta",
+   "start": 64.8,
+   "end": 68.64,
+   "narration": "Comment AI to get weekly AI superpowers.",
+   "visual": "Comment input UI over laptop keyboard; finger types 'AI'; results cards behind.",
+   "motion": "Typing + send; final hold.",
+   "purpose": "Call to action.",
+   "wordTriggers": [
+    "Comment -> input box",
+    "superpowers -> boxed"
+   ],
+   "transitionOut": "end",
+   "evidence": "observed from 1fps frames, 2s contact sheet and 10fps transition strips; start/end are approximate (aligned to narration segments and scene-detect times), not verified edit points"
+  }
+ ]
+}

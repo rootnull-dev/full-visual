@@ -1,0 +1,65 @@
+{
+  "sources": [
+    {
+      "id": "s1",
+      "title": "How a Keyboard Matrix Works",
+      "publisher": "QMK Firmware documentation",
+      "url": "https://docs.qmk.fm/how_a_matrix_works",
+      "accessed": "2026-12-11",
+      "used_for": [
+        "a pressed key makes a column wire contact a row wire and completes a circuit",
+        "firmware sends a logical 1 to the columns one at a time and reads all rows at once (matrix scanning)",
+        "pressing three keys of a 2x2 square makes the fourth read as pressed (ghosting)",
+        "a diode after each switch stops the unintended path"
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Keyboard matrix circuit",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Keyboard_matrix_circuit",
+      "accessed": "2026-12-11",
+      "used_for": [
+        "16 wires in 8 rows and 8 columns can connect 64 keys",
+        "without a matrix, one wire per key makes an awkwardly thick bundle",
+        "scanning happens so quickly the user is unaware of any delay",
+        "a diode per crossing prevents phantom keys"
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Keyboard technology",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Keyboard_technology",
+      "accessed": "2026-12-11",
+      "used_for": [
+        "mechanical contacts can make and break several times before settling (contact bounce), enough to register multiple keystrokes",
+        "the controller debounces by filtering brief transitions or waiting for the signal to remain stable",
+        "the controller scans its switch matrix and sends key reports to the host computer"
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Computer keyboard (section: Control processor)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Computer_keyboard",
+      "accessed": "2026-12-11",
+      "used_for": [
+        "control circuitry converts key presses into key codes (usually scancodes)",
+        "three closed switches in a matrix without diodes can produce a fourth phantom key at the intersection of their lines",
+        "contacts bounce for several milliseconds; the processor debounces into one confirmed keystroke"
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Scancode (section: USB)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Scancode",
+      "accessed": "2026-12-11",
+      "used_for": [
+        "a scancode is a number used by a keyboard protocol to identify a key",
+        "USB keyboards use their own set of scancodes from the USB HID specification"
+      ]
+    }
+  ]
+}

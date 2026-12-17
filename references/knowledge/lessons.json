@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "text": "Approval policy: after the user approves the script (and answers every pronunciation question), run voice, align, storyboard, scenes, stills self-inspection, final render, QA and post.md to the end without waiting for voice/storyboard/preview approvals. Stop only for paid calls, pronunciation questions, unfixable blockers or queued change requests.",
+      "scope": "universal",
+      "source": "feedback",
+      "tags": [
+        "approvals",
+        "workflow"
+      ],
+      "id": 1,
+      "at": "2026-12-11T19:50:23.991Z"
+    },
+    {
+      "text": "GitHub repo videos follow references/knowledge/niches/github-repo.md: repo card + star count hook, pain, reveal, 3 numbered features acted out in UI, comment-keyword CTA; dark/cream world swaps at chapters.",
+      "scope": "universal",
+      "source": "feedback",
+      "tags": [
+        "story",
+        "github"
+      ],
+      "id": 2,
+      "at": "2026-12-17T07:18:37.201Z"
+    },
+    {
+      "text": "Every video carries the brand watermark when brand.handle is set (bottom-centre); keep scene content above y≈1630.",
+      "scope": "universal",
+      "source": "feedback",
+      "tags": [
+        "composition",
+        "brand"
+      ],
+      "id": 3,
+      "at": "2026-12-17T07:18:37.489Z"
+    }
+  ]
+}

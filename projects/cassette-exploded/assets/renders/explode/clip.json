@@ -1,0 +1,28 @@
+{
+ "preview": {
+  "quality": "preview",
+  "dir": "renders/explode/preview-eevee-662e4281d79f",
+  "frames": 194,
+  "step": 2,
+  "width": 1080,
+  "height": 1920,
+  "ext": "png",
+  "hash": "662e4281d79f",
+  "engine": "eevee",
+  "renderSeconds": 21.4,
+  "at": "2026-12-12T05:43:46.108Z"
+ },
+ "final": {
+  "quality": "final",
+  "dir": "renders/explode/final-eevee-e57de4e4580b",
+  "frames": 194,
+  "step": 1,
+  "width": 1080,
+  "height": 1920,
+  "ext": "png",
+  "hash": "e57de4e4580b",
+  "engine": "eevee",
+  "renderSeconds": 351.3,
+  "at": "2026-12-12T05:49:56.175Z"
+ }
+}

@@ -1,0 +1,668 @@
+{
+  "version": 1,
+  "id": "demo-noise-canceling",
+  "title": "How noise-canceling headphones work",
+  "mode": "narrated",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": "reference-cinematic-technical",
+  "brand": "default",
+  "meta": {
+    "topic": "Active noise cancellation in headphones",
+    "audience": "curious general viewers",
+    "targetSeconds": 40,
+    "language": "en"
+  },
+  "narration": {
+    "audio": "narration.wav",
+    "words": "words.json"
+  },
+  "tailSec": 0.8,
+  "captions": {
+    "enabled": true,
+    "preset": "reference",
+    "keywords": [
+      12,
+      19,
+      30,
+      53,
+      58,
+      68,
+      75,
+      87,
+      94,
+      110
+    ],
+    "breaksBefore": [
+      8,
+      14,
+      17,
+      20,
+      24,
+      28,
+      33,
+      35,
+      41,
+      46,
+      51,
+      55,
+      58,
+      61,
+      64,
+      70,
+      74,
+      77,
+      82,
+      85,
+      88,
+      91,
+      94,
+      98,
+      102,
+      106
+    ]
+  },
+  "presenter": {
+    "enabled": true,
+    "character": "nova",
+    "side": "right",
+    "keys": [
+      {
+        "at": 0,
+        "pose": "wave",
+        "expression": "smile"
+      },
+      {
+        "at": "w3",
+        "pose": "point-side",
+        "expression": "skeptical"
+      },
+      {
+        "at": "w12",
+        "pose": "open-palm",
+        "expression": "excited"
+      },
+      {
+        "at": "w16",
+        "pose": "point-side",
+        "expression": "neutral"
+      },
+      {
+        "at": "w29",
+        "pose": "point-up",
+        "expression": "neutral"
+      },
+      {
+        "at": "w41",
+        "pose": "think",
+        "expression": "neutral"
+      },
+      {
+        "at": "w47",
+        "pose": "open-palm",
+        "expression": "smile"
+      },
+      {
+        "at": "w56",
+        "pose": "point-up",
+        "expression": "neutral"
+      },
+      {
+        "at": "w68",
+        "pose": "open-palm",
+        "expression": "smile"
+      },
+      {
+        "at": "w71",
+        "pose": "point-side",
+        "expression": "neutral"
+      },
+      {
+        "at": "w82",
+        "pose": "think",
+        "expression": "skeptical"
+      },
+      {
+        "at": "w93",
+        "pose": "point-side",
+        "expression": "neutral"
+      },
+      {
+        "at": "w98",
+        "pose": "open-palm",
+        "expression": "smile"
+      },
+      {
+        "at": "w109",
+        "pose": "wave",
+        "expression": "excited"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "component": "Hook3D",
+      "events": [
+        {
+          "id": "noise-in",
+          "at": "w1",
+          "action": "noise rings close in"
+        },
+        {
+          "id": "listening",
+          "at": "w4",
+          "action": "mic LEDs pulse, 'mics listening' chip"
+        },
+        {
+          "id": "erase",
+          "at": "w12",
+          "action": "mint wipe clears the noise"
+        }
+      ],
+      "camera": [
+        {
+          "at": {
+            "scene": "start",
+            "offset": 0
+          },
+          "zoom": 1,
+          "x": 540,
+          "y": 940
+        },
+        {
+          "at": "w12",
+          "zoom": 1.07,
+          "x": 540,
+          "y": 920
+        }
+      ],
+      "intent": "Hook with the paradox: listening in order to erase",
+      "sees": "Procedural 3D headphones on an indigo grid while noise rings close in",
+      "changes": "Mic LEDs light on 'listening'; a wipe clears the noise on 'erase'",
+      "why": "A real object plus a visible paradox earns the next 35 seconds"
+    },
+    {
+      "id": "outside-mic",
+      "from": "w14-0.3",
+      "component": "MicCutaway",
+      "transition": {
+        "type": "zoom-through",
+        "frames": 10
+      },
+      "events": [
+        {
+          "id": "mic",
+          "at": "w19",
+          "action": "outside mic glows, callout draws"
+        },
+        {
+          "id": "hears",
+          "at": "w20",
+          "action": "signal travels mic → DSP"
+        },
+        {
+          "id": "hum",
+          "at": "w22",
+          "action": "engine glows, hum waveform draws"
+        },
+        {
+          "id": "before",
+          "at": "w24",
+          "action": "race bars: signal reaches the chip while the noise is still on its way"
+        }
+      ],
+      "camera": [
+        {
+          "at": {
+            "scene": "start",
+            "offset": 0
+          },
+          "zoom": 1.05,
+          "x": 560,
+          "y": 900
+        },
+        {
+          "at": {
+            "scene": "end",
+            "offset": 0
+          },
+          "zoom": 1,
+          "x": 540,
+          "y": 920
+        }
+      ],
+      "intent": "Show where the listening happens and that it wins the race",
+      "sees": "Hatched earcup cross-section on an ear, a jet engine sending sound rings, two race bars",
+      "changes": "Mic lights on 'microphone', packets flow on 'hears', the mic signal outruns the noise on 'before'",
+      "why": "A cutaway makes the hidden mic and chip concrete; the race explains 'before it reaches you'"
+    },
+    {
+      "id": "invert",
+      "from": "w28-0.3",
+      "component": "InvertScope",
+      "transition": {
+        "type": "push-left",
+        "frames": 10
+      },
+      "events": [
+        {
+          "id": "chip",
+          "at": "w29",
+          "action": "processor goes live, OUT draws a copy"
+        },
+        {
+          "id": "flips",
+          "at": "w30",
+          "action": "OUT polarity animates +1 → −1"
+        },
+        {
+          "id": "upside",
+          "at": "w33",
+          "action": "180° badge pops"
+        },
+        {
+          "id": "speaker",
+          "at": "w37",
+          "action": "anti-noise routed to the speaker"
+        }
+      ],
+      "camera": [
+        {
+          "at": {
+            "scene": "start",
+            "offset": 0
+          },
+          "zoom": 1,
+          "x": 540,
+          "y": 920
+        },
+        {
+          "at": {
+            "scene": "end",
+            "offset": 0
+          },
+          "zoom": 1.05,
+          "x": 540,
+          "y": 900
+        }
+      ],
+      "intent": "Make the inversion literal",
+      "sees": "A processor window with IN and OUT oscilloscope channels",
+      "changes": "The copy flips upside down on 'flips'; status becomes PLAYING on 'speaker'",
+      "why": "Seeing the same wave inverted is the core idea"
+    },
+    {
+      "id": "cancel",
+      "from": "w41-0.3",
+      "component": "CancelWaves",
+      "transition": {
+        "type": "blur",
+        "frames": 8
+      },
+      "events": [
+        {
+          "id": "two-waves",
+          "at": "w43",
+          "action": "noise and anti-noise slide onto one line"
+        },
+        {
+          "id": "meet",
+          "at": "w45",
+          "action": "axis + sum line appear"
+        },
+        {
+          "id": "peaks",
+          "at": "w47",
+          "action": "orange dots mark the noise peaks"
+        },
+        {
+          "id": "valleys",
+          "at": "w50",
+          "action": "mint dots mark the matching valleys; guides point to the axis"
+        },
+        {
+          "id": "cancel",
+          "at": "w53",
+          "action": "both waves shrink to the flat line, meter drops"
+        },
+        {
+          "id": "quiet",
+          "at": "w54",
+          "action": "'noise canceled' chip"
+        }
+      ],
+      "intent": "Payoff: destructive interference, shown point by point",
+      "sees": "Orange noise and mint anti-noise overlapping, with peak/valley markers and a level meter",
+      "changes": "Markers appear on 'peaks' and 'valleys'; everything flattens on 'cancel'",
+      "why": "Peaks meeting valleys is the mechanism, not just the result"
+    },
+    {
+      "id": "feedback",
+      "from": "w55-0.35",
+      "component": "FeedbackLoop",
+      "transition": {
+        "type": "push-up",
+        "frames": 10
+      },
+      "events": [
+        {
+          "id": "inside",
+          "at": "w58",
+          "action": "feedback mic inside the cup glows, callout"
+        },
+        {
+          "id": "left",
+          "at": "w62",
+          "action": "at-ear monitor shows a small leftover wave"
+        },
+        {
+          "id": "loop",
+          "at": "w64",
+          "action": "signal loops from the inner mic back to the chip"
+        },
+        {
+          "id": "correct",
+          "at": "w68",
+          "action": "leftover flattens, chip and driver glow"
+        }
+      ],
+      "intent": "Introduce the second (feedback) microphone as a correction loop",
+      "sees": "The cutaway again, now with a mic inside the cup and an 'at your ear' monitor",
+      "changes": "Leftover appears on 'what's left' and flattens on 'correct'",
+      "why": "Explains why cancellation stays accurate without equations"
+    },
+    {
+      "id": "spectrum",
+      "from": "w70-0.35",
+      "component": "SpectrumScene",
+      "transition": {
+        "type": "blur",
+        "frames": 8
+      },
+      "events": [
+        {
+          "id": "low",
+          "at": "w75",
+          "action": "bracket 'ANC works here' over the low bands; low bars drop"
+        },
+        {
+          "id": "engines",
+          "at": "w78",
+          "action": "'engines' chip"
+        },
+        {
+          "id": "rumble",
+          "at": "w80",
+          "action": "'train rumble' chip"
+        }
+      ],
+      "camera": [
+        {
+          "at": {
+            "scene": "start",
+            "offset": 0
+          },
+          "zoom": 1,
+          "x": 540,
+          "y": 900
+        },
+        {
+          "at": {
+            "scene": "end",
+            "offset": 0
+          },
+          "zoom": 1.04,
+          "x": 500,
+          "y": 900
+        }
+      ],
+      "intent": "Show where ANC is strong",
+      "sees": "An illustrative loudness-by-pitch bar chart",
+      "changes": "The low bands are bracketed and drop on 'low'",
+      "why": "Sets up the limit that the next scene explains"
+    },
+    {
+      "id": "wavelength",
+      "from": "w82-0.35",
+      "component": "WavelengthScene",
+      "transition": {
+        "type": "push-left",
+        "frames": 10
+      },
+      "events": [
+        {
+          "id": "short",
+          "at": "w87",
+          "action": "high-pitched wave compresses to a short wavelength"
+        },
+        {
+          "id": "cancel-try",
+          "at": "w89",
+          "action": "same tiny delay applied to both rows: low cancels, high doesn't"
+        },
+        {
+          "id": "padding",
+          "at": "w94",
+          "action": "padding block drops over the high row"
+        },
+        {
+          "id": "blocks",
+          "at": "w95",
+          "action": "high wave shrinks after the padding"
+        }
+      ],
+      "intent": "Explain the limit and the passive fix",
+      "sees": "A long low wave and a short high wave, then a foam block",
+      "changes": "On 'cancel' the low row flattens while the high row stays messy; on 'blocks' the padding absorbs it",
+      "why": "Shows why short waves defeat ANC instead of just stating it"
+    },
+    {
+      "id": "summary",
+      "from": "w98-0.35",
+      "component": "Summary3D",
+      "transition": {
+        "type": "zoom-through",
+        "frames": 10
+      },
+      "events": [
+        {
+          "id": "active",
+          "at": "w98",
+          "action": "headphones explode into layers, 'active → lows' chip"
+        },
+        {
+          "id": "padding-highs",
+          "at": "w102",
+          "action": "'padding → highs' chip"
+        },
+        {
+          "id": "hum",
+          "at": "w108",
+          "action": "noise rings return briefly"
+        },
+        {
+          "id": "gone",
+          "at": "w110",
+          "action": "layers close, rings vanish, mint flash"
+        }
+      ],
+      "camera": [
+        {
+          "at": {
+            "scene": "start",
+            "offset": 0
+          },
+          "zoom": 1,
+          "x": 540,
+          "y": 940
+        },
+        {
+          "at": "w110",
+          "zoom": 1.06,
+          "x": 540,
+          "y": 920
+        }
+      ],
+      "intent": "Close the loop on the opening object",
+      "sees": "The same 3D headphones, exploded into layers, with two summary chips",
+      "changes": "Layers separate on 'active', close and the noise vanishes on 'gone'",
+      "why": "Returns to the hook image with the new understanding"
+    }
+  ],
+  "sfx": [
+    {
+      "at": 0,
+      "sound": "whoosh-soft",
+      "gainDb": -14
+    },
+    {
+      "at": "w1",
+      "sound": "hum-engine",
+      "gainDb": -24,
+      "until": "w54.end",
+      "fadeIn": 0.6,
+      "fadeOut": 0.5,
+      "loop": true,
+      "note": "noise bed until the waves cancel"
+    },
+    {
+      "at": "w4",
+      "sound": "tick",
+      "gainDb": -12
+    },
+    {
+      "at": "w12",
+      "sound": "swish",
+      "gainDb": -12
+    },
+    {
+      "at": "w14-0.4",
+      "sound": "whoosh",
+      "gainDb": -14
+    },
+    {
+      "at": "w19",
+      "sound": "click-soft",
+      "gainDb": -12
+    },
+    {
+      "at": "w20",
+      "sound": "data-blips",
+      "gainDb": -18
+    },
+    {
+      "at": "w24",
+      "sound": "tick",
+      "gainDb": -14
+    },
+    {
+      "at": "w28-0.35",
+      "sound": "swish",
+      "gainDb": -14
+    },
+    {
+      "at": "w30",
+      "sound": "pop",
+      "gainDb": -10
+    },
+    {
+      "at": "w37",
+      "sound": "click-soft",
+      "gainDb": -12
+    },
+    {
+      "at": "w41-0.35",
+      "sound": "whoosh-soft",
+      "gainDb": -14
+    },
+    {
+      "at": "w47",
+      "sound": "tick",
+      "gainDb": -14
+    },
+    {
+      "at": "w50",
+      "sound": "tick",
+      "gainDb": -14
+    },
+    {
+      "at": "w53",
+      "sound": "impact-reveal",
+      "gainDb": -14
+    },
+    {
+      "at": "w54",
+      "sound": "chime",
+      "gainDb": -15
+    },
+    {
+      "at": "w55-0.4",
+      "sound": "whoosh-soft",
+      "gainDb": -14
+    },
+    {
+      "at": "w58",
+      "sound": "click-soft",
+      "gainDb": -12
+    },
+    {
+      "at": "w64",
+      "sound": "data-blips",
+      "gainDb": -18
+    },
+    {
+      "at": "w68",
+      "sound": "pop",
+      "gainDb": -12
+    },
+    {
+      "at": "w70-0.4",
+      "sound": "swish",
+      "gainDb": -14
+    },
+    {
+      "at": "w75",
+      "sound": "thump",
+      "gainDb": -16
+    },
+    {
+      "at": "w82-0.4",
+      "sound": "whoosh-soft",
+      "gainDb": -14
+    },
+    {
+      "at": "w89",
+      "sound": "tick",
+      "gainDb": -14
+    },
+    {
+      "at": "w94",
+      "sound": "thump",
+      "gainDb": -14
+    },
+    {
+      "at": "w98-0.4",
+      "sound": "whoosh",
+      "gainDb": -14
+    },
+    {
+      "at": "w108",
+      "sound": "hum-engine",
+      "gainDb": -26,
+      "until": "w110",
+      "fadeIn": 0.15,
+      "fadeOut": 0.1,
+      "loop": true,
+      "note": "hum returns for one beat, cut on 'gone'"
+    },
+    {
+      "at": "w110",
+      "sound": "chime",
+      "gainDb": -13
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+ "captionChecks": [
+  {
+   "t": 1.3666666666666667,
+   "text": "Take a cassette player apart,",
+   "contrast": 15.33,
+   "contextContrast": 4.73,
+   "glyphLum": 0.881,
+   "bgLum": 0.0111,
+   "touchesEdge": false
+  },
+  {
+   "t": 2.2333333333333334,
+   "text": "layer by layer.",
+   "contrast": 18.27,
+   "contextContrast": 5.64,
+   "glyphLum": 0.863,
+   "bgLum": 0.0013,
+   "touchesEdge": false
+  },
+  {
+   "t": 2.933333333333333,
+   "text": "The door.",
+   "contrast": 18.27,
+   "contextContrast": 5.64,
+   "glyphLum": 0.855,
+   "bgLum": 0.0013,
+   "touchesEdge": false
+  },
+  {
+   "t": 3.466666666666667,
+   "text": "The tape.",
+   "contrast": 18.27,
+   "contextContrast": 5.64,
+   "glyphLum": 0.863,
+   "bgLum": 0.0013,
+   "touchesEdge": false
+  },
+  {
+   "t": 4.466666666666667,
+   "text": "The speaker grille.",
+   "contrast": 18.16,
+   "contextContrast": 5.6,
+   "glyphLum": 0.868,
+   "bgLum": 0.0016,
+   "touchesEdge": false
+  }
+ ],
+ "flatFrames": [],
+ "edgeClipping": []
+}

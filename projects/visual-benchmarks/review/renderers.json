@@ -1,0 +1,674 @@
+{
+  "explode": {
+    "declared": "mixed",
+    "actual": "three",
+    "ok": true,
+    "layers": [
+      {
+        "id": "explode",
+        "camera": "persp",
+        "drawnTriangles": 91530,
+        "drawCalls": 117,
+        "meshes": 40,
+        "sceneTriangles": 34486,
+        "points": 0,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 12
+      },
+      {
+        "id": "explode",
+        "camera": "persp",
+        "drawnTriangles": 91530,
+        "drawCalls": 117,
+        "meshes": 40,
+        "sceneTriangles": 34486,
+        "points": 0,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 12
+      },
+      {
+        "id": "explode",
+        "camera": "persp",
+        "drawnTriangles": 91530,
+        "drawCalls": 117,
+        "meshes": 40,
+        "sceneTriangles": 34486,
+        "points": 0,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 90
+      },
+      {
+        "id": "explode",
+        "camera": "persp",
+        "drawnTriangles": 91530,
+        "drawCalls": 117,
+        "meshes": 40,
+        "sceneTriangles": 34486,
+        "points": 0,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 90
+      },
+      {
+        "id": "explode",
+        "camera": "persp",
+        "drawnTriangles": 91530,
+        "drawCalls": 117,
+        "meshes": 40,
+        "sceneTriangles": 34486,
+        "points": 0,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 178
+      },
+      {
+        "id": "explode",
+        "camera": "persp",
+        "drawnTriangles": 91530,
+        "drawCalls": 117,
+        "meshes": 40,
+        "sceneTriangles": 34486,
+        "points": 0,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 178
+      }
+    ],
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+    "at": "2026-12-12T07:50:28.563Z"
+  },
+  "micro": {
+    "declared": "mixed",
+    "actual": "three",
+    "ok": true,
+    "layers": [
+      {
+        "id": "micro",
+        "camera": "persp",
+        "drawnTriangles": 12027,
+        "drawCalls": 72,
+        "meshes": 12,
+        "sceneTriangles": 2892,
+        "points": 2900,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "dof",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 192
+      },
+      {
+        "id": "micro",
+        "camera": "persp",
+        "drawnTriangles": 12027,
+        "drawCalls": 72,
+        "meshes": 12,
+        "sceneTriangles": 2892,
+        "points": 2900,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "dof",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 192
+      },
+      {
+        "id": "micro",
+        "camera": "persp",
+        "drawnTriangles": 12027,
+        "drawCalls": 72,
+        "meshes": 12,
+        "sceneTriangles": 2892,
+        "points": 2900,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "dof",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 270
+      },
+      {
+        "id": "micro",
+        "camera": "persp",
+        "drawnTriangles": 12027,
+        "drawCalls": 72,
+        "meshes": 12,
+        "sceneTriangles": 2892,
+        "points": 2900,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "dof",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 270
+      },
+      {
+        "id": "micro",
+        "camera": "persp",
+        "drawnTriangles": 12027,
+        "drawCalls": 72,
+        "meshes": 12,
+        "sceneTriangles": 2892,
+        "points": 2900,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "dof",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 358
+      },
+      {
+        "id": "micro",
+        "camera": "persp",
+        "drawnTriangles": 12027,
+        "drawCalls": 72,
+        "meshes": 12,
+        "sceneTriangles": 2892,
+        "points": 2900,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "dof",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 358
+      }
+    ],
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+    "at": "2026-12-12T07:50:29.995Z"
+  },
+  "reveal": {
+    "declared": "mixed",
+    "actual": "three",
+    "ok": true,
+    "layers": [
+      {
+        "id": "reveal",
+        "camera": "persp",
+        "drawnTriangles": 62114,
+        "drawCalls": 66,
+        "meshes": 26,
+        "sceneTriangles": 36231,
+        "points": 0,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 372
+      },
+      {
+        "id": "reveal",
+        "camera": "persp",
+        "drawnTriangles": 62114,
+        "drawCalls": 66,
+        "meshes": 26,
+        "sceneTriangles": 36231,
+        "points": 0,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 372
+      },
+      {
+        "id": "reveal",
+        "camera": "persp",
+        "drawnTriangles": 62114,
+        "drawCalls": 66,
+        "meshes": 26,
+        "sceneTriangles": 36231,
+        "points": 0,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 450
+      },
+      {
+        "id": "reveal",
+        "camera": "persp",
+        "drawnTriangles": 62114,
+        "drawCalls": 66,
+        "meshes": 26,
+        "sceneTriangles": 36231,
+        "points": 0,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 450
+      },
+      {
+        "id": "reveal",
+        "camera": "persp",
+        "drawnTriangles": 62114,
+        "drawCalls": 66,
+        "meshes": 26,
+        "sceneTriangles": 36231,
+        "points": 0,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 538
+      },
+      {
+        "id": "reveal",
+        "camera": "persp",
+        "drawnTriangles": 62114,
+        "drawCalls": 66,
+        "meshes": 26,
+        "sceneTriangles": 36231,
+        "points": 0,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 538
+      }
+    ],
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+    "at": "2026-12-12T07:50:31.602Z"
+  },
+  "network": {
+    "declared": "mixed",
+    "actual": "three",
+    "ok": true,
+    "layers": [
+      {
+        "id": "network",
+        "camera": "ortho",
+        "drawnTriangles": 7428,
+        "drawCalls": 92,
+        "meshes": 53,
+        "sceneTriangles": 10806,
+        "points": 0,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 552
+      },
+      {
+        "id": "network",
+        "camera": "ortho",
+        "drawnTriangles": 7428,
+        "drawCalls": 92,
+        "meshes": 53,
+        "sceneTriangles": 10806,
+        "points": 0,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 552
+      },
+      {
+        "id": "network",
+        "camera": "ortho",
+        "drawnTriangles": 13692,
+        "drawCalls": 95,
+        "meshes": 56,
+        "sceneTriangles": 10842,
+        "points": 0,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 630
+      },
+      {
+        "id": "network",
+        "camera": "ortho",
+        "drawnTriangles": 13692,
+        "drawCalls": 95,
+        "meshes": 56,
+        "sceneTriangles": 10842,
+        "points": 0,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 630
+      },
+      {
+        "id": "network",
+        "camera": "ortho",
+        "drawnTriangles": 13656,
+        "drawCalls": 92,
+        "meshes": 53,
+        "sceneTriangles": 10806,
+        "points": 0,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 718
+      },
+      {
+        "id": "network",
+        "camera": "ortho",
+        "drawnTriangles": 13656,
+        "drawCalls": 92,
+        "meshes": 53,
+        "sceneTriangles": 10806,
+        "points": 0,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 718
+      }
+    ],
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+    "at": "2026-12-12T07:50:32.947Z"
+  },
+  "particles": {
+    "declared": "mixed",
+    "actual": "three",
+    "ok": true,
+    "layers": [
+      {
+        "id": "particles",
+        "camera": "persp",
+        "drawnTriangles": 1458,
+        "drawCalls": 20,
+        "meshes": 2,
+        "sceneTriangles": 1440,
+        "points": 33750,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 732
+      },
+      {
+        "id": "particles",
+        "camera": "persp",
+        "drawnTriangles": 1458,
+        "drawCalls": 20,
+        "meshes": 2,
+        "sceneTriangles": 1440,
+        "points": 33750,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 732
+      },
+      {
+        "id": "particles",
+        "camera": "persp",
+        "drawnTriangles": 1458,
+        "drawCalls": 20,
+        "meshes": 2,
+        "sceneTriangles": 1440,
+        "points": 33750,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 810
+      },
+      {
+        "id": "particles",
+        "camera": "persp",
+        "drawnTriangles": 1458,
+        "drawCalls": 20,
+        "meshes": 2,
+        "sceneTriangles": 1440,
+        "points": 33750,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 810
+      },
+      {
+        "id": "particles",
+        "camera": "persp",
+        "drawnTriangles": 1458,
+        "drawCalls": 20,
+        "meshes": 2,
+        "sceneTriangles": 1440,
+        "points": 33750,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 898
+      },
+      {
+        "id": "particles",
+        "camera": "persp",
+        "drawnTriangles": 1458,
+        "drawCalls": 20,
+        "meshes": 2,
+        "sceneTriangles": 1440,
+        "points": 33750,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 898
+      }
+    ],
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+    "at": "2026-12-12T07:50:34.146Z"
+  },
+  "combo": {
+    "declared": "mixed",
+    "actual": "three",
+    "ok": true,
+    "layers": [
+      {
+        "id": "combo",
+        "camera": "persp",
+        "drawnTriangles": 4530,
+        "drawCalls": 34,
+        "meshes": 13,
+        "sceneTriangles": 3488,
+        "points": 420,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 912
+      },
+      {
+        "id": "combo",
+        "camera": "persp",
+        "drawnTriangles": 4530,
+        "drawCalls": 34,
+        "meshes": 13,
+        "sceneTriangles": 3488,
+        "points": 420,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 912
+      },
+      {
+        "id": "combo",
+        "camera": "persp",
+        "drawnTriangles": 4530,
+        "drawCalls": 34,
+        "meshes": 13,
+        "sceneTriangles": 3488,
+        "points": 420,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 990
+      },
+      {
+        "id": "combo",
+        "camera": "persp",
+        "drawnTriangles": 4530,
+        "drawCalls": 34,
+        "meshes": 13,
+        "sceneTriangles": 3488,
+        "points": 420,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 990
+      },
+      {
+        "id": "combo",
+        "camera": "persp",
+        "drawnTriangles": 4530,
+        "drawCalls": 34,
+        "meshes": 13,
+        "sceneTriangles": 3488,
+        "points": 420,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 1078
+      },
+      {
+        "id": "combo",
+        "camera": "persp",
+        "drawnTriangles": 4530,
+        "drawCalls": 34,
+        "meshes": 13,
+        "sceneTriangles": 3488,
+        "points": 420,
+        "post": [
+          "render",
+          "hdr-clamp",
+          "bloom",
+          "finish",
+          "output"
+        ],
+        "frame": 1078
+      }
+    ],
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+    "at": "2026-12-12T07:50:35.563Z"
+  }
+}

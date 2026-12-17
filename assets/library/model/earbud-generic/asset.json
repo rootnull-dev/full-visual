@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "id": "earbud-generic",
+  "kind": "model",
+  "title": "Generic wireless earbud (procedural, exploded-ready)",
+  "description": "Original generic in-ear earbud built by tools/blender/procedural/earbud.py (re-run it to recreate source/earbud.blend). Separate parts stacked along Z for exploded views: outer_mic, shell_back, battery, chip, driver, shell_front, inner_mic, tip. Not modelled on any specific product.",
+  "tags": [
+    "earbud",
+    "earbuds",
+    "earphone",
+    "earphones",
+    "in-ear",
+    "wireless",
+    "anc",
+    "noise cancelling",
+    "microphone",
+    "speaker",
+    "driver",
+    "battery",
+    "chip",
+    "ear tip",
+    "exploded"
+  ],
+  "categories": [
+    "electronics",
+    "audio"
+  ],
+  "source": {
+    "provider": "procedural",
+    "authors": [
+      "Full Visual Studio (tools/blender/procedural/earbud.py)"
+    ],
+    "retrievedAt": "2026-12-12T06:21:43.010Z"
+  },
+  "license": {
+    "id": "original"
+  },
+  "files": [
+    {
+      "path": "source/earbud.blend",
+      "role": "main",
+      "format": "blend",
+      "bytes": 268591,
+      "sha256": "d28763589c9765ad3ec39d4d457c34ce792494025b9975e602c04f4e5e2ead19"
+    }
+  ],
+  "thumbnail": "thumb.jpg",
+  "materials": [
+    "battery_steel",
+    "driver_cone",
+    "driver_metal",
+    "ic_black",
+    "mic_gold",
+    "mic_mesh",
+    "pcb",
+    "shell_pearl",
+    "tip_silicone"
+  ],
+  "parts": [
+    {
+      "name": "part_00_battery_steel",
+      "vertices": 256
+    },
+    {
+      "name": "part_01_driver_metal",
+      "vertices": 384
+    },
+    {
+      "name": "part_02_mic_gold",
+      "vertices": 384
+    },
+    {
+      "name": "part_03_pcb",
+      "vertices": 176
+    },
+    {
+      "name": "part_04_shell_pearl",
+      "vertices": 4740
+    },
+    {
+      "name": "part_05_tip_silicone",
+      "vertices": 1664
+    }
+  ],
+  "dimensions": [
+    0.020360000431537628,
+    0.017509600662374503,
+    0.020027659893144367
+  ],
+  "stats": {},
+  "animations": [
+    {
+      "preset": "reveal+highlight+highlight",
+      "project": "earbuds-anc",
+      "scene": "hook",
+      "status": "draft",
+      "params": {
+        "asset": "earbud-generic",
+        "hdri": "studio-small-09",
+        "hdriStrength": 0.5,
+        "look": "realistic",
+        "lighting": "studio-rim",
+        "parts": {
+          "split": "objects",
+          "axis": "z"
+        },
+        "particles": {
+          "count": 26,
+          "seed": 7,
+          "size": 0.0022,
+          "glow": 1
+        },
+        "camera": {
+          "move": "push-orbit",
+          "lens": 70,
+          "start_deg": -50,
+          "end_deg": 10,
+          "elevation_deg": 16,
+          "dolly": 0.15,
+          "frame_y": 0.58,
+          "fill_w": 0.86,
+          "fill_h": 0.5,
+          "dof": true,
+          "fstop": 5.6
+        },
+        "animation": [
+          {
+            "type": "reveal",
+            "start": "start",
+            "end": "reveal-end",
+            "turn_deg": -25
+          },
+          {
+            "type": "highlight",
+            "part": "tip",
+            "start": "block",
+            "duration": 0.7,
+            "strength": 0.25
+          },
+          {
+            "type": "highlight",
+            "part": "shell_front",
+            "start": "add",
+            "duration": 0.9,
+            "strength": 0.45
+          }
+        ]
+      },
+      "at": "2026-12-12T06:38:01.033Z"
+    },
+    {
+      "preset": "explode+highlight+highlight+highlight",
+      "project": "earbuds-anc",
+      "scene": "mech",
+      "status": "draft",
+      "params": {
+        "asset": "earbud-generic",
+        "hdri": "studio-small-09",
+        "hdriStrength": 0.5,
+        "look": "realistic",
+        "lighting": "studio-rim",
+        "parts": {
+          "split": "objects",
+          "axis": "z"
+        },
+        "particles": {
+          "count": 26,
+          "seed": 7,
+          "size": 0.0022,
+          "glow": 1
+        },
+        "camera": {
+          "move": "orbit",
+          "lens": 60,
+          "start_deg": -35,
+          "end_deg": 20,
+          "elevation_deg": 24,
+          "frame_y": 0.6,
+          "fill_w": 0.92,
+          "fill_h": 0.64,
+          "dof": true,
+          "fstop": 8
+        },
+        "animation": [
+          {
+            "type": "explode",
+            "start": "explode",
+            "end": "explode-end",
+            "spread": 0.5,
+            "stagger": 0.3
+          },
+          {
+            "type": "highlight",
+            "part": "outer_mic",
+            "start": "mic",
+            "duration": 0.8,
+            "strength": 1.2
+          },
+          {
+            "type": "highlight",
+            "part": "chip",
+            "start": "chip",
+            "duration": 0.8,
+            "strength": 0.8
+          },
+          {
+            "type": "highlight",
+            "part": "driver",
+            "start": "speaker",
+            "duration": 0.8,
+            "strength": 0.8
+          }
+        ]
+      },
+      "at": "2026-12-12T06:41:39.449Z"
+    }
+  ]
+}

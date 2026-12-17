@@ -1,0 +1,3307 @@
+{
+  "version": 1,
+  "sounds": [
+    {
+      "id": "hum-engine",
+      "title": "hum-engine",
+      "file": "sfx/hum-engine.wav",
+      "category": "ambience",
+      "tags": [
+        "hum",
+        "engine",
+        "noise",
+        "drone",
+        "loop"
+      ],
+      "description": "Low engine rumble loop (noise demo)",
+      "loopable": true,
+      "recorded": false,
+      "source": {
+        "kind": "original",
+        "generator": "tools/python/sfx_synth.py (procedural, no samples)"
+      },
+      "license": {
+        "code": "original",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "verified": "made in this project"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 3.92,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -6.01,
+        "rmsDb": -16.46,
+        "lufs": -14.8,
+        "onsetSec": 0,
+        "peakTimeSec": 2.725,
+        "attackMs": 2720,
+        "centroidHz": 308,
+        "clippedSamples": 0,
+        "crestDb": 10.45,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0
+      },
+      "usage": [
+        {
+          "project": "earbuds-anc",
+          "at": 14.567,
+          "role": "ambience",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "earbuds-anc",
+          "at": 33.967,
+          "role": "ambience",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "earbuds-anc",
+          "at": 43.167,
+          "role": "ambience",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "earbuds-anc",
+          "at": 66.7,
+          "role": "ambience",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "1password-breach",
+          "at": 23.033,
+          "role": "ambience",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "deepfake-one-sentence",
+          "at": 9.333,
+          "role": "ambience",
+          "date": "2026-12-15T08:04:45.759Z",
+          "state": "planned"
+        },
+        {
+          "project": "deepfake-one-sentence",
+          "at": 34.6,
+          "role": "ambience",
+          "date": "2026-12-15T08:04:45.759Z",
+          "state": "planned"
+        },
+        {
+          "project": "deepfake-one-sentence",
+          "at": 67.433,
+          "role": "ambience",
+          "date": "2026-12-15T08:04:45.759Z",
+          "state": "planned"
+        },
+        {
+          "project": "agent-sync",
+          "at": 1.967,
+          "role": "ambience",
+          "date": "2026-12-16T06:27:06.057Z",
+          "state": "planned"
+        },
+        {
+          "project": "agent-sync",
+          "at": 50.867,
+          "role": "ambience",
+          "date": "2026-12-16T06:27:06.057Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser",
+          "at": 8.933,
+          "role": "ambience",
+          "date": "2026-12-16T21:12:23.598Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser-v2",
+          "at": 9.6,
+          "role": "ambience",
+          "date": "2026-12-16T23:31:21.253Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser-v2",
+          "at": 48.767,
+          "role": "ambience",
+          "date": "2026-12-16T23:31:21.253Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 2.5,
+          "role": "ambience",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 7.533,
+          "role": "ambience",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "e941f923856e32feb867eb47e2de2c5b6672725f87c785f05ce008cc6a2299ec",
+      "addedAt": "2026-12-12T07:46:43.959Z"
+    },
+    {
+      "id": "room-tone",
+      "title": "room-tone",
+      "file": "sfx/room-tone.wav",
+      "category": "ambience",
+      "tags": [
+        "room",
+        "tone",
+        "air",
+        "bed",
+        "loop"
+      ],
+      "description": "Quiet room tone",
+      "loopable": true,
+      "recorded": false,
+      "source": {
+        "kind": "original",
+        "generator": "tools/python/sfx_synth.py (procedural, no samples)"
+      },
+      "license": {
+        "code": "original",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "verified": "made in this project"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 6,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -23.01,
+        "rmsDb": -36.82,
+        "lufs": -33.7,
+        "onsetSec": 0,
+        "peakTimeSec": 0.265,
+        "attackMs": 260,
+        "centroidHz": 1641,
+        "clippedSamples": 0,
+        "crestDb": 13.81,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0
+      },
+      "usage": [
+        {
+          "project": "earbuds-anc",
+          "at": 0,
+          "role": "ambience",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "6c44f056a384ad8e5839ac7c1c49134720eee176b0b9860316318c3834c5deeb",
+      "addedAt": "2026-12-12T07:46:43.959Z"
+    },
+    {
+      "id": "riser",
+      "title": "riser",
+      "file": "sfx/riser.wav",
+      "category": "build",
+      "tags": [
+        "riser",
+        "build",
+        "tension"
+      ],
+      "description": "Noise + tone riser",
+      "loopable": false,
+      "recorded": false,
+      "source": {
+        "kind": "original",
+        "generator": "tools/python/sfx_synth.py (procedural, no samples)"
+      },
+      "license": {
+        "code": "original",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "verified": "made in this project"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 1.4,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -6.01,
+        "rmsDb": -25.2,
+        "lufs": -18.7,
+        "onsetSec": 0.635,
+        "peakTimeSec": 1.375,
+        "attackMs": 735,
+        "centroidHz": 8107,
+        "clippedSamples": 0,
+        "crestDb": 19.19,
+        "silenceHeadSec": 0.365,
+        "silenceTailSec": 0
+      },
+      "usage": [
+        {
+          "project": "earbuds-anc",
+          "at": 50.969,
+          "role": "build",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "deepfake-one-sentence",
+          "at": 41.302,
+          "role": "build",
+          "date": "2026-12-15T08:04:45.759Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 40.369,
+          "role": "build",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "d95f26d1e7c7ab524ff6d0f926f0aea7f664d13aa5c5994474702b635004cc4e",
+      "addedAt": "2026-12-12T07:46:43.959Z"
+    },
+    {
+      "id": "data-blips",
+      "title": "data-blips",
+      "file": "sfx/data-blips.wav",
+      "category": "data",
+      "tags": [
+        "data",
+        "blip",
+        "count",
+        "digital"
+      ],
+      "description": "Digital data blips",
+      "loopable": false,
+      "recorded": false,
+      "source": {
+        "kind": "original",
+        "generator": "tools/python/sfx_synth.py (procedural, no samples)"
+      },
+      "license": {
+        "code": "original",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "verified": "made in this project"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.5,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -9.01,
+        "rmsDb": -27.65,
+        "lufs": -21.8,
+        "onsetSec": 0,
+        "peakTimeSec": 0.075,
+        "attackMs": 70,
+        "centroidHz": 2538,
+        "clippedSamples": 0,
+        "crestDb": 18.64,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0.045
+      },
+      "usage": [
+        {
+          "project": "earbuds-anc",
+          "at": 21.633,
+          "role": "data",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "earbuds-anc",
+          "at": 60.6,
+          "role": "data",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "1password-breach",
+          "at": 13.9,
+          "role": "data",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "1password-breach",
+          "at": 103.567,
+          "role": "data",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "deepfake-one-sentence",
+          "at": 17.2,
+          "role": "data",
+          "date": "2026-12-15T08:04:45.759Z",
+          "state": "planned"
+        },
+        {
+          "project": "deepfake-one-sentence",
+          "at": 76.3,
+          "role": "data",
+          "date": "2026-12-15T08:04:45.759Z",
+          "state": "planned"
+        },
+        {
+          "project": "deepfake-one-sentence",
+          "at": 80.367,
+          "role": "data",
+          "date": "2026-12-15T08:04:45.759Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser-v2",
+          "at": 6.1,
+          "role": "data",
+          "date": "2026-12-16T23:31:21.253Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser-v2",
+          "at": 44.833,
+          "role": "data",
+          "date": "2026-12-16T23:31:21.253Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 0.233,
+          "role": "data",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 8.267,
+          "role": "data",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 10.733,
+          "role": "data",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 15.1,
+          "role": "data",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 29.033,
+          "role": "data",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 34.233,
+          "role": "data",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 45.467,
+          "role": "data",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 17.333,
+          "role": "data",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 32.2,
+          "role": "data",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 47.2,
+          "role": "data",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "5822cbbffb78367c2556c407b11e4956840b46a4c9dd1fdd37f8a933e80f1f1d",
+      "addedAt": "2026-12-12T07:46:43.959Z"
+    },
+    {
+      "id": "impact-reveal",
+      "title": "impact-reveal",
+      "file": "sfx/impact-reveal.wav",
+      "category": "impact",
+      "tags": [
+        "impact",
+        "reveal",
+        "hit",
+        "title"
+      ],
+      "description": "Hit + shimmer for big reveals",
+      "loopable": false,
+      "recorded": false,
+      "source": {
+        "kind": "original",
+        "generator": "tools/python/sfx_synth.py (procedural, no samples)"
+      },
+      "license": {
+        "code": "original",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "verified": "made in this project"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 1.6,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -4.51,
+        "rmsDb": -26.31,
+        "lufs": -20.9,
+        "onsetSec": 0,
+        "peakTimeSec": 0.005,
+        "attackMs": 0,
+        "centroidHz": 6895,
+        "clippedSamples": 0,
+        "crestDb": 21.8,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0.135
+      },
+      "usage": [
+        {
+          "project": "earbuds-anc",
+          "at": 1.462,
+          "role": "reveal",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "earbuds-anc",
+          "at": 40.895,
+          "role": "reveal",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "helpdesk-call-hack",
+          "at": 19.862,
+          "role": "reveal",
+          "date": "2026-12-13T05:36:29.082Z",
+          "state": "planned"
+        },
+        {
+          "project": "1password-breach",
+          "at": 85.528,
+          "role": "reveal",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser",
+          "at": 1.695,
+          "role": "reveal",
+          "date": "2026-12-16T21:12:23.598Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser",
+          "at": 42.495,
+          "role": "reveal",
+          "date": "2026-12-16T21:12:23.598Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser-v2",
+          "at": 10.362,
+          "role": "reveal",
+          "date": "2026-12-16T23:31:21.253Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 0.662,
+          "role": "reveal",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 0.462,
+          "role": "reveal",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "931f9976b4d8c1240712536d1fc5e099ec2fb4f503b5261b974b63a288271c60",
+      "addedAt": "2026-12-12T07:46:43.959Z"
+    },
+    {
+      "id": "ov-7a6daca625",
+      "title": "ANI Big Pipe Hit",
+      "file": "sfx/lib/ov-7a6daca625.wav",
+      "category": "impact",
+      "tags": [
+        "hit",
+        "impact",
+        "metal",
+        "reveal",
+        "can",
+        "collision",
+        "crash",
+        "door",
+        "drop",
+        "metallic",
+        "pipe",
+        "pow",
+        "punch",
+        "ring",
+        "smack",
+        "thud",
+        "whack"
+      ],
+      "description": "ANI Big Pipe Hit by ani_music via freesound (Openverse)",
+      "loopable": false,
+      "recorded": true,
+      "source": {
+        "kind": "openverse",
+        "provider": "freesound",
+        "id": "7a6daca6-2501-4c2a-a034-e1f4778deecb",
+        "url": "https://cdn.freesound.org/previews/244/244983_3008343-hq.mp3",
+        "landingUrl": "https://freesound.org/people/ani_music/sounds/244983",
+        "title": "ANI Big Pipe Hit",
+        "creator": "ani_music",
+        "creatorUrl": "https://freesound.org/people/ani_music",
+        "fetchedAt": "2026-12-12T07:49:13.482Z"
+      },
+      "license": {
+        "code": "cc0",
+        "version": "1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "attribution": "\"ANI Big Pipe Hit\" by ani_music is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+        "verified": "licence code \"cc0\" checked against policy (commercial use and edits allowed; no credit required)"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 1,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -0.8,
+        "rmsDb": -20.77,
+        "lufs": -19,
+        "onsetSec": 0,
+        "peakTimeSec": 0.005,
+        "attackMs": 0,
+        "centroidHz": 553,
+        "clippedSamples": 0,
+        "crestDb": 19.97,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0.31
+      },
+      "usage": [
+        {
+          "project": "earbuds-anc",
+          "at": 39.428,
+          "role": "reveal",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "helpdesk-call-hack",
+          "at": 24.428,
+          "role": "reveal",
+          "date": "2026-12-13T05:36:29.082Z",
+          "state": "planned"
+        },
+        {
+          "project": "helpdesk-call-hack",
+          "at": 51.497,
+          "role": "impact",
+          "date": "2026-12-13T05:36:29.082Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser",
+          "at": 32.928,
+          "role": "reveal",
+          "date": "2026-12-16T21:12:23.598Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser-v2",
+          "at": 12.028,
+          "role": "reveal",
+          "date": "2026-12-16T23:31:21.253Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "72593798804c51914767cdfcc82bbc0df9a513b1e52a12a2cc123f621c358be9",
+      "addedAt": "2026-12-12T07:49:13.540Z",
+      "note": "auto-screened 2026-12-12 (pass); awaiting a human listen"
+    },
+    {
+      "id": "ov-d07f5bb7a1",
+      "title": "Blocking Arm With Hand",
+      "file": "sfx/lib/ov-d07f5bb7a1.wav",
+      "category": "impact",
+      "tags": [
+        "thud",
+        "thump",
+        "hit",
+        "land",
+        "stamp",
+        "impact",
+        "karate",
+        "skin",
+        "arm",
+        "block",
+        "blocked",
+        "body",
+        "bone",
+        "bones",
+        "break",
+        "drag-and-drop",
+        "field-recording",
+        "fight",
+        "fighting",
+        "flesh",
+        "hitting",
+        "kill",
+        "punch",
+        "whoosh"
+      ],
+      "description": "Blocking Arm With Hand by mmasonghi via freesound (Openverse)",
+      "loopable": false,
+      "recorded": true,
+      "source": {
+        "kind": "openverse",
+        "provider": "freesound",
+        "id": "d07f5bb7-a1fe-4d3a-89ad-ee86c548955b",
+        "url": "https://cdn.freesound.org/previews/321/321810_5501856-hq.mp3",
+        "landingUrl": "https://freesound.org/people/mmasonghi/sounds/321810",
+        "title": "Blocking Arm With Hand",
+        "creator": "mmasonghi",
+        "creatorUrl": "https://freesound.org/people/mmasonghi",
+        "fetchedAt": "2026-12-12T07:49:11.199Z"
+      },
+      "license": {
+        "code": "cc0",
+        "version": "1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "attribution": "\"Blocking Arm With Hand\" by mmasonghi is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+        "verified": "licence code \"cc0\" checked against policy (commercial use and edits allowed; no credit required)"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.431,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -10.77,
+        "rmsDb": -38.23,
+        "lufs": -31.9,
+        "onsetSec": 0.045,
+        "peakTimeSec": 0.105,
+        "attackMs": 55,
+        "centroidHz": 1782,
+        "clippedSamples": 0,
+        "crestDb": 27.46,
+        "silenceHeadSec": 0.045,
+        "silenceTailSec": 0.031
+      },
+      "usage": [
+        {
+          "project": "earbuds-anc",
+          "at": 5.295,
+          "role": "reveal",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "earbuds-anc",
+          "at": 42.485,
+          "role": "impact",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "earbuds-anc",
+          "at": 46.852,
+          "role": "impact",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "helpdesk-call-hack",
+          "at": 13.252,
+          "role": "impact",
+          "date": "2026-12-13T05:36:29.082Z",
+          "state": "planned"
+        },
+        {
+          "project": "helpdesk-call-hack",
+          "at": 42.918,
+          "role": "impact",
+          "date": "2026-12-13T05:36:29.082Z",
+          "state": "planned"
+        },
+        {
+          "project": "helpdesk-call-hack",
+          "at": 50.818,
+          "role": "impact",
+          "date": "2026-12-13T05:36:29.082Z",
+          "state": "planned"
+        },
+        {
+          "project": "helpdesk-call-hack",
+          "at": 58.618,
+          "role": "impact",
+          "date": "2026-12-13T05:36:29.082Z",
+          "state": "planned"
+        },
+        {
+          "project": "1password-breach",
+          "at": 31.585,
+          "role": "impact",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "1password-breach",
+          "at": 83.418,
+          "role": "impact",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "1password-breach",
+          "at": 113.085,
+          "role": "impact",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "deepfake-one-sentence",
+          "at": 51.018,
+          "role": "impact",
+          "date": "2026-12-15T08:04:45.759Z",
+          "state": "planned"
+        },
+        {
+          "project": "deepfake-one-sentence",
+          "at": 51.885,
+          "role": "impact",
+          "date": "2026-12-15T08:04:45.759Z",
+          "state": "planned"
+        },
+        {
+          "project": "agent-sync",
+          "at": 23.152,
+          "role": "impact",
+          "date": "2026-12-16T06:27:06.057Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser",
+          "at": 6.228,
+          "role": "reveal",
+          "date": "2026-12-16T21:12:23.598Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser",
+          "at": 38.662,
+          "role": "reveal",
+          "date": "2026-12-16T21:12:23.598Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser-v2",
+          "at": 4.252,
+          "role": "impact",
+          "date": "2026-12-16T23:31:21.253Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser-v2",
+          "at": 13.262,
+          "role": "reveal",
+          "date": "2026-12-16T23:31:21.253Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 2.218,
+          "role": "impact",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 6.052,
+          "role": "impact",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 31.018,
+          "role": "impact",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 5.752,
+          "role": "impact",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 13.052,
+          "role": "impact",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 30.918,
+          "role": "impact",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "0ba450a48d5a45937e150ef87ed1b18eb33895d2f4b6f8ef2b2573d547f6c6ea",
+      "addedAt": "2026-12-12T07:49:11.245Z",
+      "note": "auto-screened 2026-12-12 (pass); awaiting a human listen"
+    },
+    {
+      "id": "thump",
+      "title": "thump",
+      "file": "sfx/thump.wav",
+      "category": "impact",
+      "tags": [
+        "thump",
+        "land",
+        "impact",
+        "low"
+      ],
+      "description": "Low card-landing thump",
+      "loopable": false,
+      "recorded": false,
+      "source": {
+        "kind": "original",
+        "generator": "tools/python/sfx_synth.py (procedural, no samples)"
+      },
+      "license": {
+        "code": "original",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "verified": "made in this project"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.35,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -5.01,
+        "rmsDb": -24.15,
+        "lufs": null,
+        "onsetSec": 0,
+        "peakTimeSec": 0.005,
+        "attackMs": 0,
+        "centroidHz": 150,
+        "clippedSamples": 0,
+        "crestDb": 19.14,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0.02
+      },
+      "usage": [
+        {
+          "project": "earbuds-anc",
+          "at": 58.228,
+          "role": "reveal",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "helpdesk-call-hack",
+          "at": 25.762,
+          "role": "reveal",
+          "date": "2026-12-13T05:36:29.082Z",
+          "state": "planned"
+        },
+        {
+          "project": "deepfake-one-sentence",
+          "at": 54.697,
+          "role": "impact",
+          "date": "2026-12-15T08:04:45.759Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "08dca0413909a57a651f23f3c24fe45c2b2bbeb4165136177eceec87ef7320c2",
+      "addedAt": "2026-12-12T07:46:43.959Z"
+    },
+    {
+      "id": "mech-clack",
+      "title": "mech-clack",
+      "file": "sfx/mech-clack.wav",
+      "category": "mechanical",
+      "tags": [
+        "mechanical",
+        "clack",
+        "latch",
+        "explode"
+      ],
+      "description": "Metallic latch / snap",
+      "loopable": false,
+      "recorded": false,
+      "source": {
+        "kind": "original",
+        "generator": "tools/python/sfx_synth.py (procedural, no samples)"
+      },
+      "license": {
+        "code": "original",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "verified": "made in this project"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.22,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -7.28,
+        "rmsDb": -28.2,
+        "lufs": null,
+        "onsetSec": 0,
+        "peakTimeSec": 0.005,
+        "attackMs": 0,
+        "centroidHz": 1223,
+        "clippedSamples": 0,
+        "crestDb": 20.92,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0.075
+      },
+      "usage": [
+        {
+          "project": "earbuds-anc",
+          "at": 28.322,
+          "role": "mechanical",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "866d86640d3026e530999fbde16f7dadf5a9de19b687bbc23a79675189fa87f0",
+      "addedAt": "2026-12-12T07:46:43.959Z"
+    },
+    {
+      "id": "ov-2ea35434f4",
+      "title": "Switch Flip #2",
+      "file": "sfx/lib/ov-2ea35434f4.wav",
+      "category": "mechanical",
+      "tags": [
+        "switch",
+        "flip",
+        "mechanical",
+        "click",
+        "latch",
+        "button",
+        "close",
+        "cover",
+        "electric",
+        "factory",
+        "game",
+        "industrial",
+        "lever",
+        "light",
+        "machine",
+        "metal",
+        "mountain",
+        "off",
+        "on",
+        "open",
+        "outlet",
+        "plastic",
+        "power",
+        "ski-lift"
+      ],
+      "description": "Switch Flip #2 by IanStarGem via freesound (Openverse)",
+      "loopable": false,
+      "recorded": true,
+      "source": {
+        "kind": "openverse",
+        "provider": "freesound",
+        "id": "2ea35434-f43c-48ce-bf11-1e2099bf880b",
+        "url": "https://cdn.freesound.org/previews/278/278204_4965320-hq.mp3",
+        "landingUrl": "https://freesound.org/people/IanStarGem/sounds/278204",
+        "title": "Switch Flip #2",
+        "creator": "IanStarGem",
+        "creatorUrl": "https://freesound.org/people/IanStarGem",
+        "fetchedAt": "2026-12-12T07:49:00.048Z"
+      },
+      "license": {
+        "code": "cc0",
+        "version": "1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "attribution": "\"Switch Flip #2\" by IanStarGem is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+        "verified": "licence code \"cc0\" checked against policy (commercial use and edits allowed; no credit required)"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.478,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -0.95,
+        "rmsDb": -28.22,
+        "lufs": -20.5,
+        "onsetSec": 0.025,
+        "peakTimeSec": 0.035,
+        "attackMs": 5,
+        "centroidHz": 9143,
+        "clippedSamples": 0,
+        "crestDb": 27.27,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0.383
+      },
+      "usage": [
+        {
+          "project": "earbuds-anc",
+          "at": 27.164,
+          "role": "mechanical",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "deepfake-one-sentence",
+          "at": 48.064,
+          "role": "mechanical",
+          "date": "2026-12-15T08:04:45.759Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "a6c1c89af8c1cb4d17ab714c3a985f40ff1098209a8c0a1bf45a8c695d98c88b",
+      "addedAt": "2026-12-12T07:49:00.092Z",
+      "note": "auto-screened 2026-12-12 (warn: harsh: centroid 9143 Hz (> 6.5 kHz) — keep it low in the mix); awaiting a human listen"
+    },
+    {
+      "id": "ov-baeb334009",
+      "title": "CLICK - plastic bottle lid - SNAP.wav",
+      "file": "sfx/lib/ov-baeb334009.wav",
+      "category": "mechanical",
+      "tags": [
+        "plastic",
+        "snap",
+        "click",
+        "latch",
+        "mechanical",
+        "bottle",
+        "close",
+        "clothes",
+        "container",
+        "food",
+        "household",
+        "kitchen",
+        "lid",
+        "perc",
+        "percussion",
+        "percussive",
+        "undressing",
+        "water"
+      ],
+      "description": "CLICK - plastic bottle lid - SNAP.wav by Duisterwho via freesound (Openverse)",
+      "loopable": false,
+      "recorded": true,
+      "source": {
+        "kind": "openverse",
+        "provider": "freesound",
+        "id": "baeb3340-0952-4b09-bb2d-9cf13b3c2d61",
+        "url": "https://cdn.freesound.org/previews/644/644049_13590673-hq.mp3",
+        "landingUrl": "https://freesound.org/people/Duisterwho/sounds/644049",
+        "title": "CLICK - plastic bottle lid - SNAP.wav",
+        "creator": "Duisterwho",
+        "creatorUrl": "https://freesound.org/people/Duisterwho",
+        "fetchedAt": "2026-12-12T07:49:02.292Z"
+      },
+      "license": {
+        "code": "cc0",
+        "version": "1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "attribution": "\"CLICK - plastic bottle lid - SNAP.wav\" by Duisterwho is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+        "verified": "licence code \"cc0\" checked against policy (commercial use and edits allowed; no credit required)"
+      },
+      "status": "rejected",
+      "analysis": {
+        "durationSec": 0.5,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": 0,
+        "rmsDb": -25.4,
+        "lufs": -19.9,
+        "onsetSec": 0.045,
+        "peakTimeSec": 0.21,
+        "attackMs": 160,
+        "centroidHz": 4280,
+        "clippedSamples": 12,
+        "crestDb": 25.4,
+        "silenceHeadSec": 0.035,
+        "silenceTailSec": 0.065
+      },
+      "usage": [],
+      "sha256": "52cca36087d83312a6130e341942eaf6b31dc995a6a1b681a86648a1f8342d27",
+      "addedAt": "2026-12-12T07:49:02.345Z",
+      "note": "auto-screen failed: clipped: 6 sample(s) at full scale"
+    },
+    {
+      "id": "ov-fd0a3d5d3b",
+      "title": "Push Toggle Switch 1",
+      "file": "sfx/lib/ov-fd0a3d5d3b.wav",
+      "category": "mechanical",
+      "tags": [
+        "switch",
+        "toggle",
+        "mechanical",
+        "clack",
+        "button",
+        "click",
+        "press",
+        "push"
+      ],
+      "description": "Push Toggle Switch 1 by cookies+policy via freesound (Openverse)",
+      "loopable": false,
+      "recorded": true,
+      "source": {
+        "kind": "openverse",
+        "provider": "freesound",
+        "id": "fd0a3d5d-3b7d-437b-b6fc-ed07448ceef6",
+        "url": "https://cdn.freesound.org/previews/556/556630_10713160-hq.mp3",
+        "landingUrl": "https://freesound.org/people/cookies+policy/sounds/556630",
+        "title": "Push Toggle Switch 1",
+        "creator": "cookies+policy",
+        "creatorUrl": "https://freesound.org/people/cookies+policy",
+        "fetchedAt": "2026-12-12T07:49:04.567Z"
+      },
+      "license": {
+        "code": "cc0",
+        "version": "1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "attribution": "\"Push Toggle Switch 1\" by cookies+policy is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+        "verified": "licence code \"cc0\" checked against policy (commercial use and edits allowed; no credit required)"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 1.329,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -2.66,
+        "rmsDb": -28.5,
+        "lufs": -24.6,
+        "onsetSec": 0.12,
+        "peakTimeSec": 0.36,
+        "attackMs": 235,
+        "centroidHz": 3257,
+        "clippedSamples": 0,
+        "crestDb": 25.84,
+        "silenceHeadSec": 0.085,
+        "silenceTailSec": 0.069
+      },
+      "usage": [],
+      "sha256": "e0c851e9647a995d5f4b6e8bec04b385c13b8dab0b88f1cc7a066f75919fa2ae",
+      "addedAt": "2026-12-12T07:49:04.625Z",
+      "note": "auto-screened 2026-12-12 (pass); awaiting a human listen"
+    },
+    {
+      "id": "music-ambient-pad",
+      "title": "ambient-pad",
+      "file": "music/ambient-pad.wav",
+      "category": "music",
+      "tags": [
+        "music"
+      ],
+      "description": "music bed (Original procedural composition (sfx_synth.py))",
+      "loopable": true,
+      "recorded": false,
+      "source": {
+        "kind": "original",
+        "generator": "tools/python/sfx_synth.py (procedural composition)"
+      },
+      "license": {
+        "code": "original",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "verified": "made in this project"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 22.5,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -9.01,
+        "rmsDb": -21.19,
+        "lufs": -19,
+        "onsetSec": 0,
+        "peakTimeSec": 19.225,
+        "attackMs": 19220,
+        "centroidHz": 282,
+        "clippedSamples": 0,
+        "crestDb": 12.18,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0
+      },
+      "usage": [],
+      "sha256": "56c5d086fc7f41207d6a8c7df86d42047fd49f8f9ccb859fe3db46d9f0106e41",
+      "addedAt": "2026-12-12T07:46:43.959Z"
+    },
+    {
+      "id": "music-dora-v2-bed",
+      "title": "dora-v2-bed",
+      "file": "music/dora-v2-bed.wav",
+      "category": "music",
+      "tags": [
+        "music"
+      ],
+      "description": "music bed (Original procedural composition (projects/dora-browser-v2/assets/compose_bed.py))",
+      "loopable": false,
+      "recorded": false,
+      "source": {
+        "kind": "original",
+        "generator": "tools/python/sfx_synth.py (procedural composition)"
+      },
+      "license": {
+        "code": "original",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "verified": "made in this project"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 49.58,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -0.14,
+        "rmsDb": -13.33,
+        "lufs": -11.6,
+        "onsetSec": 0,
+        "peakTimeSec": 45.42,
+        "attackMs": 45415,
+        "centroidHz": 453,
+        "clippedSamples": 0,
+        "crestDb": 13.19,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0.015
+      },
+      "usage": [],
+      "sha256": "e56849f178513d8c86ef19ef7e27d20f52aa21f8b732315f8f31b838ac80c6d7",
+      "addedAt": "2026-12-16T23:31:20.877Z"
+    },
+    {
+      "id": "ov-416a411fc8",
+      "title": "13th Whoosh Swing Sound",
+      "file": "sfx/lib/ov-416a411fc8.wav",
+      "category": "transition",
+      "tags": [
+        "whoosh",
+        "swing",
+        "swish",
+        "transition",
+        "air",
+        "attack",
+        "bamboo",
+        "cut",
+        "domain",
+        "flup",
+        "h2",
+        "luft",
+        "public",
+        "public-domain",
+        "punch",
+        "stick",
+        "swash",
+        "swhish",
+        "swoosh",
+        "swosh",
+        "weapon",
+        "whip",
+        "wind",
+        "wisch"
+      ],
+      "description": "13th Whoosh Swing Sound by qubodup via freesound (Openverse)",
+      "loopable": false,
+      "recorded": true,
+      "source": {
+        "kind": "openverse",
+        "provider": "freesound",
+        "id": "416a411f-c8e5-4279-a985-466c19f21794",
+        "url": "https://cdn.freesound.org/previews/60/60000_71257-hq.mp3",
+        "landingUrl": "https://freesound.org/people/qubodup/sounds/60000",
+        "title": "13th Whoosh Swing Sound",
+        "creator": "qubodup",
+        "creatorUrl": "https://freesound.org/people/qubodup",
+        "fetchedAt": "2026-12-12T07:49:20.274Z"
+      },
+      "license": {
+        "code": "cc0",
+        "version": "1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "attribution": "\"13th Whoosh Swing Sound\" by qubodup is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+        "verified": "licence code \"cc0\" checked against policy (commercial use and edits allowed; no credit required)"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.522,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -0.29,
+        "rmsDb": -18.85,
+        "lufs": -19,
+        "onsetSec": 0.085,
+        "peakTimeSec": 0.115,
+        "attackMs": 25,
+        "centroidHz": 119,
+        "clippedSamples": 0,
+        "crestDb": 18.56,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0.032
+      },
+      "usage": [
+        {
+          "project": "earbuds-anc",
+          "at": 55.172,
+          "role": "transition",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "earbuds-anc",
+          "at": 74.038,
+          "role": "movement",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 49.072,
+          "role": "transition",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 16.872,
+          "role": "transition",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "2b63e8e896d5ace470a9147f9f8348305ab51ed806fbfad22e56a17a035a6d68",
+      "addedAt": "2026-12-12T07:49:20.328Z",
+      "note": "auto-screened 2026-12-12 (warn: noisy floor -43.3 dBFS); awaiting a human listen"
+    },
+    {
+      "id": "ov-b7ae78228e",
+      "title": "Swipe Whoosh",
+      "file": "sfx/lib/ov-b7ae78228e.wav",
+      "category": "transition",
+      "tags": [
+        "whoosh",
+        "swipe",
+        "swish",
+        "transition",
+        "fast",
+        "air",
+        "attack",
+        "bamboo",
+        "cut",
+        "domain",
+        "flup",
+        "h2",
+        "luft",
+        "public",
+        "public-domain",
+        "punch",
+        "stick",
+        "swash",
+        "swhish",
+        "swing",
+        "swoosh",
+        "swosh",
+        "weapon",
+        "whip"
+      ],
+      "description": "Swipe Whoosh by qubodup via freesound (Openverse)",
+      "loopable": false,
+      "recorded": true,
+      "source": {
+        "kind": "openverse",
+        "provider": "freesound",
+        "id": "b7ae7822-8ec5-4a82-b6f8-d539b51caa61",
+        "url": "https://cdn.freesound.org/previews/60/60007_71257-hq.mp3",
+        "landingUrl": "https://freesound.org/people/qubodup/sounds/60007",
+        "title": "Swipe Whoosh",
+        "creator": "qubodup",
+        "creatorUrl": "https://freesound.org/people/qubodup",
+        "fetchedAt": "2026-12-12T07:49:17.939Z"
+      },
+      "license": {
+        "code": "cc0",
+        "version": "1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "attribution": "\"Swipe Whoosh\" by qubodup is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+        "verified": "licence code \"cc0\" checked against policy (commercial use and edits allowed; no credit required)"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.448,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -0.25,
+        "rmsDb": -20.74,
+        "lufs": -17.8,
+        "onsetSec": 0.03,
+        "peakTimeSec": 0.06,
+        "attackMs": 25,
+        "centroidHz": 431,
+        "clippedSamples": 0,
+        "crestDb": 20.49,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0.028
+      },
+      "usage": [
+        {
+          "project": "earbuds-anc",
+          "at": 27.027,
+          "role": "transition",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "earbuds-anc",
+          "at": 73.76,
+          "role": "transition",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "1password-breach",
+          "at": 121.093,
+          "role": "movement",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "agent-sync",
+          "at": 0.36,
+          "role": "movement",
+          "date": "2026-12-16T06:27:06.057Z",
+          "state": "planned"
+        },
+        {
+          "project": "agent-sync",
+          "at": 32.727,
+          "role": "movement",
+          "date": "2026-12-16T06:27:06.057Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser-v2",
+          "at": 47.86,
+          "role": "movement",
+          "date": "2026-12-16T23:31:21.253Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 5.727,
+          "role": "movement",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "fb8af255112671c374905ab591d6c3b7a2b0372a847620ce9143ce2791d0a569",
+      "addedAt": "2026-12-12T07:49:17.994Z",
+      "note": "auto-screened 2026-12-12 (pass); awaiting a human listen"
+    },
+    {
+      "id": "ov-f1dc604579",
+      "title": "Swosh swoosh whoosh air sound, free, high quality",
+      "file": "sfx/lib/ov-f1dc604579.wav",
+      "category": "transition",
+      "tags": [
+        "whoosh",
+        "swoosh",
+        "air",
+        "transition",
+        "attack",
+        "bamboo",
+        "cut",
+        "domain",
+        "flup",
+        "h2",
+        "luft",
+        "public",
+        "public-domain",
+        "punch",
+        "stick",
+        "swash",
+        "swhish",
+        "swing",
+        "swish",
+        "swosh",
+        "weapon",
+        "whip",
+        "wind",
+        "wisch"
+      ],
+      "description": "Swosh swoosh whoosh air sound, free, high quality by qubodup via freesound (Openverse)",
+      "loopable": false,
+      "recorded": true,
+      "source": {
+        "kind": "openverse",
+        "provider": "freesound",
+        "id": "f1dc6045-7965-41de-87f8-4731d2583fd2",
+        "url": "https://cdn.freesound.org/previews/60/60026_71257-hq.mp3",
+        "landingUrl": "https://freesound.org/people/qubodup/sounds/60026",
+        "title": "Swosh swoosh whoosh air sound, free, high quality",
+        "creator": "qubodup",
+        "creatorUrl": "https://freesound.org/people/qubodup",
+        "fetchedAt": "2026-12-12T07:49:15.723Z"
+      },
+      "license": {
+        "code": "cc0",
+        "version": "1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "attribution": "\"Swosh swoosh whoosh air sound, free, high quality\" by qubodup is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+        "verified": "licence code \"cc0\" checked against policy (commercial use and edits allowed; no credit required)"
+      },
+      "status": "rejected",
+      "analysis": {
+        "durationSec": 0.49,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -7.32,
+        "rmsDb": -22.48,
+        "lufs": -19.1,
+        "onsetSec": 0.03,
+        "peakTimeSec": 0.07,
+        "attackMs": 35,
+        "centroidHz": 288,
+        "clippedSamples": 0,
+        "crestDb": 15.16,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0
+      },
+      "usage": [],
+      "sha256": "60625891806e661411c8429cec7791fb5c738e5db5b0ffd154ae57412f8b7b00",
+      "addedAt": "2026-12-12T07:49:15.771Z",
+      "note": "auto-screen failed: chopped tail: last 10 ms at -33.7 dB re peak (needs ≤ −35); noisy floor -45.3 dBFS"
+    },
+    {
+      "id": "swish",
+      "title": "swish",
+      "file": "sfx/swish.wav",
+      "category": "transition",
+      "tags": [
+        "swish",
+        "whip",
+        "fast"
+      ],
+      "description": "Short fast swish for whips",
+      "loopable": false,
+      "recorded": false,
+      "source": {
+        "kind": "original",
+        "generator": "tools/python/sfx_synth.py (procedural, no samples)"
+      },
+      "license": {
+        "code": "original",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "verified": "made in this project"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.22,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -6.01,
+        "rmsDb": -22.46,
+        "lufs": null,
+        "onsetSec": 0.03,
+        "peakTimeSec": 0.095,
+        "attackMs": 60,
+        "centroidHz": 7416,
+        "clippedSamples": 0,
+        "crestDb": 16.45,
+        "silenceHeadSec": 0.015,
+        "silenceTailSec": 0.005
+      },
+      "usage": [
+        {
+          "project": "earbuds-anc",
+          "at": 42.325,
+          "role": "transition",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "agent-sync",
+          "at": 18.292,
+          "role": "movement",
+          "date": "2026-12-16T06:27:06.057Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "5aab4af651b7f66e612acb4fbd008954c436e119ee2eaf55fd643e712ca645d0",
+      "addedAt": "2026-12-12T07:46:43.959Z"
+    },
+    {
+      "id": "whoosh",
+      "title": "whoosh",
+      "file": "sfx/whoosh.wav",
+      "category": "transition",
+      "tags": [
+        "whoosh",
+        "air",
+        "transition",
+        "push"
+      ],
+      "description": "Swept band-pass noise, 0.6 s",
+      "loopable": false,
+      "recorded": false,
+      "source": {
+        "kind": "original",
+        "generator": "tools/python/sfx_synth.py (procedural, no samples)"
+      },
+      "license": {
+        "code": "original",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "verified": "made in this project"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.6,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -6.01,
+        "rmsDb": -22.76,
+        "lufs": -15.9,
+        "onsetSec": 0.145,
+        "peakTimeSec": 0.33,
+        "attackMs": 180,
+        "centroidHz": 5147,
+        "clippedSamples": 0,
+        "crestDb": 16.75,
+        "silenceHeadSec": 0.07,
+        "silenceTailSec": 0.015
+      },
+      "usage": [
+        {
+          "project": "earbuds-anc",
+          "at": 12.957,
+          "role": "transition",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "earbuds-anc",
+          "at": 62.857,
+          "role": "transition",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 33.457,
+          "role": "transition",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "722a28abcb916842498b9b32e769bfe3304025cf513c335f7db4ef4379b1c974",
+      "addedAt": "2026-12-12T07:46:43.959Z"
+    },
+    {
+      "id": "whoosh-soft",
+      "title": "whoosh-soft",
+      "file": "sfx/whoosh-soft.wav",
+      "category": "transition",
+      "tags": [
+        "whoosh",
+        "soft",
+        "transition",
+        "blur"
+      ],
+      "description": "Gentle swept noise",
+      "loopable": false,
+      "recorded": false,
+      "source": {
+        "kind": "original",
+        "generator": "tools/python/sfx_synth.py (procedural, no samples)"
+      },
+      "license": {
+        "code": "original",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "verified": "made in this project"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.45,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -10.45,
+        "rmsDb": -26.65,
+        "lufs": -20.8,
+        "onsetSec": 0.09,
+        "peakTimeSec": 0.235,
+        "attackMs": 140,
+        "centroidHz": 4801,
+        "clippedSamples": 0,
+        "crestDb": 16.2,
+        "silenceHeadSec": 0.05,
+        "silenceTailSec": 0.015
+      },
+      "usage": [
+        {
+          "project": "earbuds-anc",
+          "at": 5.052,
+          "role": "transition",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "earbuds-anc",
+          "at": 33.652,
+          "role": "transition",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 39.285,
+          "role": "transition",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 14.218,
+          "role": "transition",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 27.252,
+          "role": "transition",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "fb5d5634cad8b7c9ea0e71d17eac0e3702e25ca726c026841634ad41b4fd3cb9",
+      "addedAt": "2026-12-12T07:46:43.959Z"
+    },
+    {
+      "id": "key-1",
+      "title": "key-1",
+      "file": "sfx/key-1.wav",
+      "category": "typing",
+      "tags": [
+        "key",
+        "typing",
+        "keyboard"
+      ],
+      "description": "Keyboard tap variant 1",
+      "loopable": false,
+      "recorded": false,
+      "source": {
+        "kind": "original",
+        "generator": "tools/python/sfx_synth.py (procedural, no samples)"
+      },
+      "license": {
+        "code": "original",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "verified": "made in this project"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.06,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -10.33,
+        "rmsDb": -31.46,
+        "lufs": null,
+        "onsetSec": 0,
+        "peakTimeSec": 0.005,
+        "attackMs": 0,
+        "centroidHz": 330,
+        "clippedSamples": 0,
+        "crestDb": 21.13,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0.02
+      },
+      "usage": [
+        {
+          "project": "deepfake-one-sentence",
+          "at": 29.375,
+          "role": "typing",
+          "date": "2026-12-15T08:04:45.759Z",
+          "state": "planned"
+        },
+        {
+          "project": "agent-sync",
+          "at": 37.841,
+          "role": "typing",
+          "date": "2026-12-16T06:27:06.057Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser",
+          "at": 19.275,
+          "role": "typing",
+          "date": "2026-12-16T21:12:23.598Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser-v2",
+          "at": 28.941,
+          "role": "typing",
+          "date": "2026-12-16T23:31:21.253Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "40213d8c84046f686fea88092305b602fd06ae97dc859b35812d322d92b1a02e",
+      "addedAt": "2026-12-12T07:46:43.959Z"
+    },
+    {
+      "id": "key-2",
+      "title": "key-2",
+      "file": "sfx/key-2.wav",
+      "category": "typing",
+      "tags": [
+        "key",
+        "typing",
+        "keyboard"
+      ],
+      "description": "Keyboard tap variant 2",
+      "loopable": false,
+      "recorded": false,
+      "source": {
+        "kind": "original",
+        "generator": "tools/python/sfx_synth.py (procedural, no samples)"
+      },
+      "license": {
+        "code": "original",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "verified": "made in this project"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.06,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -10.21,
+        "rmsDb": -31.06,
+        "lufs": null,
+        "onsetSec": 0,
+        "peakTimeSec": 0.005,
+        "attackMs": 0,
+        "centroidHz": 329,
+        "clippedSamples": 0,
+        "crestDb": 20.85,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0.02
+      },
+      "usage": [
+        {
+          "project": "dora-browser",
+          "at": 9.241,
+          "role": "typing",
+          "date": "2026-12-16T21:12:23.598Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "8ed31fe662277fc54424c5177a0f11acee47aaa80bb917e7176b91b8c63a66b6",
+      "addedAt": "2026-12-12T07:46:43.959Z"
+    },
+    {
+      "id": "key-3",
+      "title": "key-3",
+      "file": "sfx/key-3.wav",
+      "category": "typing",
+      "tags": [
+        "key",
+        "typing",
+        "keyboard"
+      ],
+      "description": "Keyboard tap variant 3",
+      "loopable": false,
+      "recorded": false,
+      "source": {
+        "kind": "original",
+        "generator": "tools/python/sfx_synth.py (procedural, no samples)"
+      },
+      "license": {
+        "code": "original",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "verified": "made in this project"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.06,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -9.7,
+        "rmsDb": -33.65,
+        "lufs": null,
+        "onsetSec": 0,
+        "peakTimeSec": 0.005,
+        "attackMs": 0,
+        "centroidHz": 318,
+        "clippedSamples": 0,
+        "crestDb": 23.95,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0.025
+      },
+      "usage": [
+        {
+          "project": "deepfake-one-sentence",
+          "at": 69.041,
+          "role": "typing",
+          "date": "2026-12-15T08:04:45.759Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser",
+          "at": 26.308,
+          "role": "typing",
+          "date": "2026-12-16T21:12:23.598Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser-v2",
+          "at": 22.941,
+          "role": "typing",
+          "date": "2026-12-16T23:31:21.253Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 20.408,
+          "role": "typing",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "3af1ee6467d3b63fcf5be22dacbd46f29ce78232620656cb22acdfc4ba96d68d",
+      "addedAt": "2026-12-12T07:46:43.959Z"
+    },
+    {
+      "id": "chime",
+      "title": "chime",
+      "file": "sfx/chime.wav",
+      "category": "ui",
+      "tags": [
+        "chime",
+        "bell",
+        "success",
+        "notification"
+      ],
+      "description": "Soft two-partial chime",
+      "loopable": false,
+      "recorded": false,
+      "source": {
+        "kind": "original",
+        "generator": "tools/python/sfx_synth.py (procedural, no samples)"
+      },
+      "license": {
+        "code": "original",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "verified": "made in this project"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 1,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -7.01,
+        "rmsDb": -24.25,
+        "lufs": -22.1,
+        "onsetSec": 0,
+        "peakTimeSec": 0.01,
+        "attackMs": 5,
+        "centroidHz": 974,
+        "clippedSamples": 0,
+        "crestDb": 17.24,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0.25
+      },
+      "usage": [
+        {
+          "project": "strix-ai-pentest",
+          "at": 24.813,
+          "role": "positive",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "f895f95667fb75a6be9635d6d9525deaf78f86920a808eb9b4cd2bea47b9bf15",
+      "addedAt": "2026-12-12T07:46:43.959Z"
+    },
+    {
+      "id": "click-soft",
+      "title": "click-soft",
+      "file": "sfx/click-soft.wav",
+      "category": "ui",
+      "tags": [
+        "click",
+        "button",
+        "ui"
+      ],
+      "description": "Soft UI click",
+      "loopable": false,
+      "recorded": false,
+      "source": {
+        "kind": "original",
+        "generator": "tools/python/sfx_synth.py (procedural, no samples)"
+      },
+      "license": {
+        "code": "original",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "verified": "made in this project"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.045,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -5.01,
+        "rmsDb": -24.1,
+        "lufs": null,
+        "onsetSec": 0,
+        "peakTimeSec": 0.005,
+        "attackMs": 0,
+        "centroidHz": 2116,
+        "clippedSamples": 0,
+        "crestDb": 19.09,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0.015
+      },
+      "usage": [
+        {
+          "project": "1password-breach",
+          "at": 94.904,
+          "role": "ui",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser-v2",
+          "at": 36.737,
+          "role": "ui",
+          "date": "2026-12-16T23:31:21.253Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 25.104,
+          "role": "ui",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 32.933,
+          "role": "data",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 29.804,
+          "role": "ui",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "070913c33c465732ebbbc8a43cc3ae65079b6b920be417733ec61bd84121ddbf",
+      "addedAt": "2026-12-12T07:46:43.959Z"
+    },
+    {
+      "id": "ov-6ff2d0e887",
+      "title": "Pop 5",
+      "file": "sfx/lib/ov-6ff2d0e887.wav",
+      "category": "ui",
+      "tags": [
+        "pop",
+        "appear",
+        "ui",
+        "popping"
+      ],
+      "description": "Pop 5 by greenvwbeetle via freesound (Openverse)",
+      "loopable": false,
+      "recorded": true,
+      "source": {
+        "kind": "openverse",
+        "provider": "freesound",
+        "id": "6ff2d0e8-8713-4190-931c-6e66b3daa6eb",
+        "url": "https://cdn.freesound.org/previews/244/244657_3624044-hq.mp3",
+        "landingUrl": "https://freesound.org/people/greenvwbeetle/sounds/244657",
+        "title": "Pop 5",
+        "creator": "greenvwbeetle",
+        "creatorUrl": "https://freesound.org/people/greenvwbeetle",
+        "fetchedAt": "2026-12-12T07:49:24.599Z"
+      },
+      "license": {
+        "code": "cc0",
+        "version": "1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "attribution": "\"Pop 5\" by greenvwbeetle is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+        "verified": "licence code \"cc0\" checked against policy (commercial use and edits allowed; no credit required)"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.126,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -4.62,
+        "rmsDb": -19.66,
+        "lufs": null,
+        "onsetSec": 0,
+        "peakTimeSec": 0.01,
+        "attackMs": 5,
+        "centroidHz": 710,
+        "clippedSamples": 0,
+        "crestDb": 15.04,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0.021
+      },
+      "usage": [
+        {
+          "project": "earbuds-anc",
+          "at": 9.471,
+          "role": "ui",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "earbuds-anc",
+          "at": 50.504,
+          "role": "ui",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "1password-breach",
+          "at": 0.671,
+          "role": "ui",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "1password-breach",
+          "at": 54.171,
+          "role": "ui",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "deepfake-one-sentence",
+          "at": 9.337,
+          "role": "ui",
+          "date": "2026-12-15T08:04:45.759Z",
+          "state": "planned"
+        },
+        {
+          "project": "agent-sync",
+          "at": 41.937,
+          "role": "ui",
+          "date": "2026-12-16T06:27:06.057Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser",
+          "at": 13.871,
+          "role": "ui",
+          "date": "2026-12-16T21:12:23.598Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser-v2",
+          "at": 32.571,
+          "role": "ui",
+          "date": "2026-12-16T23:31:21.253Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser-v2",
+          "at": 42.304,
+          "role": "ui",
+          "date": "2026-12-16T23:31:21.253Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 3.671,
+          "role": "ui",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 18.304,
+          "role": "ui",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 40.304,
+          "role": "ui",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 7.537,
+          "role": "ui",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 16.337,
+          "role": "ui",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 34.137,
+          "role": "ui",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "f949edd92e87c65ea2fe003c297e2de16c39289fd768b112daa5c4c2ec21b1a4",
+      "addedAt": "2026-12-12T07:49:24.617Z",
+      "note": "auto-screened 2026-12-12 (pass); awaiting a human listen"
+    },
+    {
+      "id": "ov-784e2334bc",
+      "title": "cartoon pop or drip",
+      "file": "sfx/lib/ov-784e2334bc.wav",
+      "category": "ui",
+      "tags": [
+        "pop",
+        "drip",
+        "appear",
+        "ui",
+        "bubble",
+        "cork",
+        "faucet",
+        "leak",
+        "poke",
+        "water",
+        "water-droplet"
+      ],
+      "description": "cartoon pop or drip by AlaskaRobotics via freesound (Openverse)",
+      "loopable": false,
+      "recorded": true,
+      "source": {
+        "kind": "openverse",
+        "provider": "freesound",
+        "id": "784e2334-bc3b-4a35-9c27-36906e632560",
+        "url": "https://cdn.freesound.org/previews/221/221091_1282865-hq.mp3",
+        "landingUrl": "https://freesound.org/people/AlaskaRobotics/sounds/221091",
+        "title": "cartoon pop or drip",
+        "creator": "AlaskaRobotics",
+        "creatorUrl": "https://freesound.org/people/AlaskaRobotics",
+        "fetchedAt": "2026-12-12T07:49:26.802Z"
+      },
+      "license": {
+        "code": "cc0",
+        "version": "1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "attribution": "\"cartoon pop or drip\" by AlaskaRobotics is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+        "verified": "licence code \"cc0\" checked against policy (commercial use and edits allowed; no credit required)"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.145,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -8.24,
+        "rmsDb": -20.64,
+        "lufs": null,
+        "onsetSec": 0.02,
+        "peakTimeSec": 0.035,
+        "attackMs": 10,
+        "centroidHz": 556,
+        "clippedSamples": 0,
+        "crestDb": 12.4,
+        "silenceHeadSec": 0.015,
+        "silenceTailSec": 0.025
+      },
+      "usage": [
+        {
+          "project": "earbuds-anc",
+          "at": 18.151,
+          "role": "ui",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "earbuds-anc",
+          "at": 37.117,
+          "role": "ui",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "1password-breach",
+          "at": 6.084,
+          "role": "ui",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "1password-breach",
+          "at": 43.817,
+          "role": "ui",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "deepfake-one-sentence",
+          "at": 0.617,
+          "role": "ui",
+          "date": "2026-12-15T08:04:45.759Z",
+          "state": "planned"
+        },
+        {
+          "project": "agent-sync",
+          "at": 9.384,
+          "role": "ui",
+          "date": "2026-12-16T06:27:06.057Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser-v2",
+          "at": 19.951,
+          "role": "ui",
+          "date": "2026-12-16T23:31:21.253Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 12.017,
+          "role": "ui",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 22.217,
+          "role": "ui",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 43.717,
+          "role": "ui",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 2.484,
+          "role": "ui",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 11.984,
+          "role": "ui",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 36.517,
+          "role": "ui",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "e33ae095c009c829776cc565a35a84c1cc40a3daf0081d40d4eebd3e024fa4b5",
+      "addedAt": "2026-12-12T07:49:26.829Z",
+      "note": "auto-screened 2026-12-12 (pass); awaiting a human listen"
+    },
+    {
+      "id": "ov-7b1f829e4a",
+      "title": "Pop 2",
+      "file": "sfx/lib/ov-7b1f829e4a.wav",
+      "category": "ui",
+      "tags": [
+        "pop",
+        "appear",
+        "ui",
+        "popping"
+      ],
+      "description": "Pop 2 by greenvwbeetle via freesound (Openverse)",
+      "loopable": false,
+      "recorded": true,
+      "source": {
+        "kind": "openverse",
+        "provider": "freesound",
+        "id": "7b1f829e-4a99-41bc-9b65-50e39c074751",
+        "url": "https://cdn.freesound.org/previews/244/244654_3624044-hq.mp3",
+        "landingUrl": "https://freesound.org/people/greenvwbeetle/sounds/244654",
+        "title": "Pop 2",
+        "creator": "greenvwbeetle",
+        "creatorUrl": "https://freesound.org/people/greenvwbeetle",
+        "fetchedAt": "2026-12-12T07:49:22.549Z"
+      },
+      "license": {
+        "code": "cc0",
+        "version": "1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "attribution": "\"Pop 2\" by greenvwbeetle is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+        "verified": "licence code \"cc0\" checked against policy (commercial use and edits allowed; no credit required)"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.138,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -4.31,
+        "rmsDb": -18.52,
+        "lufs": null,
+        "onsetSec": 0.025,
+        "peakTimeSec": 0.04,
+        "attackMs": 10,
+        "centroidHz": 674,
+        "clippedSamples": 0,
+        "crestDb": 14.21,
+        "silenceHeadSec": 0.01,
+        "silenceTailSec": 0.033
+      },
+      "usage": [
+        {
+          "project": "earbuds-anc",
+          "at": 31.279,
+          "role": "ui",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "earbuds-anc",
+          "at": 76.779,
+          "role": "ui",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "helpdesk-call-hack",
+          "at": 0.246,
+          "role": "ui",
+          "date": "2026-12-13T05:36:29.082Z",
+          "state": "planned"
+        },
+        {
+          "project": "1password-breach",
+          "at": 23.012,
+          "role": "ui",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "1password-breach",
+          "at": 61.979,
+          "role": "ui",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "1password-breach",
+          "at": 132.046,
+          "role": "ui",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "deepfake-one-sentence",
+          "at": 22.779,
+          "role": "ui",
+          "date": "2026-12-15T08:04:45.759Z",
+          "state": "planned"
+        },
+        {
+          "project": "deepfake-one-sentence",
+          "at": 87.112,
+          "role": "ui",
+          "date": "2026-12-15T08:04:45.759Z",
+          "state": "planned"
+        },
+        {
+          "project": "agent-sync",
+          "at": 25.779,
+          "role": "ui",
+          "date": "2026-12-16T06:27:06.057Z",
+          "state": "planned"
+        },
+        {
+          "project": "agent-sync",
+          "at": 48.746,
+          "role": "ui",
+          "date": "2026-12-16T06:27:06.057Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser-v2",
+          "at": 1.979,
+          "role": "ui",
+          "date": "2026-12-16T23:31:21.253Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser-v2",
+          "at": 34.612,
+          "role": "ui",
+          "date": "2026-12-16T23:31:21.253Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 5.146,
+          "role": "ui",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 17.612,
+          "role": "ui",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 35.312,
+          "role": "ui",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 1.846,
+          "role": "ui",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 18.912,
+          "role": "ui",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "602e9c1237d941bc617136133712bd59abfb3cdaae218b0b8dfd776290414439",
+      "addedAt": "2026-12-12T07:49:22.578Z",
+      "note": "auto-screened 2026-12-12 (pass); awaiting a human listen"
+    },
+    {
+      "id": "ov-af49dd2eb8",
+      "title": "click1.wav",
+      "file": "sfx/lib/ov-af49dd2eb8.wav",
+      "category": "ui",
+      "tags": [
+        "click",
+        "button",
+        "ui",
+        "tap",
+        "plastic",
+        "snap"
+      ],
+      "description": "click1.wav by florian_reinke via freesound (Openverse)",
+      "loopable": false,
+      "recorded": true,
+      "source": {
+        "kind": "openverse",
+        "provider": "freesound",
+        "id": "af49dd2e-b808-4053-b404-13cec6d1d0f7",
+        "url": "https://cdn.freesound.org/previews/63/63531_398161-hq.mp3",
+        "landingUrl": "https://freesound.org/people/florian_reinke/sounds/63531",
+        "title": "click1.wav",
+        "creator": "florian_reinke",
+        "creatorUrl": "https://freesound.org/people/florian_reinke",
+        "fetchedAt": "2026-12-12T07:49:06.629Z"
+      },
+      "license": {
+        "code": "cc0",
+        "version": "1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "attribution": "\"click1.wav\" by florian_reinke is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+        "verified": "licence code \"cc0\" checked against policy (commercial use and edits allowed; no credit required)"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.09,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -8.92,
+        "rmsDb": -33.1,
+        "lufs": null,
+        "onsetSec": 0.005,
+        "peakTimeSec": 0.02,
+        "attackMs": 10,
+        "centroidHz": 6961,
+        "clippedSamples": 0,
+        "crestDb": 24.18,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0.045
+      },
+      "usage": [
+        {
+          "project": "1password-breach",
+          "at": 88.232,
+          "role": "ui",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 27.766,
+          "role": "ui",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 47.066,
+          "role": "ui",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 11.299,
+          "role": "ui",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 38.199,
+          "role": "ui",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "26d05f24c8a5ddacea6f140a8e33f52e01b0d1c4b05d6757dff068aa03ef6212",
+      "addedAt": "2026-12-12T07:49:06.657Z",
+      "note": "auto-screened 2026-12-12 (warn: harsh: centroid 6961 Hz (> 6.5 kHz) — keep it low in the mix); awaiting a human listen"
+    },
+    {
+      "id": "ov-c66607e483",
+      "title": "Soft-Notifications - Bell - Ding-Dong.mp3",
+      "file": "sfx/lib/ov-c66607e483.wav",
+      "category": "ui",
+      "tags": [
+        "chime",
+        "bell",
+        "ding",
+        "success",
+        "notification",
+        "sfx",
+        "soft",
+        "ui"
+      ],
+      "description": "Soft-Notifications - Bell - Ding-Dong.mp3 by LegitCheese via freesound (Openverse)",
+      "loopable": false,
+      "recorded": true,
+      "source": {
+        "kind": "openverse",
+        "provider": "freesound",
+        "id": "c66607e4-8323-4d81-afd6-c0dbf06686e3",
+        "url": "https://cdn.freesound.org/previews/571/571513_2226836-hq.mp3",
+        "landingUrl": "https://freesound.org/people/LegitCheese/sounds/571513",
+        "title": "Soft-Notifications - Bell - Ding-Dong.mp3",
+        "creator": "LegitCheese",
+        "creatorUrl": "https://freesound.org/people/LegitCheese",
+        "fetchedAt": "2026-12-12T07:49:29.249Z"
+      },
+      "license": {
+        "code": "cc0",
+        "version": "1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "attribution": "\"Soft-Notifications - Bell - Ding-Dong.mp3\" by LegitCheese is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+        "verified": "licence code \"cc0\" checked against policy (commercial use and edits allowed; no credit required)"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.801,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -19.36,
+        "rmsDb": -44.98,
+        "lufs": -37.3,
+        "onsetSec": 0.03,
+        "peakTimeSec": 0.195,
+        "attackMs": 160,
+        "centroidHz": 2931,
+        "clippedSamples": 0,
+        "crestDb": 25.62,
+        "silenceHeadSec": 0.035,
+        "silenceTailSec": 0.261
+      },
+      "usage": [
+        {
+          "project": "earbuds-anc",
+          "at": 24.817,
+          "role": "positive",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "earbuds-anc",
+          "at": 65.65,
+          "role": "positive",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "1password-breach",
+          "at": 143.217,
+          "role": "positive",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "deepfake-one-sentence",
+          "at": 89.283,
+          "role": "positive",
+          "date": "2026-12-15T08:04:45.759Z",
+          "state": "planned"
+        },
+        {
+          "project": "agent-sync",
+          "at": 53.383,
+          "role": "positive",
+          "date": "2026-12-16T06:27:06.057Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser-v2",
+          "at": 46.717,
+          "role": "positive",
+          "date": "2026-12-16T23:31:21.253Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 13.37,
+          "role": "data",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 55.85,
+          "role": "positive",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 22.083,
+          "role": "positive",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 45.583,
+          "role": "positive",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "37ae50632afed1082557f954d8bc01fb009559725d770327bbca21bf546c8c23",
+      "addedAt": "2026-12-12T07:49:29.303Z",
+      "note": "auto-screened 2026-12-12 (pass); awaiting a human listen"
+    },
+    {
+      "id": "ov-cbe601e6e5",
+      "title": "click2.wav",
+      "file": "sfx/lib/ov-cbe601e6e5.wav",
+      "category": "ui",
+      "tags": [
+        "click",
+        "button",
+        "ui",
+        "tap",
+        "plastic",
+        "snap"
+      ],
+      "description": "click2.wav by florian_reinke via freesound (Openverse)",
+      "loopable": false,
+      "recorded": true,
+      "source": {
+        "kind": "openverse",
+        "provider": "freesound",
+        "id": "cbe601e6-e563-4aa2-aee2-ac0612bcc44d",
+        "url": "https://cdn.freesound.org/previews/63/63532_398161-hq.mp3",
+        "landingUrl": "https://freesound.org/people/florian_reinke/sounds/63532",
+        "title": "click2.wav",
+        "creator": "florian_reinke",
+        "creatorUrl": "https://freesound.org/people/florian_reinke",
+        "fetchedAt": "2026-12-12T07:49:08.865Z"
+      },
+      "license": {
+        "code": "cc0",
+        "version": "1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "attribution": "\"click2.wav\" by florian_reinke is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+        "verified": "licence code \"cc0\" checked against policy (commercial use and edits allowed; no credit required)"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.104,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -10.86,
+        "rmsDb": -37.67,
+        "lufs": null,
+        "onsetSec": 0,
+        "peakTimeSec": 0.01,
+        "attackMs": 5,
+        "centroidHz": 5270,
+        "clippedSamples": 0,
+        "crestDb": 26.81,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0.054
+      },
+      "usage": [
+        {
+          "project": "1password-breach",
+          "at": 68.771,
+          "role": "ui",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 32.133,
+          "role": "data",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 57.837,
+          "role": "ui",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 26.037,
+          "role": "ui",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "edcdcb8d873bfabd8f169b24b304d2f62394191545a222737153f762f75512de",
+      "addedAt": "2026-12-12T07:49:08.894Z",
+      "note": "auto-screened 2026-12-12 (pass); awaiting a human listen"
+    },
+    {
+      "id": "ov-da6cf426e1",
+      "title": "Thin bell ding 2",
+      "file": "sfx/lib/ov-da6cf426e1.wav",
+      "category": "ui",
+      "tags": [
+        "chime",
+        "bell",
+        "ding",
+        "success",
+        "dong",
+        "short"
+      ],
+      "description": "Thin bell ding 2 by Khrinx via freesound (Openverse)",
+      "loopable": false,
+      "recorded": true,
+      "source": {
+        "kind": "openverse",
+        "provider": "freesound",
+        "id": "da6cf426-e166-427e-b63b-65edaafcc533",
+        "url": "https://cdn.freesound.org/previews/333/333695_1187042-hq.mp3",
+        "landingUrl": "https://freesound.org/people/Khrinx/sounds/333695",
+        "title": "Thin bell ding 2",
+        "creator": "Khrinx",
+        "creatorUrl": "https://freesound.org/people/Khrinx",
+        "fetchedAt": "2026-12-12T07:49:31.652Z"
+      },
+      "license": {
+        "code": "cc0",
+        "version": "1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "attribution": "\"Thin bell ding 2\" by Khrinx is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+        "verified": "licence code \"cc0\" checked against policy (commercial use and edits allowed; no credit required)"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 1.44,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -0.12,
+        "rmsDb": -23.98,
+        "lufs": -19.9,
+        "onsetSec": 0.075,
+        "peakTimeSec": 0.085,
+        "attackMs": 5,
+        "centroidHz": 1435,
+        "clippedSamples": 0,
+        "crestDb": 23.86,
+        "silenceHeadSec": 0.07,
+        "silenceTailSec": 0.17
+      },
+      "usage": [
+        {
+          "project": "earbuds-anc",
+          "at": 69.472,
+          "role": "positive",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "4334376b9105e45b8b9d77f29f01f2e45a29e43ba5fb62e5ff7d23dcbb31de8c",
+      "addedAt": "2026-12-12T07:49:31.709Z",
+      "note": "auto-screened 2026-12-12 (pass); awaiting a human listen"
+    },
+    {
+      "id": "pop",
+      "title": "pop",
+      "file": "sfx/pop.wav",
+      "category": "ui",
+      "tags": [
+        "pop",
+        "appear",
+        "callout",
+        "ui"
+      ],
+      "description": "Rising pop for small reveals",
+      "loopable": false,
+      "recorded": false,
+      "source": {
+        "kind": "original",
+        "generator": "tools/python/sfx_synth.py (procedural, no samples)"
+      },
+      "license": {
+        "code": "original",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "verified": "made in this project"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.09,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -6.01,
+        "rmsDb": -17.96,
+        "lufs": null,
+        "onsetSec": 0,
+        "peakTimeSec": 0.005,
+        "attackMs": 0,
+        "centroidHz": 476,
+        "clippedSamples": 0,
+        "crestDb": 11.95,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0
+      },
+      "usage": [
+        {
+          "project": "earbuds-anc",
+          "at": 16.171,
+          "role": "ui",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "earbuds-anc",
+          "at": 44.937,
+          "role": "ui",
+          "date": "2026-12-12T08:01:00.349Z",
+          "state": "planned"
+        },
+        {
+          "project": "1password-breach",
+          "at": 11.704,
+          "role": "ui",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "1password-breach",
+          "at": 37.704,
+          "role": "ui",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "deepfake-one-sentence",
+          "at": 60.837,
+          "role": "ui",
+          "date": "2026-12-15T08:04:45.759Z",
+          "state": "planned"
+        },
+        {
+          "project": "agent-sync",
+          "at": 4.071,
+          "role": "ui",
+          "date": "2026-12-16T06:27:06.057Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser-v2",
+          "at": 7.171,
+          "role": "ui",
+          "date": "2026-12-16T23:31:21.253Z",
+          "state": "planned"
+        },
+        {
+          "project": "dora-browser-v2",
+          "at": 40.171,
+          "role": "ui",
+          "date": "2026-12-16T23:31:21.253Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 16.737,
+          "role": "ui",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 23.804,
+          "role": "ui",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 52.371,
+          "role": "ui",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 8.371,
+          "role": "ui",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 23.704,
+          "role": "ui",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        },
+        {
+          "project": "strix-ai-pentest",
+          "at": 39.471,
+          "role": "ui",
+          "date": "2026-12-17T07:38:11.936Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "86ed0a3662560bbff667e351486f57effeded134d60fe3135c19955e678a7f24",
+      "addedAt": "2026-12-12T07:46:43.959Z"
+    },
+    {
+      "id": "tick",
+      "title": "tick",
+      "file": "sfx/tick.wav",
+      "category": "ui",
+      "tags": [
+        "tick",
+        "select",
+        "ui"
+      ],
+      "description": "High selection tick",
+      "loopable": false,
+      "recorded": false,
+      "source": {
+        "kind": "original",
+        "generator": "tools/python/sfx_synth.py (procedural, no samples)"
+      },
+      "license": {
+        "code": "original",
+        "commercial": true,
+        "modification": true,
+        "attributionRequired": false,
+        "verified": "made in this project"
+      },
+      "status": "approved",
+      "analysis": {
+        "durationSec": 0.03,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peakDb": -8.43,
+        "rmsDb": -25.18,
+        "lufs": null,
+        "onsetSec": 0,
+        "peakTimeSec": 0.005,
+        "attackMs": 0,
+        "centroidHz": 5203,
+        "clippedSamples": 0,
+        "crestDb": 16.75,
+        "silenceHeadSec": 0,
+        "silenceTailSec": 0.01
+      },
+      "usage": [
+        {
+          "project": "1password-breach",
+          "at": 114.633,
+          "role": "glow",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "1password-breach",
+          "at": 137.7,
+          "role": "glow",
+          "date": "2026-12-14T23:17:13.271Z",
+          "state": "planned"
+        },
+        {
+          "project": "deepfake-one-sentence",
+          "at": 4.3,
+          "role": "glow",
+          "date": "2026-12-15T08:04:45.759Z",
+          "state": "planned"
+        },
+        {
+          "project": "deepfake-one-sentence",
+          "at": 37.6,
+          "role": "glow",
+          "date": "2026-12-15T08:04:45.759Z",
+          "state": "planned"
+        },
+        {
+          "project": "characterai-chats-sold",
+          "at": 29.467,
+          "role": "glow",
+          "date": "2026-12-17T04:26:59.153Z",
+          "state": "planned"
+        }
+      ],
+      "sha256": "57b882c72a0388e25d66aae2ce16f6592f2939188c2a27be7aa63218da24ff5f",
+      "addedAt": "2026-12-12T07:46:43.959Z"
+    }
+  ]
+}

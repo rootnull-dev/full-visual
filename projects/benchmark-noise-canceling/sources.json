@@ -1,0 +1,6 @@
+{
+  "sources": [
+    { "id": "s1", "title": "Active noise control", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Active_noise_control", "accessed": "2026-12-10", "used_for": ["antiphase wave of same amplitude causes destructive interference", "built-in microphone measures ambient noise in ANC headphones", "most effective for low-frequency sound"] },
+    { "id": "s2", "title": "Noise-cancelling headphones", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Noise-cancelling_headphones", "accessed": "2026-12-10", "used_for": ["feedforward microphones sit on the outside of the earcup", "ANC reduces low-frequency environmental sound"] }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "$comment": "Visual style of the reference, separated into observed facts and inferences. Used to derive the 'reference-cinematic-technical' preset in styles/.",
+  "format": { "observed": "720x1280 H.264 (vertical 9:16), 30fps, 68.6s; we target 1080x1920" },
+  "composition": {
+    "observed": [
+      "Caption band fixed at the top third (y ~ 330-470 @1080); subject occupies the middle; presenter occupies a bottom corner (~35% width) in most scenes from 7s onward",
+      "One clear focal object per beat; supporting labels sit close to the object with thin leader lines",
+      "Scenes alternate dark technical stages with warm 'real world' desk scenes and bright UI relief scenes",
+      "Objects are large: primary subject spans 60-90% of frame width"
+    ],
+    "inferred": ["Layout grid ~80px side margins; presenter is a persistent overlay layer rather than part of each scene"]
+  },
+  "backgrounds": {
+    "observed": [
+      "Near-black stage with soft vignette",
+      "Perspective grid floors (indigo / green tints) with faint lines and sparse dust particles",
+      "Warm desk at night with bokeh-blurred background and a laptop silhouette",
+      "Halftone/pixel texture on the editorial pink panel"
+    ]
+  },
+  "lighting": {
+    "observed": ["Soft top light on objects; subtle rim highlight on edges; contact shadows under cards/props", "Glow restrained: only processing layers and selection elements emit light"]
+  },
+  "objects": {
+    "observed": [
+      "Illustrated semi-realistic props (finger, laptop internals, shoe box, mug, wire tray, phone) with painterly shading",
+      "Isometric extruded blocks (stacks of rounded bars) for model layers",
+      "Realistic UI: GitHub-like repo page, terminal, code editor, blog in browser, mobile browser, comment box",
+      "Information cards: rounded 10-14px corners, 1px light borders, dark translucent fill, small mono labels + large values + progress bar"
+    ]
+  },
+  "typography": {
+    "observed": [
+      "Captions: geometric grotesk (Google Sans-like)",
+      "UI labels: mono font for field names ('department · choice'), sans for values",
+      "Numbers: mono, large (timer '0.495 s')"
+    ],
+    "estimated": { "labelSizePx": "26-34 @1080", "valueSizePx": "44-60 @1080", "timerSizePx": "110-140 @1080" }
+  },
+  "character": {
+    "observed": "Recurring illustrated male presenter (bust), several poses: wave, point up, point sideways, open-palm shrug, holding a small card; positioned bottom-left or bottom-right; mouth open/closed changes",
+    "policy": "Do NOT reproduce. We build an original presenter rig with its own identity."
+  },
+  "retention": {
+    "observed": [
+      "Hook within 0.5s: physical action + a precise number",
+      "Visual change every ~1.5-2.5s; scene change every ~4.9s average",
+      "Numbers and percentages animate (count up, bars) right when spoken",
+      "Real-world scenario (complaint) makes the abstraction concrete",
+      "Explicit CTA at end"
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "project": "cassette-exploded",
+  "stages": {
+    "voice": {
+      "provider": "kokoro",
+      "cached": false,
+      "meta": {
+        "provider": "kokoro",
+        "model": "hexgrad/Kokoro-82M",
+        "voice": "am_fenrir",
+        "speed": 1,
+        "options": {
+          "voice": "am_fenrir",
+          "speed": 1
+        },
+        "createdAt": "2026-12-12T05:38:32.998Z"
+      },
+      "sha256": "e9b80ac01bd845b9d32f49708408818e7b3ac8ec60f4983e18e785b4160dde7a",
+      "at": "2026-12-12T05:38:33.000Z"
+    },
+    "align": {
+      "stats": {
+        "words": 15,
+        "interpolated": 0,
+        "meanWhisperDrift": 0.065
+      },
+      "status": "ok",
+      "at": "2026-12-12T05:38:35.436Z"
+    },
+    "blender-explode-preview": {
+      "dir": "renders/explode/preview-eevee-662e4281d79f",
+      "hash": "662e4281d79f",
+      "frames": 194,
+      "step": 2,
+      "engine": "eevee",
+      "seconds": 21.4,
+      "cached": false,
+      "at": "2026-12-12T05:43:46.110Z"
+    },
+    "render-draft": {
+      "file": "projects/cassette-exploded/out/cassette-exploded-draft.mp4",
+      "at": "2026-12-12T05:44:23.031Z"
+    },
+    "blender-explode-final": {
+      "dir": "renders/explode/final-eevee-e57de4e4580b",
+      "hash": "e57de4e4580b",
+      "frames": 194,
+      "step": 1,
+      "engine": "eevee",
+      "seconds": 351.3,
+      "cached": false,
+      "at": "2026-12-12T05:49:56.178Z"
+    },
+    "render-final": {
+      "file": "projects/cassette-exploded/out/cassette-exploded-final.mp4",
+      "at": "2026-12-12T05:50:36.398Z"
+    }
+  }
+}

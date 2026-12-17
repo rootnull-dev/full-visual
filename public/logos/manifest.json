@@ -1,0 +1,328 @@
+{
+  "$comment": "Brand logos for scenes (fv logo add). Files: CC0/MIT icon sets via Iconify; marks are trademarks of their owners — nominative use only, unaltered.",
+  "logos": {
+    "1password": {
+      "slug": "1password",
+      "id": "simple-icons:1password",
+      "set": "simple-icons",
+      "license": "CC0-1.0",
+      "source": "https://github.com/simple-icons/simple-icons",
+      "fetched": "2026-12-16"
+    },
+    "android": {
+      "slug": "android",
+      "id": "logos:android-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "anthropic": {
+      "slug": "anthropic",
+      "id": "logos:anthropic-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "apple": {
+      "slug": "apple",
+      "id": "logos:apple",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "arc": {
+      "slug": "arc",
+      "id": "logos:arc",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "brave": {
+      "slug": "brave",
+      "id": "logos:brave",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "character-ai": {
+      "slug": "character-ai",
+      "id": "thesvg-color:character-ai",
+      "set": "thesvg-color",
+      "license": "MIT",
+      "source": "https://github.com/glincker/thesvg",
+      "fetched": "2026-12-17"
+    },
+    "chatgpt": {
+      "slug": "chatgpt",
+      "id": "logos:openai-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16",
+      "note": "ChatGPT app mark = OpenAI blossom"
+    },
+    "chrome": {
+      "slug": "chrome",
+      "id": "logos:chrome",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "claude": {
+      "slug": "claude",
+      "id": "logos:claude-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "codex": {
+      "slug": "codex",
+      "id": "logos:codex",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "cursor": {
+      "slug": "cursor",
+      "id": "logos:cursor-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "dia": {
+      "slug": "dia",
+      "id": "site:www.diabrowser.com",
+      "set": "official-site",
+      "license": "owner-trademark",
+      "source": "https://www.diabrowser.com/favicon.svg",
+      "fetched": "2026-12-16",
+      "note": "from the product's own website; trademark of its owner, nominative use only, unaltered"
+    },
+    "discord": {
+      "slug": "discord",
+      "id": "logos:discord-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "docker": {
+      "slug": "docker",
+      "id": "logos:docker-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-17"
+    },
+    "dora": {
+      "slug": "dora",
+      "id": "site:dorabrowser.com",
+      "set": "official-site",
+      "license": "owner-trademark",
+      "source": "https://dorabrowser.com/favicon.svg",
+      "fetched": "2026-12-16",
+      "note": "from the product's own website; trademark of its owner, nominative use only, unaltered"
+    },
+    "facebook": {
+      "slug": "facebook",
+      "id": "logos:facebook",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "firefox": {
+      "slug": "firefox",
+      "id": "logos:firefox",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "gemini": {
+      "slug": "gemini",
+      "id": "logos:google-gemini-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "github": {
+      "slug": "github",
+      "id": "logos:github-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "gmail": {
+      "slug": "gmail",
+      "id": "logos:google-gmail",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "google": {
+      "slug": "google",
+      "id": "logos:google-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "instagram": {
+      "slug": "instagram",
+      "id": "logos:instagram-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "linkedin": {
+      "slug": "linkedin",
+      "id": "logos:linkedin-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "microsoft": {
+      "slug": "microsoft",
+      "id": "logos:microsoft-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "microsoft-windows": {
+      "slug": "microsoft-windows",
+      "id": "logos:microsoft-windows-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "nodejs": {
+      "slug": "nodejs",
+      "id": "logos:nodejs-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "notion": {
+      "slug": "notion",
+      "id": "logos:notion-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "npm": {
+      "slug": "npm",
+      "id": "logos:npm-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "openai": {
+      "slug": "openai",
+      "id": "logos:openai-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "python": {
+      "slug": "python",
+      "id": "logos:python",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "safari": {
+      "slug": "safari",
+      "id": "logos:safari",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "slack": {
+      "slug": "slack",
+      "id": "logos:slack-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "telegram": {
+      "slug": "telegram",
+      "id": "logos:telegram",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "tiktok": {
+      "slug": "tiktok",
+      "id": "logos:tiktok-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "visual-studio-code": {
+      "slug": "visual-studio-code",
+      "id": "logos:visual-studio-code",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "vscode": {
+      "slug": "vscode",
+      "id": "logos:visual-studio-code",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "whatsapp": {
+      "slug": "whatsapp",
+      "id": "logos:whatsapp-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "x": {
+      "slug": "x",
+      "id": "logos:x",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    },
+    "youtube": {
+      "slug": "youtube",
+      "id": "logos:youtube-icon",
+      "set": "logos",
+      "license": "CC0-1.0",
+      "source": "https://github.com/gilbarbara/logos",
+      "fetched": "2026-12-16"
+    }
+  }
+}

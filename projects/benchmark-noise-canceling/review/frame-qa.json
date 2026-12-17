@@ -1,0 +1,105 @@
+{
+ "captionChecks": [
+  {
+   "t": 1.2666666666666666,
+   "text": "Your headphones are secretly",
+   "contrast": 10.62,
+   "contextContrast": 4.0,
+   "glyphLum": 0.979,
+   "bgLum": 0.0086,
+   "touchesEdge": false
+  },
+  {
+   "t": 2.3,
+   "text": "listening to the world,",
+   "contrast": 10.62,
+   "contextContrast": 4.0,
+   "glyphLum": 0.97,
+   "bgLum": 0.0086,
+   "touchesEdge": false
+  },
+  {
+   "t": 3.6333333333333333,
+   "text": "just so they can erase",
+   "contrast": 9.81,
+   "contextContrast": 3.7,
+   "glyphLum": 0.962,
+   "bgLum": 0.0134,
+   "touchesEdge": false
+  },
+  {
+   "t": 4,
+   "text": "it.",
+   "contrast": 10.62,
+   "contextContrast": 4.0,
+   "glyphLum": 0.009,
+   "bgLum": 0.0086,
+   "touchesEdge": false
+  },
+  {
+   "t": 5.5,
+   "text": "A tiny microphone",
+   "contrast": 10.15,
+   "contextContrast": 3.82,
+   "glyphLum": 0.991,
+   "bgLum": 0.0113,
+   "touchesEdge": false
+  },
+  {
+   "t": 6.9,
+   "text": "hears the engine's hum.",
+   "contrast": 10.89,
+   "contextContrast": 4.1,
+   "glyphLum": 0.827,
+   "bgLum": 0.0071,
+   "touchesEdge": false
+  },
+  {
+   "t": 8.6,
+   "text": "A chip flips that wave",
+   "contrast": 10.62,
+   "contextContrast": 4.0,
+   "glyphLum": 0.984,
+   "bgLum": 0.0086,
+   "touchesEdge": false
+  },
+  {
+   "t": 9.266666666666667,
+   "text": "upside down,",
+   "contrast": 10.62,
+   "contextContrast": 4.0,
+   "glyphLum": 0.969,
+   "bgLum": 0.0086,
+   "touchesEdge": false
+  },
+  {
+   "t": 10.466666666666667,
+   "text": "and when the two waves",
+   "contrast": 10.27,
+   "contextContrast": 3.87,
+   "glyphLum": 0.969,
+   "bgLum": 0.0106,
+   "touchesEdge": false
+  },
+  {
+   "t": 10.833333333333334,
+   "text": "meet,",
+   "contrast": 10.47,
+   "contextContrast": 3.94,
+   "glyphLum": 0.967,
+   "bgLum": 0.0095,
+   "touchesEdge": false
+  },
+  {
+   "t": 11.866666666666667,
+   "text": "they cancel out.",
+   "contrast": 10.27,
+   "contextContrast": 3.87,
+   "glyphLum": 0.983,
+   "bgLum": 0.0106,
+   "touchesEdge": false
+  }
+ ],
+ "flatFrames": [],
+ "edgeClipping": []
+}

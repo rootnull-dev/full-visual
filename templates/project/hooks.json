@@ -1,0 +1,8 @@
+{
+  "criteria": ["curiosity", "specificity", "clarity", "accuracy", "visualizability"],
+  "hooks": [
+    { "id": "h1", "text": "", "scores": {}, "notes": "" }
+  ],
+  "selected": null,
+  "reason": ""
+}

@@ -1,0 +1,11 @@
+{
+  "title": "How noise cancellation works — silent fixture",
+  "mode": "silent-fixture",
+  "width": 1080, "height": 1920, "fps": 30, "durationSeconds": 12,
+  "scenes": [
+    {"id":"noise","start":0,"end":3,"intent":"External noise reaches the ear","visual":"Original earcup cutaway and incoming wave","beats":[{"at":0.4,"action":"Wave enters scene"}]},
+    {"id":"sense","start":3,"end":6,"intent":"Microphone measures incoming sound","visual":"Zoom toward microphone and signal path","beats":[{"at":3.6,"action":"Sensor illuminates"}]},
+    {"id":"invert","start":6,"end":9,"intent":"Controller generates opposite-phase sound","visual":"Two labeled opposite-phase curves","beats":[{"at":6.6,"action":"Second waveform draws on"}]},
+    {"id":"reduce","start":9,"end":12,"intent":"Interference reduces sound at ear","visual":"Combine curves and return to earcup","beats":[{"at":9.8,"action":"Resulting waveform shrinks"}]}
+  ]
+}

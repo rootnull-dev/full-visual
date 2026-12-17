@@ -1,0 +1,312 @@
+{
+ "engine": "kokoro",
+ "model": "hexgrad/Kokoro-82M",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lang": "a",
+ "sampleRate": 24000,
+ "duration": 12.405,
+ "tokens": [
+  {
+   "text": "Your",
+   "whitespace": " ",
+   "start": 0.25,
+   "end": 0.375,
+   "paragraph": 0
+  },
+  {
+   "text": "headphones",
+   "whitespace": " ",
+   "start": 0.375,
+   "end": 0.925,
+   "paragraph": 0
+  },
+  {
+   "text": "are",
+   "whitespace": " ",
+   "start": 0.925,
+   "end": 1.062,
+   "paragraph": 0
+  },
+  {
+   "text": "secretly",
+   "whitespace": " ",
+   "start": 1.062,
+   "end": 1.525,
+   "paragraph": 0
+  },
+  {
+   "text": "listening",
+   "whitespace": " ",
+   "start": 1.525,
+   "end": 1.925,
+   "paragraph": 0
+  },
+  {
+   "text": "to",
+   "whitespace": " ",
+   "start": 1.925,
+   "end": 2.013,
+   "paragraph": 0
+  },
+  {
+   "text": "the",
+   "whitespace": " ",
+   "start": 2.013,
+   "end": 2.1,
+   "paragraph": 0
+  },
+  {
+   "text": "world",
+   "whitespace": "",
+   "start": 2.1,
+   "end": 2.65,
+   "paragraph": 0
+  },
+  {
+   "text": ",",
+   "whitespace": " ",
+   "start": 2.65,
+   "end": 2.775,
+   "paragraph": 0
+  },
+  {
+   "text": "just",
+   "whitespace": " ",
+   "start": 2.775,
+   "end": 3.0,
+   "paragraph": 0
+  },
+  {
+   "text": "so",
+   "whitespace": " ",
+   "start": 3.0,
+   "end": 3.163,
+   "paragraph": 0
+  },
+  {
+   "text": "they",
+   "whitespace": " ",
+   "start": 3.163,
+   "end": 3.3,
+   "paragraph": 0
+  },
+  {
+   "text": "can",
+   "whitespace": " ",
+   "start": 3.3,
+   "end": 3.425,
+   "paragraph": 0
+  },
+  {
+   "text": "erase",
+   "whitespace": " ",
+   "start": 3.425,
+   "end": 3.812,
+   "paragraph": 0
+  },
+  {
+   "text": "it",
+   "whitespace": "",
+   "start": 3.812,
+   "end": 4.2,
+   "paragraph": 0
+  },
+  {
+   "text": ".",
+   "whitespace": "",
+   "start": 4.2,
+   "end": 4.325,
+   "paragraph": 0
+  },
+  {
+   "text": "A",
+   "whitespace": " ",
+   "start": 4.83,
+   "end": 4.917,
+   "paragraph": 1
+  },
+  {
+   "text": "tiny",
+   "whitespace": " ",
+   "start": 4.917,
+   "end": 5.305,
+   "paragraph": 1
+  },
+  {
+   "text": "microphone",
+   "whitespace": " ",
+   "start": 5.305,
+   "end": 5.905,
+   "paragraph": 1
+  },
+  {
+   "text": "hears",
+   "whitespace": " ",
+   "start": 5.905,
+   "end": 6.143,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "whitespace": " ",
+   "start": 6.143,
+   "end": 6.255,
+   "paragraph": 1
+  },
+  {
+   "text": "engine's",
+   "whitespace": " ",
+   "start": 6.255,
+   "end": 6.705,
+   "paragraph": 1
+  },
+  {
+   "text": "hum",
+   "whitespace": "",
+   "start": 6.705,
+   "end": 7.355,
+   "paragraph": 1
+  },
+  {
+   "text": ".",
+   "whitespace": " ",
+   "start": 7.355,
+   "end": 7.518,
+   "paragraph": 1
+  },
+  {
+   "text": "A",
+   "whitespace": " ",
+   "start": 7.518,
+   "end": 7.643,
+   "paragraph": 1
+  },
+  {
+   "text": "chip",
+   "whitespace": " ",
+   "start": 7.643,
+   "end": 7.917,
+   "paragraph": 1
+  },
+  {
+   "text": "flips",
+   "whitespace": " ",
+   "start": 7.917,
+   "end": 8.23,
+   "paragraph": 1
+  },
+  {
+   "text": "that",
+   "whitespace": " ",
+   "start": 8.23,
+   "end": 8.405,
+   "paragraph": 1
+  },
+  {
+   "text": "wave",
+   "whitespace": " ",
+   "start": 8.405,
+   "end": 8.692,
+   "paragraph": 1
+  },
+  {
+   "text": "upside",
+   "whitespace": " ",
+   "start": 8.692,
+   "end": 9.08,
+   "paragraph": 1
+  },
+  {
+   "text": "down",
+   "whitespace": "",
+   "start": 9.08,
+   "end": 9.63,
+   "paragraph": 1
+  },
+  {
+   "text": ",",
+   "whitespace": " ",
+   "start": 9.63,
+   "end": 9.73,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "whitespace": " ",
+   "start": 9.73,
+   "end": 9.842,
+   "paragraph": 1
+  },
+  {
+   "text": "when",
+   "whitespace": " ",
+   "start": 9.842,
+   "end": 9.967,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "whitespace": " ",
+   "start": 9.967,
+   "end": 10.055,
+   "paragraph": 1
+  },
+  {
+   "text": "two",
+   "whitespace": " ",
+   "start": 10.055,
+   "end": 10.255,
+   "paragraph": 1
+  },
+  {
+   "text": "waves",
+   "whitespace": " ",
+   "start": 10.255,
+   "end": 10.63,
+   "paragraph": 1
+  },
+  {
+   "text": "meet",
+   "whitespace": "",
+   "start": 10.63,
+   "end": 11.005,
+   "paragraph": 1
+  },
+  {
+   "text": ",",
+   "whitespace": " ",
+   "start": 11.005,
+   "end": 11.08,
+   "paragraph": 1
+  },
+  {
+   "text": "they",
+   "whitespace": " ",
+   "start": 11.08,
+   "end": 11.23,
+   "paragraph": 1
+  },
+  {
+   "text": "cancel",
+   "whitespace": " ",
+   "start": 11.23,
+   "end": 11.655,
+   "paragraph": 1
+  },
+  {
+   "text": "out",
+   "whitespace": "",
+   "start": 11.655,
+   "end": 12.155,
+   "paragraph": 1
+  },
+  {
+   "text": ".",
+   "whitespace": "",
+   "start": 12.155,
+   "end": 12.305,
+   "paragraph": 1
+  }
+ ]
+}
