@@ -210,7 +210,12 @@ Open http://127.0.0.1:4310. It works on the same files as the agent, so you can 
 <img src="docs/media/board.png" alt="The live production board: twelve stations from Brief to Post, all done for the Strix reel, with the caption and an activity feed" width="100%">
 <sub>The live production board for the showcase reel (<code>/project/&lt;id&gt;/board</code>).</sub>
 
+<img src="docs/media/editor.png" alt="The editor: a project panel, the live preview with transport controls, an inspector, a timeline with a keyframe filmstrip, a scenes list and a dock with an ask-your-agent box" width="100%">
+<sub>The editor on the Build step (<code>/project/&lt;id&gt;?step=build</code>), light theme; there is a dark one too.</sub>
+
 - **Steps:** Idea → Script → Voice → Build → Final, with approvals that go stale when something changes.
+- **Editor:** preview, timeline with a keyframe filmstrip, scenes list, inspector, undo/redo and keyboard transport
+  in one window; an "ask your agent" box queues a change request for Claude Code or Codex.
 - **Live preview** in the browser (no render needed), keyframes per scene, a word-snapped timeline.
 - **Inspector:** scene text, colours, overlays, camera and presenter keys, captions and audio.
 - **Requests:** queue changes for the agent; the workspace never calls a model or a paid API itself.

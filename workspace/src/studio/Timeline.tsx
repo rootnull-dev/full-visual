@@ -41,6 +41,11 @@ type Props = {
   locked: (sceneId: string) => boolean;
   edit: (fn: (d: RawStoryboard) => void) => void;
   editWords: (fn: (w: Word[]) => void) => void;
+  /** keyframe image for a scene: the scenes track becomes a taller filmstrip */
+  sceneThumb?: (sceneId: string) => string | undefined;
+  /** extra controls at the start / end of the toolbar (the editor adds undo/redo and collapse) */
+  toolsLeft?: React.ReactNode;
+  toolsRight?: React.ReactNode;
 };
 
 const LABEL_W = 112;
@@ -55,7 +60,8 @@ const TRACKS = [
 
 type Drag = { key: string; t: number; startX: number; t0: number; moved: boolean; commit: (t: number) => void; min: number; max: number };
 
-export const Timeline: React.FC<Props> = ({ draft, resolved, words, peaks, frame, playing, onSeek, sel, onSel, locked, edit, editWords }) => {
+export const Timeline: React.FC<Props> = ({ draft, resolved, words, peaks, frame, playing, onSeek, sel, onSel, locked, edit, editWords, sceneThumb, toolsLeft, toolsRight }) => {
+  const trackH = (t: (typeof TRACKS)[number]) => (t.id === "scenes" && sceneThumb ? 60 : t.h);
   const fps = resolved.fps;
   const dur = resolved.durationInFrames / fps;
   const [zoom, setZoom] = useState(48); // px per second
@@ -75,6 +81,16 @@ export const Timeline: React.FC<Props> = ({ draft, resolved, words, peaks, frame
     const x = (frame / fps) * zoom;
     if (x < el.scrollLeft || x > el.scrollLeft + el.clientWidth - LABEL_W - 40) el.scrollLeft = Math.max(0, x - 80);
   }, [frame, playing, fps, zoom]);
+  // …and bring it back into view when another scene is picked (scenes list, ↑/↓), without fighting a manual scroll
+  const selScene = sel && "scene" in sel ? sel.scene : null;
+  useEffect(() => {
+    const el = scroller.current;
+    const sc = resolved.scenes.find((x) => x.id === selScene);
+    if (!el || playing || !sc) return;
+    const x0 = (sc.startFrame / fps) * zoom;
+    const x1 = (Math.min(sc.endFrame, sc.startFrame + fps * 2) / fps) * zoom;
+    if (x0 < el.scrollLeft || x1 > el.scrollLeft + el.clientWidth - LABEL_W - 40) el.scrollLeft = Math.max(0, x0 - 80);
+  }, [selScene]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     if (!drag) return;
@@ -144,6 +160,7 @@ export const Timeline: React.FC<Props> = ({ draft, resolved, words, peaks, frame
     <div className="timeline">
       <div className="tl-tools">
         <b>Timeline</b>
+        {toolsLeft}
         <span className="muted small">
           {(frame / fps).toFixed(2)} s · frame {frame}
         </span>
@@ -154,12 +171,13 @@ export const Timeline: React.FC<Props> = ({ draft, resolved, words, peaks, frame
         <span className="small muted">zoom</span>
         <input type="range" min={14} max={260} value={zoom} onChange={(e) => setZoom(Number(e.target.value))} />
         {drag?.moved ? <span className="drag-tip mono small">→ {refLabel(toRef(drag.t), words)}</span> : null}
+        {toolsRight}
       </div>
       <div className="tl-body">
         <div className="tl-labels" style={{ width: LABEL_W }}>
           <div className="tl-ruler-label" />
           {TRACKS.map((t) => (
-            <div key={t.id} className="tl-label" style={{ height: t.h }}>
+            <div key={t.id} className="tl-label" style={{ height: trackH(t) }}>
               {t.label}
             </div>
           ))}
@@ -175,8 +193,9 @@ export const Timeline: React.FC<Props> = ({ draft, resolved, words, peaks, frame
             </div>
 
             {/* scenes */}
-            <div className="tl-track" style={{ height: TRACKS[0].h }}>
+            <div className={`tl-track ${sceneThumb ? "film" : ""}`} style={{ height: trackH(TRACKS[0]) }}>
               {resolved.scenes.map((s, i) => {
+                const thumb = sceneThumb?.(s.id);
                 const st = tOf(`scene-${s.id}`, s.startFrame / fps);
                 const nextStart = i + 1 < resolved.scenes.length ? tOf(`scene-${resolved.scenes[i + 1].id}`, resolved.scenes[i + 1].startFrame / fps) : dur;
                 const lk = locked(s.id);
@@ -207,8 +226,9 @@ export const Timeline: React.FC<Props> = ({ draft, resolved, words, peaks, frame
                         }
                       />
                     ) : null}
+                    {thumb ? <span className="tl-film" style={{ backgroundImage: `url("${thumb}")` }} /> : null}
                     <span className="tl-scene-n">{i + 1}</span> {lk ? <Lock size={11} /> : null}
-                    {s.id}
+                    <span className="tl-scene-id">{s.id}</span>
                   </div>
                 );
               })}

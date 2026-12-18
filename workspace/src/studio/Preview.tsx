@@ -16,6 +16,10 @@ type Props = {
   locked: boolean;
   edit: (fn: (d: RawStoryboard) => void) => void;
   stale: boolean;
+  /** editor layout: no header, legend or built-in player controls (the editor draws its own transport) */
+  bare?: boolean;
+  /** show the layout guides; when set, the parent owns the toggle */
+  guides?: boolean;
 };
 
 const ProductionAny = Production as unknown as React.FC<Record<string, unknown>>;
@@ -24,8 +28,9 @@ const ProductionAny = Production as unknown as React.FC<Record<string, unknown>>
  * Live preview: the real Production composition running in @remotion/player with the storyboard resolved in the
  * browser — no MP4 render. Guides show the caption baseline, protected regions and overlay boxes (drag to position).
  */
-export const Preview: React.FC<Props> = ({ resolved, draft, playerRef, onFrame, onPlaying, sceneId, selOverlay, onSelOverlay, locked, edit, stale }) => {
-  const [guides, setGuides] = useState(true);
+export const Preview: React.FC<Props> = ({ resolved, draft, playerRef, onFrame, onPlaying, sceneId, selOverlay, onSelOverlay, locked, edit, stale, bare, guides: guidesProp }) => {
+  const [guidesOwn, setGuides] = useState(true);
+  const guides = guidesProp ?? guidesOwn;
   const wrap = useRef<HTMLDivElement>(null);
   const [box, setBox] = useState({ w: 360, h: 640 });
   const inputProps = useMemo(() => ({ project: resolved, debug: false }), [resolved]);
@@ -96,8 +101,8 @@ export const Preview: React.FC<Props> = ({ resolved, draft, playerRef, onFrame, 
   }, [drag?.i]); // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
-    <div className="preview">
-      <div className="pv-tools">
+    <div className={`preview ${bare ? "bare" : ""}`}>
+      {bare ? null : <div className="pv-tools">
         <b>Live preview</b>
         <span className="muted small">
           {W}×{H} · {resolved.fps} fps · {(resolved.durationInFrames / resolved.fps).toFixed(2)} s
@@ -107,7 +112,7 @@ export const Preview: React.FC<Props> = ({ resolved, draft, playerRef, onFrame, 
         <label className="check small">
           <input type="checkbox" checked={guides} onChange={(e) => setGuides(e.target.checked)} /> guides
         </label>
-      </div>
+      </div>}
       <div className="pv-stage" ref={wrap}>
         <div className="pv-frame" style={{ width: box.w, height: box.h }}>
           <Player
@@ -119,10 +124,10 @@ export const Preview: React.FC<Props> = ({ resolved, draft, playerRef, onFrame, 
             compositionWidth={W}
             compositionHeight={H}
             style={{ width: box.w, height: box.h }}
-            controls
-            clickToPlay={false}
+            controls={!bare}
+            clickToPlay={!!bare}
             doubleClickToFullscreen
-            spaceKeyToPlayOrPause
+            spaceKeyToPlayOrPause={!bare}
             showVolumeControls
             allowFullscreen
             numberOfSharedAudioTags={6}
@@ -177,7 +182,7 @@ export const Preview: React.FC<Props> = ({ resolved, draft, playerRef, onFrame, 
           ) : null}
         </div>
       </div>
-      {guides ? <div className="pv-legend small muted">grey = platform UI zones · red = protected regions · yellow = caption baseline · blue = overlays (drag to move)</div> : null}
+      {guides && !bare ? <div className="pv-legend small muted">grey = platform UI zones · red = protected regions · yellow = caption baseline · blue = overlays (drag to move)</div> : null}
     </div>
   );
 };

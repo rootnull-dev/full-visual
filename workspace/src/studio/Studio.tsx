@@ -188,7 +188,7 @@ export const Studio: React.FC<{ ctx: Ctx; resolved: ResolvedProject | null; issu
   );
 };
 
-const ProjectSettings: React.FC<{ ctx: Ctx }> = ({ ctx }) => {
+export const ProjectSettings: React.FC<{ ctx: Ctx }> = ({ ctx }) => {
   const meta = useMeta();
   const d = ctx.draft;
   return (

@@ -81,6 +81,12 @@ project files the CLI and the agent use — every change is written to `projects
 render uses it.
 
 - **Pipeline stepper** Idea → Research → Script → Voice → Storyboard → Build → Review → Final, derived from the files.
+- **Editor** (the Build step): one full-window layout — a Project panel (checks, approvals, assets, keyframes,
+  export), the preview with frame-by-frame transport, tabs for Overview / Inspector / Transcript / Requests, a
+  resizable timeline with a keyframe filmstrip, a Scenes list with thumbnails, and a bottom dock with tool shortcuts
+  and an "ask your agent" box that queues a request (it never calls a model). Undo/redo (⌘Z / ⇧⌘Z), Space to play,
+  ←/→ one frame (Shift = 1 s), ↑/↓ previous/next scene, G guides, M mute. Light and dark themes; the dock's history
+  button switches back to the classic studio layout.
 - **Live status**: what the agent or a job is doing (`fv status`), scene, progress; job queue with cancel.
 - **Storyboard**: three keyframes per scene (beginning/middle/end) rendered by the real renderer; only scenes whose
   content changed are re-rendered (hash cache). Click a keyframe to jump the preview there.

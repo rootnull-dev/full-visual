@@ -5,6 +5,7 @@ import { clone, resolveDraft, type Detail, type RawStoryboard, type Word } from 
 import { ApprovalBadge, Badge, Empty, Link, Progress, sentence } from "./ui";
 import { Studio } from "./studio/Studio";
 import { FLOW, FinalView, flowOf, IdeaView, ScriptView, VoiceView, type FlowId } from "./flow/FlowViews";
+import { Editor } from "./editor/Editor";
 
 export type Ctx = {
   id: string;
@@ -31,6 +32,22 @@ export const ProjectView: React.FC<{ id: string; jobs: Job[]; onChanged: () => v
   const [tab, setTab] = useState<FlowId | null>(() => (new URLSearchParams(location.search).get("step") as FlowId | null) ?? null);
   const [save, setSave] = useState<{ state: "idle" | "saving" | "saved" | "error"; msg?: string; at?: number }>({ state: "idle" });
   const [toast, setToast] = useState<{ msg: string; kind: "ok" | "err" } | null>(null);
+  // the Build step opens the full-window editor; "classic" keeps the earlier studio layout
+  const [classic, setClassic] = useState(() => {
+    try {
+      return localStorage.getItem("fv-ed-classic") === "1";
+    } catch {
+      return false;
+    }
+  });
+  const chooseClassic = (v: boolean) => {
+    setClassic(v);
+    try {
+      localStorage.setItem("fv-ed-classic", v ? "1" : "0");
+    } catch {
+      /* not persisted */
+    }
+  };
   const dirtySb = useRef(false);
   const dirtyWords = useRef(false);
   const sbTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -198,6 +215,15 @@ export const ProjectView: React.FC<{ id: string; jobs: Job[]; onChanged: () => v
   const allDone = groups.every((g) => g.done);
   const curGroup = groups.find((g) => g.current);
 
+  if (tab === "build" && !classic) {
+    return (
+      <>
+        <Editor ctx={ctx} resolved={resolved.resolved} issues={resolved.issues} shell={{ groups, setTab, status, save, onClassic: () => chooseClassic(true) }} />
+        {toast ? <div className={`toast ed-toast ${toast.kind}`}>{toast.msg}</div> : null}
+      </>
+    );
+  }
+
   return (
     <div className="project">
       <header className="proj-head">
@@ -282,7 +308,14 @@ export const ProjectView: React.FC<{ id: string; jobs: Job[]; onChanged: () => v
         {tab === "idea" ? <IdeaView ctx={ctx} /> : null}
         {tab === "script" ? <ScriptView ctx={ctx} /> : null}
         {tab === "voice" ? <VoiceView ctx={ctx} /> : null}
-        {tab === "build" ? <Studio ctx={ctx} resolved={resolved.resolved} issues={resolved.issues} simple /> : null}
+        {tab === "build" ? (
+          <>
+            <div className="classic-note small">
+              Classic studio layout. <button className="link small" onClick={() => chooseClassic(false)}>Open the new editor</button>
+            </div>
+            <Studio ctx={ctx} resolved={resolved.resolved} issues={resolved.issues} simple />
+          </>
+        ) : null}
         {tab === "final" ? <FinalView ctx={ctx} /> : null}
       </div>
 

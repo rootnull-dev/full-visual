@@ -2,6 +2,13 @@
 
 Notable changes to Full Visual Studio. Dates are YYYY-MM-DD.
 
+## Unreleased
+
+- Workspace: a rebuilt editor on the Build step. Project panel, preview with frame-by-frame transport, Overview /
+  Inspector / Transcript / Requests tabs, a resizable timeline with a keyframe filmstrip, a scenes list with
+  thumbnails, undo/redo, keyboard shortcuts, an "ask your agent" box that queues a request, light and dark themes.
+  The previous layout stays available from the dock ("classic studio layout").
+
 ## 0.1.0 — 2026-12-18
 
 First public release.
