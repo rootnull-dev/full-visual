@@ -40,10 +40,10 @@ export function findDriveRoots(home = os.homedir(), platform: NodeJS.Platform = 
   return out;
 }
 
-export function deliveryRoot(override?: string, home = os.homedir()): { root: string; via: string } | null {
+export function deliveryRoot(override?: string, home = os.homedir(), platform: NodeJS.Platform = process.platform): { root: string; via: string } | null {
   const dir = override ?? process.env.FV_DELIVER_DIR;
   if (dir) return { root: path.resolve(dir.replace(/^~(?=$|\/)/, home)), via: override ? "--dir" : "FV_DELIVER_DIR" };
-  const drive = findDriveRoots(home)[0];
+  const drive = findDriveRoots(home, platform)[0];
   return drive ? { root: drive, via: "Google Drive for desktop" } : null;
 }
 

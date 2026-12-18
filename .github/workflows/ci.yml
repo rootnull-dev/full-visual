@@ -29,6 +29,15 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - name: FFmpeg (the mixer, probe and validate tests use it)
+        shell: bash
+        run: |
+          case "$RUNNER_OS" in
+            Linux) sudo apt-get update && sudo apt-get install -y ffmpeg ;;
+            macOS) brew install ffmpeg ;;
+            Windows) choco install ffmpeg -y --no-progress ;;
+          esac
+          ffmpeg -version | head -1
       - run: npm ci --no-audit --no-fund
       - run: npm run typecheck
       - run: npm test

@@ -90,7 +90,8 @@ const norm = "aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo";
 
 export function probeDuration(f: string): number {
   const r = spawnSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], { encoding: "utf8" });
-  return parseFloat(r.stdout.trim());
+  if (r.error || r.status !== 0) throw new Error(`ffprobe failed on ${f}: ${r.error?.message ?? r.stderr?.toString().trim()} (is FFmpeg installed?)`);
+  return parseFloat(String(r.stdout).trim());
 }
 
 /** exact seconds of an sfx time ref (word refs keep sub-frame precision) */

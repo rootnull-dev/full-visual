@@ -82,6 +82,20 @@ export const Editor: React.FC<{ ctx: Ctx; resolved: ResolvedProject | null; issu
   const [theme, setTheme] = useState<"light" | "dark">(() => (stored<string>("fv-ed-theme", "light") === "dark" ? "dark" : "light"));
   const [left, setLeft] = useState(() => stored<boolean>("fv-ed-left", true));
   const [right, setRight] = useState(() => stored<boolean>("fv-ed-right", true));
+  // narrow windows: the side panels become drawers over the preview, one at a time, closed by default
+  const NARROW = "(max-width: 1099px)";
+  const [narrow, setNarrow] = useState(() => window.matchMedia(NARROW).matches);
+  useEffect(() => {
+    const m = window.matchMedia(NARROW);
+    const f = () => setNarrow(m.matches);
+    m.addEventListener("change", f);
+    return () => m.removeEventListener("change", f);
+  }, []);
+  const [drawer, setDrawer] = useState<"left" | "right" | null>(null);
+  const showLeft = narrow ? drawer === "left" : left;
+  const showRight = narrow ? drawer === "right" : right;
+  const toggleSide = (side: "left" | "right") => (narrow ? setDrawer((d) => (d === side ? null : side)) : side === "left" ? setLeft((v) => !v) : setRight((v) => !v));
+  const closeSide = (side: "left" | "right") => (narrow ? setDrawer(null) : side === "left" ? setLeft(false) : setRight(false));
   const [tlOpen, setTlOpen] = useState(() => stored<boolean>("fv-ed-tl", true));
   const [tlH, setTlH] = useState(() => stored<number>("fv-ed-tlh", 250));
   const [settings, setSettings] = useState(false);
@@ -347,16 +361,16 @@ export const Editor: React.FC<{ ctx: Ctx; resolved: ResolvedProject | null; issu
   const h = hist.current;
 
   return (
-    <div className={`ed ${left ? "" : "no-left"} ${right ? "" : "no-right"}`} data-theme={theme}>
+    <div className={`ed ${showLeft ? "" : "no-left"} ${showRight ? "" : "no-right"} ${narrow ? "narrow" : ""}`} data-theme={theme}>
       <TopNav id={ctx.id} shell={shell} />
 
       <div className="ed-main">
         {/* ------------------------------------------------ left: project */}
-        {left ? (
+        {showLeft ? (
           <aside className="ed-card ed-side">
             <div className="ed-side-head">
               <b>Project</b>
-              <button className="ed-icon" onClick={() => setLeft(false)} title="Hide the project panel" aria-label="Hide the project panel"><X size={16} /></button>
+              <button className="ed-icon" onClick={() => closeSide("left")} title="Hide the project panel" aria-label="Hide the project panel"><X size={16} /></button>
             </div>
             <div className="ed-side-body">
               <div className="ed-proj">
@@ -526,13 +540,13 @@ export const Editor: React.FC<{ ctx: Ctx; resolved: ResolvedProject | null; issu
         </div>
 
         {/* ------------------------------------------------ right: scenes */}
-        {right ? (
+        {showRight ? (
           <aside className="ed-card ed-side ed-scenes">
             <div className="ed-side-head">
               <b>Scenes</b>
               <span className="ed-sub">{r.scenes.length}</span>
               <span className="ed-grow" />
-              <button className="ed-icon" onClick={() => setRight(false)} title="Hide the scenes panel" aria-label="Hide the scenes panel"><X size={16} /></button>
+              <button className="ed-icon" onClick={() => closeSide("right")} title="Hide the scenes panel" aria-label="Hide the scenes panel"><X size={16} /></button>
             </div>
             <div className="ed-side-body">
               {r.scenes.map((s, i) => {
@@ -593,14 +607,14 @@ export const Editor: React.FC<{ ctx: Ctx; resolved: ResolvedProject | null; issu
         </div>
 
         <nav className="ed-tools" aria-label="Editor tools">
-          <DockBtn icon={<PanelLeft size={18} />} label="Project" on={left} onClick={() => setLeft((v) => !v)} />
+          <DockBtn icon={<PanelLeft size={18} />} label="Project" on={showLeft} onClick={() => toggleSide("left")} />
           <DockBtn icon={<Clapperboard size={18} />} label="Scene" on={panel === "inspector" && itab === "scene"} onClick={() => openTool("scene")} />
           <DockBtn icon={<Sparkles size={18} />} label="Motion" on={panel === "inspector" && itab === "motion"} onClick={() => openTool("motion")} />
           <DockBtn icon={<Type size={18} />} label="Captions" on={panel === "inspector" && itab === "captions"} onClick={() => openTool("captions")} />
           <DockBtn icon={<AudioLines size={18} />} label="Audio" on={panel === "inspector" && itab === "audio"} onClick={() => openTool("audio")} />
           <DockBtn icon={<Layers size={18} />} label="Overlays" on={panel === "inspector" && itab === "overlays"} onClick={() => openTool("overlays")} />
           <DockBtn icon={<PanelBottom size={18} />} label="Timeline" on={tlOpen} onClick={() => setTlOpen((v) => !v)} />
-          <DockBtn icon={<PanelRight size={18} />} label="Scenes" on={right} onClick={() => setRight((v) => !v)} />
+          <DockBtn icon={<PanelRight size={18} />} label="Scenes" on={showRight} onClick={() => toggleSide("right")} />
         </nav>
 
         <form className="ed-ask" onSubmit={(e) => { e.preventDefault(); void sendAsk(); }}>

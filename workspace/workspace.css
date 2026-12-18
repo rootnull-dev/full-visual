@@ -1037,4 +1037,18 @@ a.bd-li:hover, .bd-li:hover { background: var(--hover); }
   .ed .ed-step span { display: none; }
   .ed .ed-step.on span { display: inline; }
 }
+/* narrow windows (< 1100 px): one centre column; side panels slide over it as drawers; compact dock */
+.ed.narrow .ed-main, .ed.narrow.no-left .ed-main, .ed.narrow.no-right .ed-main { grid-template-columns: minmax(0, 1fr); min-width: 0; position: relative; }
+.ed.narrow .ed-side { position: absolute; top: 0; bottom: 0; left: 0; width: min(300px, 86vw); z-index: 30; box-shadow: 0 24px 60px rgba(15, 22, 38, 0.3), 0 0 0 1px var(--ed-card-line); }
+.ed.narrow .ed-side.ed-scenes { left: auto; right: 0; }
+.ed.narrow .ed-dock { min-width: 0; gap: 8px; }
+.ed.narrow .ed-tools { margin-left: 0; }
+.ed.narrow .ed .ed-tool, .ed.narrow .ed-tool { min-width: 40px; }
+.ed.narrow .ed-tool span { display: none; }
+.ed.narrow .ed-switch { display: none; }
+.ed.narrow .ed-tool { min-width: 36px; padding: 4px 6px 3px; }
+.ed.narrow .ed-ask { min-width: 0; }
+.ed.narrow .ed-ask input { min-width: 0; }
+.ed.narrow .ed-dock-r { gap: 4px; }
+.ed.narrow .ed-step span { display: none; }
 @media (prefers-reduced-motion: reduce) { .ed * { transition: none !important; } }

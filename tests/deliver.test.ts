@@ -11,8 +11,9 @@ describe("delivery folder", () => {
     fs.mkdirSync(path.join(cs, "GoogleDrive-a@example.com", "My Drive"), { recursive: true });
     fs.mkdirSync(path.join(cs, "GoogleDrive-a@example.com", "Shared drives"), { recursive: true });
     fs.mkdirSync(path.join(cs, "Dropbox"), { recursive: true });
-    expect(findDriveRoots(home)).toEqual([path.join(cs, "GoogleDrive-a@example.com", "My Drive")]);
-    expect(deliveryRoot(undefined, home)?.via).toBe("Google Drive for desktop");
+    // the macOS mount layout, checked on every OS (Windows looks for drive letters instead)
+    expect(findDriveRoots(home, "darwin")).toEqual([path.join(cs, "GoogleDrive-a@example.com", "My Drive")]);
+    expect(deliveryRoot(undefined, home, "darwin")?.via).toBe("Google Drive for desktop");
   });
 
   it("returns null without Drive, and an explicit folder wins", () => {
