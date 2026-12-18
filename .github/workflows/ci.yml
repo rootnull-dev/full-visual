@@ -1,0 +1,70 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Typecheck + tests (${{ matrix.os }})
+    # the public repository only (forks and private mirrors do not spend minutes)
+    if: github.repository == 'rootnull-dev/full-visual'
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - run: npm test
+
+  render:
+    name: Render smoke test (Linux, software GL)
+    if: github.repository == 'rootnull-dev/full-visual'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: npm ci --no-audit --no-fund
+      - name: Headless browser for Remotion
+        run: npx remotion browser ensure
+      - name: Validate every example storyboard
+        # demo-noise-canceling and keyboard-matrix predate the render-declaration rule, so they are not --strict
+        run: |
+          for p in visual-benchmarks strix-ai-pentest; do npm run -s fv -- validate "$p" --strict; done
+          for p in demo-noise-canceling keyboard-matrix; do npm run -s fv -- validate "$p"; done
+      - name: Stage + render stills (2D, presenter and Three.js scenes)
+        run: |
+          npm run -s fv -- stage visual-benchmarks
+          npm run -s fv -- stills visual-benchmarks --frames 130,480,1020
+          npm run -s fv -- stage demo-noise-canceling
+          npm run -s fv -- stills demo-noise-canceling --frames 30,500
+      - name: Cover image
+        run: npm run -s fv -- cover demo-noise-canceling
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-stills
+          path: |
+            projects/*/review/stills/sheet.jpg
+            projects/*/out/cover/*.png
+          if-no-files-found: error

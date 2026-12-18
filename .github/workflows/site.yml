@@ -1,0 +1,42 @@
+name: Site
+
+# Rebuilds the GitHub Pages site (gh-pages branch) when the page or its media change.
+# Gallery videos already on gh-pages under videos/ are kept.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - "docs/media/**"
+      - "scripts/build-site.sh"
+      - ".github/workflows/site.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    if: github.repository == 'rootnull-dev/full-visual'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: _pages
+      - run: bash scripts/build-site.sh _pages
+      - name: Commit and push
+        working-directory: _pages
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "site unchanged"
+          else
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "site: rebuild from ${GITHUB_SHA::7}"
+            git push
+          fi
