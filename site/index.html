@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Full Visual Studio: narrated vertical videos made in code</title>
+<meta name="description" content="An open-source, local-first studio that lets Claude Code or Codex turn a topic into a finished vertical video: real 3D, word-synced captions, sound design and measured QA. Free by default.">
+<meta property="og:title" content="Full Visual Studio">
+<meta property="og:description" content="Turn a topic into a finished, narrated vertical video. Real 3D, word-synced captions, sound and QA. On your own computer.">
+<meta property="og:image" content="https://rootnull-dev.github.io/full-visual/media/hero.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/icons/cube.svg">
+<style>
+@font-face{font-family:"FV Serif";src:url("fonts/InstrumentSerif-Italic.ttf") format("truetype");font-style:italic;font-display:swap}
+@font-face{font-family:"FV Mono";src:url("fonts/JetBrainsMono-Variable.ttf") format("truetype");font-weight:400 700;font-display:swap}
+:root{--bg:#08080C;--panel:#101016;--panel2:#15151d;--line:#23232e;--ink:#F4F5F7;--muted:#9A9BA3;--dim:#6d6e77;--accent:#56C98B;--accent-deep:#38835A;--warm:#F2B263}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;overflow-x:hidden;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+code,pre,.mono{font-family:"FV Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+nav{position:sticky;top:0;z-index:10;background:rgba(8,8,12,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:28px;height:60px}
+nav .brand{font-weight:700;letter-spacing:-.01em;text-decoration:none;display:flex;align-items:center;gap:10px}
+nav .brand i{width:10px;height:10px;border-radius:3px;background:var(--accent);display:inline-block}
+nav .links{display:flex;gap:22px;margin-left:auto;font-size:15px}
+nav .links a{color:var(--muted);text-decoration:none}
+nav .links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--line);background:var(--panel)}
+.btn:hover{border-color:#3a3a48}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#06120b}
+.btn.primary:hover{background:#6bd69b}
+header.hero{padding:76px 0 56px}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:56px;align-items:center}
+.hero .grid>*,.two>*{min-width:0}
+.kicker{font:600 12px/1 "FV Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(38px,5.4vw,66px);line-height:1.04;letter-spacing:-.03em;margin:18px 0 20px;font-weight:700}
+h1 em,h2 em{font-family:"FV Serif",Georgia,serif;font-style:italic;font-weight:400;color:var(--accent);letter-spacing:-.01em}
+.lead{font-size:19px;color:var(--muted);max-width:36em;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.install{display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13px;max-width:680px}
+.install code{white-space:nowrap;color:#d7d8dd;overflow-x:auto;flex:1;min-width:0;scrollbar-width:none}
+.install code b{color:var(--accent);font-weight:500}
+.install button{margin-left:auto;flex:none;background:none;border:1px solid var(--line);color:var(--muted);border-radius:8px;padding:6px 10px;font:600 12px "FV Mono",monospace;cursor:pointer}
+.install button:hover{color:var(--ink);border-color:#3a3a48}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;color:var(--dim);font-size:14px}
+.facts span b{color:var(--ink);font-weight:600}
+.phone{position:relative;aspect-ratio:9/16;border-radius:26px;overflow:hidden;background:#000;border:1px solid #2b2b37;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 6px #0d0d12}
+.phone video,.phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.hero .phone{width:100%;max-width:320px;margin-left:auto}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,3.4vw,42px);letter-spacing:-.025em;line-height:1.1;margin:14px 0 14px;font-weight:700}
+.sub{color:var(--muted);max-width:44em;margin:0 0 36px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card .phone{cursor:pointer}
+.card .play{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(to top,rgba(0,0,0,.55),transparent 45%);border:0;width:100%;cursor:pointer;color:#fff}
+.card .play span{width:58px;height:58px;border-radius:50%;background:rgba(8,8,12,.72);border:1px solid rgba(255,255,255,.28);display:grid;place-items:center;backdrop-filter:blur(6px)}
+.card .play svg{margin-left:3px}
+.card.playing .play{display:none}
+.card h3{font-size:16px;margin:16px 0 4px;letter-spacing:-.01em}
+.card p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+.card .meta{margin-top:8px;font:500 11.5px/1.5 "FV Mono",monospace;color:var(--dim)}
+.card .meta a{color:var(--accent);text-decoration:none}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:s}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.step:before{counter-increment:s;content:"0" counter(s);font:600 12px "FV Mono",monospace;color:var(--accent)}
+.step h3{margin:10px 0 6px;font-size:17px}
+.step p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+.step.you{border-color:var(--accent-deep);background:linear-gradient(180deg,#11201a,var(--panel))}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.feat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+.feat h3{margin:0 0 6px;font-size:17px}
+.feat p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.55}
+.feat code{font-size:12.5px;color:#cfe9da;background:#14211a;padding:1px 5px;border-radius:5px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;overflow:auto;font-size:13px;line-height:1.7;margin:0;color:#d7d8dd}
+pre .c{color:var(--dim)}pre .g{color:var(--accent)}
+.shot{width:100%;border-radius:14px;border:1px solid var(--line);display:block}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font:600 11.5px "FV Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
+td:first-child{color:var(--ink);font-weight:600;white-space:nowrap}
+td{color:var(--muted)}
+.yes{color:var(--accent)}.no{color:var(--warm)}
+footer{border-top:1px solid var(--line);padding:36px 0 60px;color:var(--dim);font-size:14px}
+footer a{color:var(--muted)}
+@media (max-width:920px){
+  .hero .grid,.two{grid-template-columns:minmax(0,1fr)}
+  header.hero{padding:44px 0 40px}
+  section{padding:52px 0}
+  .hero .phone{margin:0 auto}
+  .gallery{grid-auto-flow:column;grid-auto-columns:68%;grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+  .card{scroll-snap-align:start}
+  .steps{grid-template-columns:1fr 1fr}
+  .features{grid-template-columns:1fr}
+  nav .links a.hide{display:none}
+  .tablewrap{overflow-x:auto}
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#top"><i></i>Full Visual Studio</a>
+  <div class="links">
+    <a class="hide" href="#gallery">Gallery</a>
+    <a class="hide" href="#how">How it works</a>
+    <a class="hide" href="#features">Features</a>
+    <a class="hide" href="#start">Quick start</a>
+    <a href="https://github.com/rootnull-dev/full-visual">GitHub</a>
+  </div>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap"><div class="grid">
+  <div>
+    <div class="kicker">Open source · MIT · runs on your computer</div>
+    <h1>Give your agent a topic. Get a <em>finished</em> video.</h1>
+    <p class="lead">Full Visual Studio lets Claude Code or Codex research, script, voice, animate, mix and check a vertical video for Reels, Shorts and TikTok. Real 3D, captions locked to every spoken word, and a QA report with measurements. Free by default.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/rootnull-dev/full-visual">Get it on GitHub</a>
+      <a class="btn" href="#gallery">Watch what it makes</a>
+    </div>
+    <div class="install"><code id="cmd">git clone https://github.com/rootnull-dev/full-visual.git <b>&amp;&amp;</b> cd full-visual <b>&amp;&amp;</b> bash install.sh</code><button id="copy" type="button">copy</button></div>
+    <div class="facts">
+      <span><b>$0</b> voice, sound and render</span>
+      <span><b>1080×1920</b> H.264 / AAC</span>
+      <span><b>−14 LUFS</b> mastered</span>
+      <span><b>Nothing</b> is posted for you</span>
+    </div>
+  </div>
+  <div class="phone"><video src="videos/strix-ai-pentest.mp4#t=14" poster="posters/strix-ai-pentest.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
+</div></div></header>
+
+<section id="gallery"><div class="wrap">
+  <div class="kicker">Gallery</div>
+  <h2>Every pixel here is <em>code</em>.</h2>
+  <p class="sub">These four videos were rendered from the public repository exactly as it ships, with the built-in presenter and the free local voice. The project files that made each one are in the repo. Press play: the three narrated ones have sound.</p>
+  <div class="gallery">
+    <div class="card" data-id="strix-ai-pentest">
+      <div class="phone"><video preload="none" playsinline poster="posters/strix-ai-pentest.jpg" src="videos/strix-ai-pentest.mp4"></video><button class="play" aria-label="Play the Strix reel"><span><svg width="20" height="22" viewBox="0 0 20 22" fill="currentColor"><path d="M0 0l20 11L0 22z"/></svg></span></button></div>
+      <h3>A GitHub repo, explained</h3>
+      <p>A 49 s reel about an open-source security tool: repo card hook, three numbered features, a comment call to action.</p>
+      <div class="meta">QA 0 fail · −14.2 LUFS · 155/155 words in sync<br><a href="https://github.com/rootnull-dev/full-visual/tree/main/projects/strix-ai-pentest">projects/strix-ai-pentest</a></div>
+    </div>
+    <div class="card" data-id="visual-benchmarks">
+      <div class="phone"><video preload="none" playsinline poster="posters/visual-benchmarks.jpg" src="videos/visual-benchmarks.mp4"></video><button class="play" aria-label="Play the 3D benchmarks"><span><svg width="20" height="22" viewBox="0 0 20 22" fill="currentColor"><path d="M0 0l20 11L0 22z"/></svg></span></button></div>
+      <h3>Six 3D benchmark scenes</h3>
+      <p>Exploded phone, a transistor in section, a lens reveal, a network path, wave interference and a battery with live data. Silent.</p>
+      <div class="meta">36 s · Three.js, no Blender<br><a href="https://github.com/rootnull-dev/full-visual/tree/main/projects/visual-benchmarks">projects/visual-benchmarks</a></div>
+    </div>
+    <div class="card" data-id="demo-noise-canceling">
+      <div class="phone"><video preload="none" playsinline poster="posters/demo-noise-canceling.jpg" src="videos/demo-noise-canceling.mp4"></video><button class="play" aria-label="Play the noise canceling explainer"><span><svg width="20" height="22" viewBox="0 0 20 22" fill="currentColor"><path d="M0 0l20 11L0 22z"/></svg></span></button></div>
+      <h3>How noise canceling works</h3>
+      <p>A 39 s explainer with a cutaway earcup, a waveform that cancels on the word, and the presenter reacting to the script.</p>
+      <div class="meta">QA 0 fail · −14.2 LUFS · 113/113 words in sync<br><a href="https://github.com/rootnull-dev/full-visual/tree/main/projects/demo-noise-canceling">projects/demo-noise-canceling</a></div>
+    </div>
+    <div class="card" data-id="keyboard-matrix">
+      <div class="phone"><video preload="none" playsinline poster="posters/keyboard-matrix.jpg" src="videos/keyboard-matrix.mp4"></video><button class="play" aria-label="Play the keyboard matrix explainer"><span><svg width="20" height="22" viewBox="0 0 20 22" fill="currentColor"><path d="M0 0l20 11L0 22z"/></svg></span></button></div>
+      <h3>How a keyboard finds your key</h3>
+      <p>A 53 s explainer: a row and column matrix scanned live, with a terminal that prints what the chip sees.</p>
+      <div class="meta">QA 0 fail · −14.1 LUFS · 167/169 words in sync<br><a href="https://github.com/rootnull-dev/full-visual/tree/main/projects/keyboard-matrix">projects/keyboard-matrix</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="kicker">How it works</div>
+  <h2>Five steps. You approve <em>one</em>.</h2>
+  <p class="sub">The agent does the work and writes every step to plain files in <code>projects/&lt;id&gt;/</code>, so a run can stop and resume, and Claude Code and Codex can pick up each other's work.</p>
+  <div class="steps">
+    <div class="step"><h3>Idea</h3><p>Intake questions, free web research with every claim sourced, viral references, scored hooks.</p></div>
+    <div class="step you"><h3>Script</h3><p>Hook, stake, body, payoff, loop. You read it and approve it. This is the only required stop.</p></div>
+    <div class="step"><h3>Voice</h3><p>You decide how names are said. Then a local voice (or your recording) and word-level alignment.</p></div>
+    <div class="step"><h3>Build</h3><p>A storyboard pinned to words, React and Three.js scenes, captions, a sound plan, stills the agent inspects.</p></div>
+    <div class="step"><h3>Final</h3><p>Render, mix and master, measured QA, a cover, the caption and an SRT file.</p></div>
+  </div>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <div class="kicker">Features</div>
+  <h2>Built for videos that <em>explain</em> things.</h2>
+  <p class="sub">Not stock footage with captions on top. Each scene shows the mechanism, and each motion lands on the word that names it.</p>
+  <div class="features">
+    <div class="feat"><h3>Word-pinned timing</h3><p>Events, camera moves, captions and sounds point at word ids like <code>"w12.end+0.1"</code> from real alignment. Re-record the voice and the whole video re-times.</p></div>
+    <div class="feat"><h3>Real 3D in code</h3><p>A Three.js kit with physical materials, image lighting, contact shadows, exploded views, cutaways, particles and labels that track 3D points.</p></div>
+    <div class="feat"><h3>Sourced research</h3><p>Every fact in the script and on screen traces to <code>sources.json</code>. <code>fv viral</code> finds short videos that already worked on your topic.</p></div>
+    <div class="feat"><h3>Captions that read</h3><p>Phrase-by-phrase captions with keyword highlights and a contrast check on light and dark scenes. Exported as SRT.</p></div>
+    <div class="feat"><h3>Sound design engine</h3><p>Effects on visual beats, a licence-checked sound library, voice ducking and a −14 LUFS master. Remix the sound without re-rendering.</p></div>
+    <div class="feat"><h3>Measured QA</h3><p>Loudness, true peak, clipping, voice and caption sync, contrast and frame checks, in a report with contact sheets.</p></div>
+    <div class="feat"><h3>A visual workspace</h3><p>A local web app to approve the script, edit scene text and colours, retime events on a word-snapped timeline and watch a live board.</p></div>
+    <div class="feat"><h3>Covers and delivery</h3><p><code>fv cover</code> renders a cover from a real frame with a headline, and checks the grid crop. <code>fv deliver</code> copies the files to a folder or Google Drive.</p></div>
+    <div class="feat"><h3>Your brand</h3><p>Colours, caption style, watermark handle, voice and presenter live in one JSON file. A code-drawn presenter is included.</p></div>
+  </div>
+</div></section>
+
+<section id="workspace"><div class="wrap"><div class="two">
+  <div>
+    <div class="kicker">Workspace</div>
+    <h2>Watch it being <em>made</em>.</h2>
+    <p class="sub" style="margin-bottom:18px">The workspace reads and writes the same files as the agent. Follow the production board, approve the script, queue change requests, or edit a scene yourself. It never calls a model or a paid API.</p>
+    <pre><span class="c"># start it, then open http://127.0.0.1:4310</span>
+npm run workspace</pre>
+  </div>
+  <img class="shot" src="media/board.png" alt="The production board: twelve stations from Brief to Post, all done, with the caption and an activity feed" loading="lazy">
+</div></div></section>
+
+<section id="start"><div class="wrap"><div class="two">
+  <div>
+    <div class="kicker">Quick start</div>
+    <h2>Clone, install, <em>render</em>.</h2>
+    <p class="sub" style="margin-bottom:18px">You need Node 20+, FFmpeg and uv. The installer sets up everything else in the project folder and runs a health check. Then open the folder in Claude Code or Codex and ask for a video.</p>
+    <a class="btn" href="https://github.com/rootnull-dev/full-visual/blob/main/GETTING-STARTED.md">Read the full guide</a>
+  </div>
+  <pre><span class="c"># 1. get it</span>
+git clone https://github.com/rootnull-dev/full-visual.git
+cd full-visual &amp;&amp; bash install.sh
+
+<span class="c"># 2. see a render with no agent at all</span>
+npm run demo
+
+<span class="c"># 3. make your own: open the folder in your agent and say</span>
+<span class="g">Make a reel about how passkeys work</span>
+
+<span class="c"># you get</span>
+projects/&lt;id&gt;/out/&lt;id&gt;-final.mp4
+projects/&lt;id&gt;/out/cover/&lt;id&gt;-cover.png
+projects/&lt;id&gt;/out/&lt;id&gt;.srt
+projects/&lt;id&gt;/post.md
+projects/&lt;id&gt;/review/qa-report.md</pre>
+</div></div></section>
+
+<section id="honest"><div class="wrap">
+  <div class="kicker">Straight answers</div>
+  <h2>What it does, and what it <em>does not</em>.</h2>
+  <p class="sub">Tools in this field promise a lot. Here is the plain list.</p>
+  <div class="tablewrap"><table>
+    <tr><th>Question</th><th>Answer</th></tr>
+    <tr><td>Cost</td><td><span class="yes">Free by default.</span> Voice (Kokoro), alignment (faster-whisper), sound, render and QA run locally. Paid voices are optional and need a key plus an explicit <code>--allow-paid</code> flag per call. Your agent has its own plan.</td></tr>
+    <tr><td>Languages</td><td><span class="yes">English, Spanish, French, Italian, Portuguese and Hindi</span> voices were tested for voice and word alignment. <span class="no">Japanese and Chinese are not supported yet</span> (word captions need spaces between words).</td></tr>
+    <tr><td>Formats</td><td><span class="yes">Vertical 1080×1920.</span> <span class="no">16:9 and 1:1 layouts are not built yet.</span></td></tr>
+    <tr><td>Speed</td><td>The four videos above each rendered in 45 to 77 seconds on an Apple M5 Mac. The agent's research, script and scene code take longer than the render.</td></tr>
+    <tr><td>Posting</td><td><span class="no">It never posts.</span> You get files and decide what to do with them.</td></tr>
+    <tr><td>Quality</td><td>The agent writes the scenes, so results depend on the model you use. The QA report measures sound and sync; your eyes still judge the picture.</td></tr>
+    <tr><td>Licence</td><td>MIT. It renders with Remotion, which is free for individuals and companies of up to 3 people; larger companies need a Remotion licence.</td></tr>
+  </table></div>
+</div></section>
+
+<footer><div class="wrap">
+  Full Visual Studio · MIT · <a href="https://github.com/rootnull-dev/full-visual">GitHub</a> · <a href="https://github.com/rootnull-dev/full-visual/blob/main/docs/HANDBOOK.md">Handbook</a> · <a href="https://github.com/rootnull-dev/full-visual/releases">Releases</a> · <a href="https://github.com/rootnull-dev/full-visual/blob/main/THIRD_PARTY.md">Third-party licences</a><br>
+  Built on Remotion, Three.js, Kokoro-82M and faster-whisper. Brand marks shown in videos belong to their owners.
+</div></footer>
+
+<script>
+document.getElementById("copy").addEventListener("click",function(){
+  var b=this;navigator.clipboard.writeText(document.getElementById("cmd").textContent).then(function(){b.textContent="copied";setTimeout(function(){b.textContent="copy"},1400)});
+});
+var cards=[].slice.call(document.querySelectorAll(".card"));
+cards.forEach(function(card){
+  var v=card.querySelector("video"),btn=card.querySelector(".play");
+  btn.addEventListener("click",function(){
+    cards.forEach(function(o){if(o!==card){var ov=o.querySelector("video");ov.pause();ov.controls=false;o.classList.remove("playing")}});
+    card.classList.add("playing");v.controls=true;v.play();
+  });
+  v.addEventListener("ended",function(){card.classList.remove("playing");v.controls=false;v.load()});
+});
+</script>
+</body>
+</html>

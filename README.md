@@ -8,7 +8,8 @@
 <h3>Turn a topic into a finished, narrated vertical video. Real 3D, word-synced captions, sound and QA. On your own computer.</h3>
 
 <p>
-  <img src="https://img.shields.io/badge/tested%20on-macOS-56C98B?style=flat-square&logo=apple&logoColor=white" alt="Tested on macOS">
+  <a href="https://github.com/rootnull-dev/full-visual/releases"><img src="https://img.shields.io/github/v/release/rootnull-dev/full-visual?style=flat-square&color=56C98B" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/made%20on-macOS-56C98B?style=flat-square&logo=apple&logoColor=white" alt="Made on macOS">
   <img src="https://img.shields.io/badge/node-20%2B-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node 20+">
   <img src="https://img.shields.io/badge/python-3.12-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.12">
   <img src="https://img.shields.io/badge/Remotion-4-0B84F3?style=flat-square" alt="Remotion 4">
@@ -18,13 +19,15 @@
 </p>
 
 <p>
+  <a href="https://rootnull-dev.github.io/full-visual/"><b>Website</b></a> ·
   <a href="#quick-start"><b>Quick start</b></a> ·
-  <a href="#showcase"><b>Showcase</b></a> ·
+  <a href="#gallery"><b>Gallery</b></a> ·
   <a href="#features"><b>Features</b></a> ·
   <a href="#how-it-works"><b>How it works</b></a> ·
   <a href="#the-workspace"><b>Workspace</b></a> ·
   <a href="#commands"><b>Commands</b></a> ·
   <a href="#safety-and-honesty"><b>Safety</b></a> ·
+  <a href="#roadmap"><b>Roadmap</b></a> ·
   <a href="#faq"><b>FAQ</b></a> ·
   <a href="docs/HANDBOOK.md"><b>Handbook</b></a>
 </p>
@@ -112,31 +115,34 @@ free**. Paid voices are optional, and never used without an explicit `--allow-pa
   </tr>
 </table>
 
-## Showcase
+## Gallery
+
+Rendered from this repository exactly as it ships: the built-in presenter, the free local voice, no extra assets.
+**[Watch them with sound on the website →](https://rootnull-dev.github.io/full-visual/#gallery)**
 
 <table>
   <tr>
-    <td width="300" valign="top"><img src="docs/media/strix-preview.gif" width="270" alt="The first seconds of the Strix reel: a GitHub repo card, star count and an app under attack"></td>
-    <td valign="top">
-      <b>“This free GitHub repo lets Claude Code hack your app before hackers do”</b><br><br>
-      A 49 s reel about <a href="https://github.com/usestrix/strix">usestrix/strix</a>, made end to end with FV in the
-      <i>GitHub repo</i> format: repo card and star count hook, the pain, the reveal, three numbered features acted
-      out in UI and 3D, and a comment-keyword call to action. Made for
-      <a href="https://www.instagram.com/zeoerdotcom/">@zeoerdotcom</a>.<br><br>
-      Final QA: 0 fail, 0 warn · −14.1 LUFS · −1.4 dBTP · 155/155 words in sync (p95 20 ms).<br><br>
-      Everything that made it is in <a href="projects/strix-ai-pentest"><code>projects/strix-ai-pentest</code></a>:
-      brief, sources, research ledger, hooks, script, aligned words, storyboard and scene code.
-      More examples: <code>visual-benchmarks</code> (six 3D benchmark scenes), <code>demo-noise-canceling</code>,
-      <code>keyboard-matrix</code>.
-    </td>
+    <td width="25%" valign="top" align="center"><a href="https://rootnull-dev.github.io/full-visual/#gallery"><img src="docs/media/gallery/strix-ai-pentest.gif" width="200" alt="A GitHub repo explained: agents attacking an app"></a><br><b>A GitHub repo, explained</b><br><sub>49 s · <a href="projects/strix-ai-pentest"><code>strix-ai-pentest</code></a></sub></td>
+    <td width="25%" valign="top" align="center"><a href="https://rootnull-dev.github.io/full-visual/#gallery"><img src="docs/media/gallery/visual-benchmarks.gif" width="200" alt="A phone exploding into labelled layers in 3D"></a><br><b>Six 3D benchmark scenes</b><br><sub>36 s · <a href="projects/visual-benchmarks"><code>visual-benchmarks</code></a></sub></td>
+    <td width="25%" valign="top" align="center"><a href="https://rootnull-dev.github.io/full-visual/#gallery"><img src="docs/media/gallery/demo-noise-canceling.gif" width="200" alt="How noise canceling works, with the presenter"></a><br><b>How noise canceling works</b><br><sub>39 s · <a href="projects/demo-noise-canceling"><code>demo-noise-canceling</code></a></sub></td>
+    <td width="25%" valign="top" align="center"><a href="https://rootnull-dev.github.io/full-visual/#gallery"><img src="docs/media/gallery/keyboard-matrix.gif" width="200" alt="A keyboard matrix being scanned"></a><br><b>How a keyboard finds your key</b><br><sub>53 s · <a href="projects/keyboard-matrix"><code>keyboard-matrix</code></a></sub></td>
   </tr>
 </table>
+
+Each project folder holds everything that made the video: brief, sources, hooks, script, aligned words, storyboard
+and scene code. Measured on these renders: QA 0 fail and 0 warn on all four; −14.1 to −14.2 LUFS; narration in sync
+on 155/155, 113/113 and 167/169 words. Each took 45 to 77 seconds to render on an Apple M5.
+
+The Strix reel is a real one: *“This free GitHub repo lets Claude Code hack your app before hackers do”*, about
+[usestrix/strix](https://github.com/usestrix/strix), made end to end with FV in the *GitHub repo* format for
+[@zeoerdotcom](https://www.instagram.com/zeoerdotcom/).
 
 ## Quick start
 
 ### Requirements
 
-- macOS (tested). Linux should work but is untested; on Windows use WSL2 (untested).
+- macOS (Apple Silicon) is where FV is built and used every day. Linux and Windows have code paths but have not
+  been tested yet; on Windows, WSL2 is the safer route. See [Platforms](#platforms).
 - [Node](https://nodejs.org) 20+, [FFmpeg](https://ffmpeg.org) and [uv](https://docs.astral.sh/uv/) (for Python 3.12).
   On macOS: `brew install node ffmpeg uv`.
 - An agent: [Claude Code](https://claude.com/claude-code) or [Codex](https://openai.com/codex). FV's instructions
@@ -145,14 +151,20 @@ free**. Paid voices are optional, and never used without an explicit `--allow-pa
 ### Install
 
 ```bash
-git clone https://github.com/rootnull-dev/full-visual.git
-```
-```bash
-cd full-visual && bash install.sh
+git clone https://github.com/rootnull-dev/full-visual.git && cd full-visual && bash install.sh
 ```
 
 `install.sh` checks your tools, runs `npm install`, puts Kokoro and faster-whisper in a local `.venv`, and runs
 `npm run doctor`. The first voice and alignment also download their model weights once.
+
+### See a render first (no agent needed)
+
+```bash
+npm run demo
+```
+
+This renders the bundled 12-second example to `projects/benchmark-noise-canceling/out/` with voice, captions, sound
+and a QA report, so you know the machine is set up before you involve an agent.
 
 ### Make your first video
 
@@ -166,6 +178,7 @@ for your approval. After that it runs to the end and hands you:
 
 ```text
 projects/<id>/out/<id>-final.mp4     1080×1920, 30 fps, H.264/AAC
+projects/<id>/out/cover/<id>-cover.png   cover image (1080×1920) + grid-crop check
 projects/<id>/out/<id>.srt           captions
 projects/<id>/post.md                caption + hashtags
 projects/<id>/review/qa-report.md    measured QA
@@ -183,7 +196,7 @@ Full walkthrough, rebranding and troubleshooting: **[GETTING-STARTED.md](GETTING
    own recording) and word-level alignment.
 4. **Build.** A storyboard where every scene says what the viewer sees, what changes and why, pinned to words;
    React and Three.js scenes; captions; a sound plan; stills the agent inspects and fixes.
-5. **Final.** Render, mix and master, automated QA, caption and SRT. Optionally copied to Google Drive for posting
+5. **Final.** Render, mix and master, automated QA, a cover image, caption and SRT. Optionally copied to Google Drive for posting
    from your phone.
 
 ## The workspace
@@ -219,6 +232,7 @@ The agent runs these for you. All of them are `npm run -s fv -- <command>`; run 
 | `render <id> --quality final` | render, mix, master and run QA |
 | `audio remix <id> --from storyboard --replace` | redo only the sound, no re-render |
 | `srt <id>` | export captions |
+| `cover <id> --title "…" --highlight word` | cover image from a real frame, with headline, plus a 3:4 grid-crop check |
 | `logo add <name>` | add a real product logo (free CC0/MIT icon sets) |
 | `deliver <id>` | copy video, cover, caption and SRT to Google Drive for desktop |
 
@@ -228,7 +242,10 @@ The agent runs these for you. All of them are `npm run -s fv -- <command>`; run 
   and a `look` (background, line weight, keyword style, drawing style). Or edit it on the workspace Brands page.
 - **Presenter:** `nova` is the built-in, code-drawn presenter. Add your own as a sprite character in
   `public/characters/<id>/`, or turn it off with `"presenter": {"enabled": false}`.
-- **Voices:** any Kokoro voice (`af_heart`, `af_bella`, `am_michael`, `bf_emma`, `bm_george` …), US or UK English.
+- **Voices:** any Kokoro voice (`af_heart`, `af_bella`, `am_michael`, `bf_emma`, `bm_george` …). See
+  [Languages](#languages) for non-English voices.
+- **Renderer:** `FV_GL=angle|swangle|egl|vulkan` picks Chromium's GL backend. The default is `angle` (GPU) on macOS
+  and Windows and `swangle` (software, works without a GPU) on Linux.
 - **Paid voices (optional):** copy `.env.example` to `.env` and add ElevenLabs, OpenAI or Fish Audio keys.
   Calls show a cost estimate and need `--allow-paid`.
 - **Delivery:** `FV_DELIVER_DIR=/any/folder` or Google Drive for desktop (found automatically on macOS; Windows drive letters are checked too, untested);
@@ -245,13 +262,62 @@ The agent runs these for you. All of them are `npm run -s fv -- <command>`; run 
   folders; only written analysis is kept, and nothing from a reference appears in your videos.
 - **Real logos, unaltered,** only to identify a product the narration names.
 
+## Languages
+
+The narration language follows the voice you choose (`fv voice <id> --voice ef_dora`), or `--language <code>` for an
+imported recording. Alignment then uses the multilingual Whisper model and captions keep accents and non-Latin letters.
+
+| Language | Example voice | Status |
+|---|---|---|
+| English (US, UK) | `af_heart`, `bm_george` | used for every example in this repo |
+| Spanish | `ef_dora` | tested: voice, alignment (30/30 words) and rendered captions |
+| Portuguese | `pf_dora` | tested: voice and alignment (29/29 words) |
+| French | `ff_siwis` | tested: voice and alignment (26/26 words, elisions like *l'onde* handled) |
+| Italian | `if_sara` | tested: voice and alignment (23/23 words) |
+| Hindi | `hf_alpha` | tested: voice, alignment (26/26 words) and captions, using a system Devanagari font on macOS |
+| Japanese, Chinese | | not supported yet: word captions need spaces between words |
+
+Tests were one short paragraph per language, not a full production. The pronunciation check (`fv pronounce`) and the
+hook-scoring tools only understand English; in other languages the voice reads words by its own rules.
+
+## Platforms
+
+| | Status |
+|---|---|
+| macOS (Apple Silicon) | built and used daily; every example here was rendered on it |
+| Linux | not tested yet. Software GL is the default there (`FV_GL=swangle`), so no GPU is needed |
+| Windows | not tested yet. Python and `npx` paths are handled in code; WSL2 is the safer route |
+
+Automated checks on all three systems are written and will be switched on next (see the roadmap).
+
 ## Limitations
 
-- Tested on macOS (Apple Silicon). Linux and Windows/WSL2 have not been tested yet.
-- The free voice is Kokoro: English (US/UK) only. Bring your own recording for other languages.
-- Rendering is CPU/GPU heavy: expect a full reel to take minutes, not seconds.
-- Covers are made by hand for now (there is no `fv cover` command yet).
+- Vertical 1080×1920 only. 16:9 and 1:1 layouts are not built yet.
+- Rendering uses the GPU where it can. On a machine without one it falls back to software GL, which is slower.
+- The first voice and alignment download their models once (a few hundred MB).
 - The agent does the creative work, so results depend on the model you use.
+- Linux and Windows have not been tested yet.
+
+## Roadmap
+
+- [ ] 16:9 and 1:1 layouts from the same storyboard
+- [ ] Japanese and Chinese captions
+- [ ] A Docker image for Linux servers
+- [ ] More presenters and brand starter packs
+- [ ] A `fv doctor --fix` that repairs common setup problems
+- [ ] CI on macOS, Linux and Windows, with a render smoke test
+
+Want one of these sooner, or something else? Open an
+[issue](https://github.com/rootnull-dev/full-visual/issues/new/choose). Changes are listed in
+[CHANGELOG.md](CHANGELOG.md).
+
+## Where FV fits
+
+| If you want… | Use |
+|---|---|
+| stock clips with a voice and subtitles, in bulk | a template generator; FV is slower and more deliberate |
+| a video framework to code against by hand | Remotion directly; FV is built on it |
+| an agent that researches, explains a mechanism in real 3D, times everything to the words and measures the result | FV |
 
 ## FAQ
 
@@ -287,7 +353,22 @@ commands by hand. See the [handbook](docs/HANDBOOK.md). The agent skills just do
 <details>
 <summary><b>Why vertical only?</b></summary>
 
-Reels/Shorts/TikTok come first. The compositions are 1080×1920 today; other aspect ratios are not built yet.
+Reels/Shorts/TikTok come first. The compositions are 1080×1920 today; other aspect ratios are on the roadmap.
+</details>
+
+<details>
+<summary><b>Can it make videos in my language?</b></summary>
+
+Spanish, Portuguese, French, Italian and Hindi voices were tested for voice and word alignment; see
+[Languages](#languages). For any other language, record the narration yourself and import it with
+`fv voice <id> --provider import --file take.wav --language <code>`.
+</details>
+
+<details>
+<summary><b>How do I get help or share what I made?</b></summary>
+
+Open an [issue](https://github.com/rootnull-dev/full-visual/issues/new/choose): there are forms for bugs, ideas and
+showcase videos. Contributions are welcome; start with [CONTRIBUTING.md](CONTRIBUTING.md).
 </details>
 
 ## Project layout
@@ -296,6 +377,7 @@ Reels/Shorts/TikTok come first. The compositions are 1080×1920 today; other asp
 scripts/fv.ts          the CLI (scripts/lib: pipeline, audio engine, QA, delivery…)
 src/                   Remotion compositions, captions, presenter, 3D kit (src/three), components
 workspace/             the local web app
+site/                  the website (GitHub Pages; build with scripts/build-site.sh)
 skills/                agent skills (mirrored to .claude/skills and .agents/skills)
 references/            caption style, design rules, learned techniques, hook styles, niche playbooks
 projects/<id>/         one video: brief → research → script → words → storyboard → scenes → out/
@@ -312,7 +394,8 @@ npm test
 ```
 
 Edit skills in `skills/<name>/SKILL.md`, then `bash scripts/sync-skills.sh`. Record what you ran and the real results
-in `PROGRESS.md`.
+in `PROGRESS.md`. Contribution rules are in [CONTRIBUTING.md](CONTRIBUTING.md); to report a vulnerability see
+[SECURITY.md](SECURITY.md).
 
 ## Credits and license
 

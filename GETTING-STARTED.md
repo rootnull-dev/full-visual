@@ -5,7 +5,8 @@ computer. You talk to an AI coding agent (Claude Code or Codex) and it runs the 
 voice → storyboard → animated scenes → render → QA → caption. Everything runs locally and is free; paid voices are
 optional and never used unless you pass `--allow-paid`.
 
-Tested on macOS (Apple Silicon). Linux should work but is untested; on Windows use WSL2 (untested).
+Built and used daily on macOS (Apple Silicon). Linux and Windows have not been tested yet; on Windows, WSL2 is the
+safer route.
 
 ---
 
@@ -133,6 +134,7 @@ All commands are `npm run -s fv -- <command>`; run it with no command for the fu
 | `render <id> --quality final` | render the MP4 (sound mix + QA run automatically) |
 | `audio remix <id> --from storyboard --replace` | redo only the sound, no re-render |
 | `srt <id>` | export captions |
+| `cover <id> --title "…" --highlight word` | make the cover image from a real frame (plus a grid-crop check) |
 | `deliver <id>` | copy the video, cover, caption and SRT to Google Drive |
 | `logo add <name>` | add a real app/company logo (free CC0/MIT icon sets) |
 | `viral search "<topic>"` | find short videos that already went viral on a topic |

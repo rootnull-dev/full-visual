@@ -17,7 +17,7 @@ export type Quality = "draft" | "final";
 function renderWithProgress(args: string[], onProgress: (done: number, total: number) => void): Promise<void> {
   return new Promise((resolve, reject) => {
     console.log(c.dim(`$ npx ${args.join(" ")}`));
-    const child = spawn("npx", args, { cwd: ROOT, stdio: ["ignore", "pipe", "pipe"] });
+    const child = spawn("npx", args, { cwd: ROOT, stdio: ["ignore", "pipe", "pipe"], shell: process.platform === "win32" });
     let tail = "";
     let last = -1;
     const onData = (buf: Buffer) => {

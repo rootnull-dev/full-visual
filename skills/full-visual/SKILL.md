@@ -46,7 +46,7 @@ The user sees five steps in the workspace: **Idea** (brief + research + hooks) �
 | 10 | Render | `fv-quality-control`, `fv-sound-design` | `npm run -s fv -- render <id> --quality draft`, then `--quality final` (sound engine mixes + masters; sound-only changes later: `fv audio remix <id> --replace`, no re-render) | draft checked with sound |
 | 11 | QA | `fv-quality-control` | auto after render; `npm run -s fv -- qa <id>` → `review/qa-report.md`, contact sheets | 0 fail; every warn explained |
 | 12 | Post copy | `ig-caption`, `ig-human` | `post.md`: caption (hook line inside the first 125 characters) + one line of 3–5 hashtags; `caption.py`, `humanize.py` | shown on the Final step |
-| 13 | Review + deliver | `fv-quality-control`, `fv-creative-director` | `npm run -s fv -- srt <id>`; cover in `out/cover/`; then `fv status <id> --stage final --done` copies MP4 + cover + caption + SRT to Google Drive (`<Brand> Reels/<date> <title>/`, via Google Drive for desktop; `fv deliver <id>` by hand, `fv deliver --where` shows the folder) | **user reviews on Final; never post or schedule** |
+| 13 | Review + deliver | `fv-quality-control`, `fv-creative-director` | `npm run -s fv -- srt <id>`; `npm run -s fv -- cover <id> --title … --highlight …` (inspect `out/cover/`); then `fv status <id> --stage final --done` copies MP4 + cover + caption + SRT to Google Drive (`<Brand> Reels/<date> <title>/`, via Google Drive for desktop; `fv deliver <id>` by hand, `fv deliver --where` shows the folder) | **user reviews on Final; never post or schedule** |
 
 ### Approval policy: approve the script, then run to the end
 After the user approves the script (workspace Script step or "approved" in chat) and has answered every pronunciation
@@ -133,8 +133,10 @@ writes the same project files, so:
   procedural SFX library, reference measurement.
 - **Agent-driven** (written to files by you, no extra LLM key): brief, research and citations, hooks and scoring,
   script, beat plan, storyboard, scene code, visual inspection, review notes, and `post.md` (caption + hashtags,
-  written with the Instagram tools; the workspace Final step shows it with "Copy caption"). No `fv` command exports a
-  cover frame yet — produce it by hand and say so.
+  written with the Instagram tools; the workspace Final step shows it with "Copy caption"). The cover is a command:
+  `npm run -s fv -- cover <id> --title "Two lines\nmax" --highlight word [--kicker "…"] [--frame N]` renders a real
+  frame with a headline to `out/cover/<id>-cover.png` plus `grid-crop-check.png` (the 3:4 profile-grid crop) and saves
+  the choices in `cover.json`. You choose the frame and wording; open both images and check the headline survives the crop.
 
 ## House rules (all skills)
 1. **Word-pinned timing.** Narration-driven events, camera keys, presenter keys and SFX use word refs

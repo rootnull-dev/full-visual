@@ -27,15 +27,16 @@ import hashlib
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 WORD_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9'’\-.%$]*[A-Za-z0-9%]|[A-Za-z0-9]")
 
 
 def norm(s: str) -> str:
-    s = s.lower().replace("’", "'")
-    s = re.sub(r"[^a-z0-9%$']", "", s)
-    return s
+    """Comparison key: letters, marks and digits of any script (plus % $ '), lower-cased, NFC."""
+    s = unicodedata.normalize("NFC", s).lower().replace("’", "'")
+    return "".join(ch for ch in s if ch in "%$'" or unicodedata.category(ch)[0] in "LMN")
 
 
 def tokenize_script(text: str):
@@ -46,16 +47,16 @@ def tokenize_script(text: str):
     for pi, para in enumerate(paragraphs):
         raw_tokens = para.split()
         for raw in raw_tokens:
-            m = re.match(r"^([\"'“(\[]*)(.*?)([\"'”)\],.;:!?—–-]*)$", raw)
+            m = re.match(r"^([\"'“«¿¡(\[]*)(.*?)([\"'”»)\],.;:!?…।—–-]*)$", raw)
             lead, core, trail = (m.group(1), m.group(2), m.group(3)) if m else ("", raw, "")
             if not core:
                 if out:
                     out[-1]["punct"] += trail
                 continue
             out.append({"text": core, "lead": lead, "punct": trail, "sentence": sentence, "paragraph": pi})
-            if re.search(r"[.!?]", trail):
+            if re.search(r"[.!?…।]", trail):
                 sentence += 1
-        if out and not re.search(r"[.!?]", out[-1]["punct"]):
+        if out and not re.search(r"[.!?…।]", out[-1]["punct"]):
             sentence += 1
     return out
 

@@ -4,7 +4,7 @@ import { phraseFrames, segmentPhrases } from "../../src/components/captions/segm
 import { projectCaptionPreset } from "../../src/components/captions/presets";
 import type { ResolvedProject } from "../../src/storyboard/timeline";
 import { contactSheet } from "./render";
-import { projectDir } from "./project";
+import { projectDir, projectLanguage, whisperModel } from "./project";
 import { c, ffprobe, PY, py, readJson, ROOT, run, writeJson } from "./util";
 
 type Check = { name: string; status: "pass" | "warn" | "fail" | "info"; detail: string; data?: unknown };
@@ -33,7 +33,8 @@ export function relLum(css: string): number {
   return 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b);
 }
 
-const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9%$']/g, "");
+// letters, marks and digits of any script (so "café", "niño" and "कैसे" compare like English words)
+const norm = (s: string) => s.normalize("NFC").toLowerCase().replace(/[^\p{L}\p{M}\p{N}%$']/gu, "");
 
 /**
  * Automated QA on an actual rendered file. Produces review/qa-report.{json,md} and contact sheets.
@@ -101,9 +102,11 @@ export function runQa(id: string, video: string, opts: { sync?: boolean } = {}) 
     add({ name: "narration placement", status: Math.abs(off.lagMs) <= frameMs && off.corr >= 0.5 ? "pass" : off.corr < 0.5 ? "warn" : "fail", detail: `narration offset in render ${off.lagMs} ms (≤ ${frameMs.toFixed(0)} ms = 1 frame), envelope correlation ${off.corr}`, data: off });
 
     const tj = path.join(reviewDir, "sync-transcript.json");
-    py("transcribe.py", [video, tj, "--model", "base.en"], { quiet: true });
+    const lang = projectLanguage(id);
+    const wm = whisperModel("base", lang);
+    py("transcribe.py", [video, tj, "--model", wm, "--language", lang], { quiet: true });
     const srcTj = path.join(reviewDir, "sync-source-transcript.json");
-    if (!fs.existsSync(srcTj) || fs.statSync(srcTj).mtimeMs < fs.statSync(srcAudio).mtimeMs) py("transcribe.py", [srcAudio, srcTj, "--model", "base.en"], { quiet: true });
+    if (!fs.existsSync(srcTj) || fs.statSync(srcTj).mtimeMs < fs.statSync(srcAudio).mtimeMs) py("transcribe.py", [srcAudio, srcTj, "--model", wm, "--language", lang], { quiet: true });
     const heard = readJson<{ words: Array<{ text: string; start: number }> }>(tj).words;
     const heardSrc = readJson<{ words: Array<{ text: string; start: number }> }>(srcTj).words;
     const match = (exp: Array<{ text: string; start: number }>, got: Array<{ text: string; start: number }>) => {

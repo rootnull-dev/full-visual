@@ -29,7 +29,7 @@ def main() -> int:
     ap.add_argument("out_json")
     ap.add_argument("--voice", default="af_heart")
     ap.add_argument("--speed", type=float, default=1.0)
-    ap.add_argument("--lang", default="a", help="a=US English, b=UK English")
+    ap.add_argument("--lang", default="a", help="a=US English, b=UK English, e=Spanish, f=French, h=Hindi, i=Italian, p=Portuguese (BR), j=Japanese, z=Mandarin")
     ap.add_argument("--pause-ms", type=int, default=220)
     args = ap.parse_args()
 

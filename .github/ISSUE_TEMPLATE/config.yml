@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Getting started guide
+    url: https://github.com/rootnull-dev/full-visual/blob/main/GETTING-STARTED.md
+    about: Install, first video, troubleshooting

@@ -1,0 +1,31 @@
+# Full Visual Studio
+
+> A local-first production system that lets an AI coding agent (Claude Code or Codex) turn a topic into a finished,
+> narrated vertical video (1080x1920): research, hook, script, voice, word alignment, storyboard, React and Three.js
+> scenes, sound design, render, measured QA, cover and caption. MIT licensed. Free by default.
+
+Everything runs through one CLI: `npm run -s fv -- <command>` (no command prints help). Each step writes plain files
+to `projects/<id>/`.
+
+## Start here
+- [AGENTS.md](AGENTS.md): rules for agents working in this repository
+- [skills/full-visual/SKILL.md](skills/full-visual/SKILL.md): the production pipeline, step by step
+- [GETTING-STARTED.md](GETTING-STARTED.md): install and first video
+- [docs/HANDBOOK.md](docs/HANDBOOK.md): commands, files and concepts in detail
+
+## Specialist skills
+- [fv-research](skills/fv-research/SKILL.md), [fv-viral-research](skills/fv-viral-research/SKILL.md)
+- [fv-scriptwriting](skills/fv-scriptwriting/SKILL.md), [fv-voiceover](skills/fv-voiceover/SKILL.md)
+- [fv-storyboard](skills/fv-storyboard/SKILL.md), [fv-motion-design](skills/fv-motion-design/SKILL.md), [fv-3d](skills/fv-3d/SKILL.md)
+- [fv-caption-design](skills/fv-caption-design/SKILL.md), [fv-sound-design](skills/fv-sound-design/SKILL.md)
+- [fv-quality-control](skills/fv-quality-control/SKILL.md), [fv-creative-director](skills/fv-creative-director/SKILL.md)
+
+## Worked examples
+- [projects/strix-ai-pentest](projects/strix-ai-pentest): a complete reel with every production file
+- [projects/visual-benchmarks](projects/visual-benchmarks): six 3D scenes to copy structure from
+- [projects/benchmark-noise-canceling](projects/benchmark-noise-canceling): the smallest full example (`npm run demo`)
+
+## Hard rules
+- Never make a paid call without the user's explicit approval and the `--allow-paid` flag.
+- Never invent facts, citations, timings or test results. Never post or publish.
+- Narration-driven timing uses word references from real alignment, never guessed seconds.

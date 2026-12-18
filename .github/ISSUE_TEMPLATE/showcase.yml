@@ -1,0 +1,22 @@
+name: Showcase
+description: Share a video you made with Full Visual Studio
+labels: [showcase]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link to the video
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How you made it
+      description: Topic, agent, voice, anything you changed or built (new scenes, brand, sounds).
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Permission
+      options:
+        - label: It is my own video and it may be linked from the README or site gallery
+          required: true

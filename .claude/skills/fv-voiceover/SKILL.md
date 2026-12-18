@@ -21,6 +21,16 @@ npm run -s fv -- doctor     # lists each TTS provider: available/unavailable, PA
 | `fish-audio` | **paid** | no | **untested**, written from public docs — needs `FISH_AUDIO_API_KEY` (+ voice id) |
 | `import` | — | no | user recording |
 
+## Languages other than English
+The project language follows the voice: `fv voice <id> --voice ef_dora` stores `language: "es"` in `manifest.json`
+(Kokoro voice prefixes: `e` Spanish, `f` French, `i` Italian, `p` Portuguese, `h` Hindi); for a recording use
+`--provider import --file take.wav --language es`. `fv align` and render QA then use the multilingual Whisper model
+(`small`) with that language, and captions keep accents and non-Latin letters. Tested 2026-12-18 on one short
+paragraph each: Spanish 30/30 words, Portuguese 29/29, French 26/26, Italian 23/23, Hindi 26/26, 0 interpolated.
+Limits to tell the user: Kokoro gives no token timings outside English (alignment is Whisper only); the
+pronunciation check and the Instagram hook/de-AI tools are English only; Hindi captions use a system Devanagari font
+(install one on Linux); Japanese and Chinese are not supported (word captions need spaces between words).
+
 ## 2. Pronunciation check — ask the user, every time, before voicing
 ```bash
 npm run -s fv -- pronounce <id> [--voice <kokoro voice>]   # lists words the voice doesn't know or would guess

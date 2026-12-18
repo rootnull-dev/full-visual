@@ -7,7 +7,12 @@ import { fileURLToPath } from "node:url";
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 export const PROJECTS_DIR = path.join(ROOT, "projects");
 export const PUBLIC_DIR = path.join(ROOT, "public");
-export const PY = path.join(ROOT, ".venv/bin/python");
+export const PY = path.join(ROOT, process.platform === "win32" ? ".venv/Scripts/python.exe" : ".venv/bin/python");
+/** Chromium GL backend for renders: ANGLE on macOS/Windows, software GL on Linux (headless/CI); FV_GL overrides. */
+export type GlRenderer = "angle" | "angle-egl" | "swangle" | "egl" | "vulkan" | "swiftshader";
+export const glRenderer = (): GlRenderer => (process.env.FV_GL as GlRenderer | undefined) ?? (process.platform === "linux" ? "swangle" : "angle");
+/** npm/npx/uv are .cmd shims on Windows and need a shell to spawn. */
+export const needsShell = (cmd: string) => process.platform === "win32" && /^(npx|npm|uv)$/.test(cmd);
 export const TOOLS = path.join(ROOT, "tools/python");
 export const CACHE_DIR = path.join(ROOT, "cache");
 
@@ -21,7 +26,7 @@ export const c = {
 
 export function run(cmd: string, args: string[], opts: SpawnSyncOptions & { quiet?: boolean; allowFail?: boolean } = {}) {
   if (!opts.quiet) console.log(c.dim(`$ ${cmd} ${args.map((a) => (/\s/.test(a) ? JSON.stringify(a) : a)).join(" ")}`));
-  const r = spawnSync(cmd, args, { cwd: ROOT, encoding: "utf8", maxBuffer: 1024 * 1024 * 512, stdio: opts.quiet ? "pipe" : ["ignore", "inherit", "inherit"], ...opts });
+  const r = spawnSync(cmd, args, { cwd: ROOT, encoding: "utf8", maxBuffer: 1024 * 1024 * 512, stdio: opts.quiet ? "pipe" : ["ignore", "inherit", "inherit"], shell: needsShell(cmd), ...opts });
   if (r.status !== 0 && !opts.allowFail) {
     const err = (r.stderr || "").toString().slice(-4000);
     throw new Error(`${cmd} exited with ${r.status}${err ? `\n${err}` : ""}`);

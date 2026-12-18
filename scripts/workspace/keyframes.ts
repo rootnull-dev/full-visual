@@ -20,7 +20,7 @@ import { createHash } from "node:crypto";
 import { bundle } from "@remotion/bundler";
 import { openBrowser, renderStill, selectComposition } from "@remotion/renderer";
 import { projectDir, stage } from "../lib/project";
-import { parseArgs, PROJECTS_DIR, PUBLIC_DIR, readJson, ROOT, writeJson } from "../lib/util";
+import { glRenderer, parseArgs, PROJECTS_DIR, PUBLIC_DIR, readJson, ROOT, writeJson } from "../lib/util";
 import { setStatus } from "../lib/workspace-state";
 import { KEYFRAME_SCALE, keyframeFrames, sceneCodeHash, sceneKeyframeHash } from "../lib/keyframe-hash";
 import type { ResolvedProject } from "../../src/storyboard/timeline";
@@ -90,7 +90,7 @@ async function main() {
     const ts = String(flags.probe).split(",").map(Number);
     const probeDir = path.join(projectDir(id), "review", "probe");
     fs.mkdirSync(probeDir, { recursive: true });
-    const browser = await openBrowser("chrome", { chromiumOptions: { gl: "angle" } });
+    const browser = await openBrowser("chrome", { chromiumOptions: { gl: glRenderer() } });
     const inputProps = { project: resolved, debug: false };
     const composition = await selectComposition({ serveUrl: bundleDir, id, inputProps, puppeteerInstance: browser });
     try {
@@ -119,7 +119,7 @@ async function main() {
     setStatus(id, { stage: "storyboard", step: "Keyframes up to date", done: true, actor: "keyframes" });
     return;
   }
-  const chromiumOptions = { gl: "angle" as const };
+  const chromiumOptions = { gl: glRenderer() };
   const browser = await openBrowser("chrome", { chromiumOptions });
   const renderersFile = path.join(projectDir(id), "review", "renderers.json");
   const renderers = fs.existsSync(renderersFile) ? readJson<Record<string, RendererReport>>(renderersFile) : {};

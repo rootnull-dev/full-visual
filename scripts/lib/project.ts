@@ -195,3 +195,19 @@ export function regenerateRegistry() {
   lines.push(`export const PROJECTS: ResolvedProject[] = [${projVars.join(", ")}] as unknown as ResolvedProject[];`);
   writeIfChanged(path.join(ROOT, "src/generated/projects.ts"), lines.join("\n") + "\n");
 }
+
+/**
+ * Narration language of a project (ISO 639-1, "en" by default). `fv voice` records it in manifest.json
+ * (from --language, or from the Kokoro voice: ef_dora → es); alignment and QA transcribe in that language.
+ */
+export function projectLanguage(id: string, override?: string): string {
+  if (override) return String(override).toLowerCase().slice(0, 2);
+  try {
+    const m = JSON.parse(fs.readFileSync(path.join(projectDir(id), "manifest.json"), "utf8")) as { stages?: { voice?: { language?: string } } };
+    return m.stages?.voice?.language ?? "en";
+  } catch {
+    return "en";
+  }
+}
+/** faster-whisper model for a language: English-only models are more accurate for English. */
+export const whisperModel = (size: "base" | "small", language: string) => (language === "en" ? `${size}.en` : size);

@@ -14,7 +14,7 @@ import { synthesize, TTS_PROVIDERS } from "../src/providers/tts";
 import { segmentPhrases } from "../src/components/captions/segment";
 import { projectCaptionPreset } from "../src/components/captions/presets";
 import { extractNarration, extractTaggedNarration, stripDeliveryTags } from "./lib/script";
-import { BRANDS_DIR, loadBrand, loadProject, projectDir, regenerateRegistry, stage, validate } from "./lib/project";
+import { BRANDS_DIR, loadBrand, loadProject, projectDir, projectLanguage, regenerateRegistry, stage, validate, whisperModel } from "./lib/project";
 import { CAPTION_PRESETS } from "../src/components/captions/presets";
 import { THEMES } from "../src/themes/tokens";
 import { addLesson, lessonsFor, retireLesson } from "./lib/lessons";
@@ -24,6 +24,8 @@ import { buildTechniqueIndex, ingestVideo, libraryStatus, markAnalyzed, searchTe
 import { contactSheet, renderProject, renderStills, type Quality } from "./lib/render";
 import { runQa } from "./lib/qa";
 import { deliver, deliveryRoot } from "./lib/deliver";
+import { kokoroVoiceInfo } from "../src/providers/tts/voices";
+import { renderCover } from "./lib/cover";
 import { assetCommand, blenderDoctor } from "./lib/assets/cli";
 import { audioCommand } from "./lib/audio/cli";
 import { BLENDER_COMPONENT, renderScene, type BlenderQuality } from "./lib/blender";
@@ -90,7 +92,7 @@ async function main() {
 
     case "setup-python": {
       if (!fs.existsSync(PY)) run("uv", ["venv", "--python", "3.12", ".venv"]);
-      run("uv", ["pip", "install", "--python", ".venv/bin/python", "-r", "tools/python/requirements.txt"]);
+      run("uv", ["pip", "install", "--python", PY, "-r", "tools/python/requirements.txt"]);
       break;
     }
 
@@ -146,7 +148,7 @@ async function main() {
       if (provider === "import") {
         const src = need(flags.file as string, "--file <audio>");
         run("ffmpeg", ["-v", "error", "-y", "-i", src, "-ac", "1", "-ar", "48000", target]);
-        manifestUpdate(pid, "voice", { provider: "import", source: path.basename(src), sha256: sha256File(target) });
+        manifestUpdate(pid, "voice", { provider: "import", source: path.basename(src), language: flags.language ? String(flags.language).toLowerCase().slice(0, 2) : "en", sha256: sha256File(target) });
         fs.rmSync(path.join(dir, "tts-timings.json"), { force: true });
         console.log(c.green(`✔ imported ${src} → projects/${pid}/narration.wav (${ffprobe(target).duration.toFixed(2)}s)`));
         break;
@@ -192,7 +194,9 @@ async function main() {
       fs.copyFileSync(r.audioPath, target);
       if (r.timingsPath) fs.copyFileSync(r.timingsPath, path.join(dir, "tts-timings.json"));
       else fs.rmSync(path.join(dir, "tts-timings.json"), { force: true });
-      manifestUpdate(pid, "voice", { provider, cached: r.cached, meta: r.meta, sha256: sha256File(target) });
+      // narration language: --language, else the Kokoro voice's own language (ef_dora → es), else English
+      const voiceLang = flags.language ? String(flags.language).toLowerCase().slice(0, 2) : provider === "kokoro" ? (kokoroVoiceInfo(String(flags.voice ?? "af_heart"))?.lang ?? "en") : "en";
+      manifestUpdate(pid, "voice", { provider, cached: r.cached, meta: r.meta, language: voiceLang, sha256: sha256File(target) });
       setStatus(pid, { stage: "voice", step: `Narration generated (${provider})`, done: true, actor: "voice" });
       console.log(c.green(`✔ narration (${provider}${r.cached ? ", cached" : ""}) → projects/${pid}/narration.wav  ${ffprobe(target).duration.toFixed(2)}s`));
       break;
@@ -209,7 +213,8 @@ async function main() {
       fs.mkdirSync(path.dirname(wj), { recursive: true });
       const prompt = fs.readFileSync(txt, "utf8").slice(0, 800);
       setStatus(pid, { stage: "voice", step: "Aligning words (faster-whisper)", actor: "align" });
-      py("transcribe.py", [audio, wj, "--model", String(flags.model ?? "small.en"), "--prompt", prompt]);
+      const lang = projectLanguage(pid, flags.language as string | undefined);
+      py("transcribe.py", [audio, wj, "--model", String(flags.model ?? whisperModel("small", lang)), "--language", lang, "--prompt", prompt]);
       const args = [txt, wj, path.join(dir, "words.json"), "--audio", audio];
       const tts = path.join(dir, "tts-timings.json");
       if (fs.existsSync(tts)) args.push("--tts", tts);
@@ -380,6 +385,27 @@ async function main() {
       break;
     }
 
+    case "cover": {
+      // fv cover <id> [--frame N] [--title "…"] [--highlight word] [--kicker "…"] [--title-y px] [--scrim 0..1] [--no-title]
+      const pid = need(id, "project id");
+      const r = validate(pid);
+      if (!r.ok) throw new Error(r.errors.join("\n"));
+      stage(pid);
+      const num = (v: unknown) => (v === undefined ? undefined : Number(v));
+      const out = renderCover(pid, r.resolved!, {
+        frame: num(flags.frame),
+        title: flags.title === undefined ? undefined : String(flags.title),
+        highlight: flags.highlight === undefined ? undefined : String(flags.highlight),
+        kicker: flags.kicker === undefined ? undefined : String(flags.kicker),
+        titleY: num(flags["title-y"]),
+        scrim: num(flags.scrim),
+        noTitle: Boolean(flags["no-title"]),
+      });
+      console.log(c.green(`✔ cover → ${path.relative(ROOT, out.cover)} (frame ${out.spec.frame}${out.spec.title ? `, "${out.spec.title.replace(/\n/g, " / ")}"` : ", no title"})`));
+      console.log(c.dim(`  grid crop check: ${path.relative(ROOT, out.gridCheck)} · options saved in projects/${pid}/cover.json`));
+      break;
+    }
+
     case "stills": {
       const pid = need(id, "project id");
       const r = validate(pid);
@@ -543,7 +569,14 @@ async function main() {
       } catch {
         /* storyboard not ready yet */
       }
-      const voice = (flags.voice as string | undefined) ?? brandVoice;
+      // the voice this project was last voiced with wins over the brand default (e.g. a Spanish voice)
+      let usedVoice: string | undefined;
+      try {
+        if (dir) usedVoice = (JSON.parse(fs.readFileSync(path.join(dir, "manifest.json"), "utf8")) as { stages?: { voice?: { meta?: { voice?: string } } } }).stages?.voice?.meta?.voice;
+      } catch {
+        /* not voiced yet */
+      }
+      const voice = (flags.voice as string | undefined) ?? usedVoice ?? brandVoice;
       if (flags.set) {
         const raw = String(flags.set);
         const i = raw.indexOf("=");
@@ -623,7 +656,7 @@ async function main() {
   viral search "<q>"|hashtag <t>|channel <url>|tiktok <url>|top <f…>|ref <url> --dir D|analyze <json>
                                  find shorts that already went viral + measure them (fv-viral-research)
   ref-search <words>             find techniques for a new video (retrieve, don't re-analyse)
-  align <id> [--model small.en]  faster-whisper (+TTS timings) → words.json
+  align <id> [--model m] [--language es]  faster-whisper (+TTS timings) → words.json (language follows the voice)
   validate <id> [--strict]       schema + timeline validation
   stage <id>                     resolve timeline, copy media to public/, register composition
   stills <id> [--frames 0,30]    render review stills + sheet
@@ -631,6 +664,8 @@ async function main() {
                                  picture renders muted; the sound engine mixes + masters audio and muxes it
   qa <id> [--file video.mp4]     automated QA + contact sheets
   srt <id>                       export captions as SRT
+  cover <id> [--frame N] [--title "…"] [--highlight word] [--kicker "…"] [--no-title]
+                                 cover image from a real frame + headline → out/cover/ (+ 3:4 grid crop check)
   deliver <id> [--dir d] [--video f] [--force] [--dry-run]   copy final MP4 + cover + caption + SRT to Google Drive (auto on status --stage final --done); deliver --where shows the folder
   words <id>                     list word ids and times (for "w12" event refs)
   status <id> --step "..." [--stage s] [--scene id] [--progress 3/8] [--done]   live status for the workspace

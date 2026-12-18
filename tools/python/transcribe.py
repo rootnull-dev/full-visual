@@ -85,9 +85,18 @@ def main() -> int:
     for seg in segments:
         out_segments.append({"start": round(seg.start, 3), "end": round(seg.end, 3), "text": seg.text.strip()})
         for w in seg.words or []:
+            text = w.word.strip()
+            # French/Italian elisions arrive split ("l" + "'onde"): a piece that starts with an apostrophe and was
+            # not preceded by a space belongs to the previous word.
+            if out_words and text[:1] in ("'", "\u2019") and not w.word.startswith(" "):
+                prev = out_words[-1]
+                prev["text"] += text
+                prev["end"] = round(w.end, 3)
+                prev["probability"] = round(min(prev["probability"], float(w.probability)), 3)
+                continue
             out_words.append(
                 {
-                    "text": w.word.strip(),
+                    "text": text,
                     "start": round(w.start, 3),
                     "end": round(w.end, 3),
                     "probability": round(float(w.probability), 3),
