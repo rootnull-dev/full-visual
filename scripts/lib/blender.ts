@@ -141,7 +141,8 @@ export function buildJob(project: ResolvedProject, scene: ResolvedScene, quality
   // hash without absolute paths, so moving the repo does not invalidate renders
   const hashInput = JSON.stringify({ ...body, model: { sha: modelSha }, hdri: hdriAsset ? hdriAsset.files[0]?.sha256 : null, scriptSha });
   const hash = sha256(hashInput).slice(0, 12);
-  const rel = path.join("renders", scene.id, `${quality}-${engine}-${hash}`);
+  // forward slashes on every OS: clip.json stores it and the player loads it as a URL
+  const rel = path.posix.join("renders", scene.id, `${quality}-${engine}-${hash}`);
   const dir = path.join(projectDir(project.id), "assets", rel);
   return { job: { ...body, output: { ...body.output, dir } }, hash, rel, dir, asset, frames, step: q.step, engine };
 }
