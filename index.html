@@ -78,6 +78,7 @@ h2{font-size:clamp(28px,3.4vw,42px);letter-spacing:-.025em;line-height:1.1;margi
 pre{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;overflow:auto;font-size:13px;line-height:1.7;margin:0;color:#d7d8dd}
 pre .c{color:var(--dim)}pre .g{color:var(--accent)}
 .shot{width:100%;border-radius:14px;border:1px solid var(--line);display:block}
+.shots{display:grid;gap:14px;min-width:0}
 table{width:100%;border-collapse:collapse;font-size:14.5px}
 th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
 th{color:var(--dim);font:600 11.5px "FV Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
@@ -198,11 +199,14 @@ footer a{color:var(--muted)}
   <div>
     <div class="kicker">Workspace</div>
     <h2>Watch it being <em>made</em>.</h2>
-    <p class="sub" style="margin-bottom:18px">The workspace reads and writes the same files as the agent. Follow the production board, approve the script, queue change requests, or edit a scene yourself. It never calls a model or a paid API.</p>
+    <p class="sub" style="margin-bottom:18px">The workspace reads and writes the same files as the agent. Follow the production board, approve the script, queue change requests, or edit a scene yourself in the editor: preview, timeline, scenes and inspector in one window. It never calls a model or a paid API.</p>
     <pre><span class="c"># start it, then open http://127.0.0.1:4310</span>
 npm run workspace</pre>
   </div>
-  <img class="shot" src="media/board.png" alt="The production board: twelve stations from Brief to Post, all done, with the caption and an activity feed" loading="lazy">
+  <div class="shots">
+    <img class="shot" src="media/editor.png" alt="The editor: project panel, live preview, inspector, timeline with a keyframe filmstrip, scenes list and an ask-your-agent box" loading="lazy">
+    <img class="shot" src="media/board.png" alt="The production board: twelve stations from Brief to Post, all done, with the caption and an activity feed" loading="lazy">
+  </div>
 </div></div></section>
 
 <section id="start"><div class="wrap"><div class="two">
