@@ -5,8 +5,8 @@ computer. You talk to an AI coding agent (Claude Code or Codex) and it runs the 
 voice → storyboard → animated scenes → render → QA → caption. Everything runs locally and is free; paid voices are
 optional and never used unless you pass `--allow-paid`.
 
-Built and used daily on macOS (Apple Silicon). Linux and Windows have not been tested yet; on Windows, WSL2 is the
-safer route.
+Built and used daily on macOS (Apple Silicon). CI runs the tests on macOS, Linux and Windows and renders stills on
+Linux; a full voiced video has only been rendered on macOS so far. On Windows, WSL2 is the safer route.
 
 ---
 

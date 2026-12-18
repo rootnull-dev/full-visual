@@ -4,6 +4,9 @@ Notable changes to Full Visual Studio. Dates are YYYY-MM-DD.
 
 ## Unreleased
 
+- CI on macOS, Linux and Windows (typecheck + tests) and a Linux render smoke test (validate, stills, cover);
+  weekly end-to-end voice → align → render job; site deploy. Fixes found by it: FFmpeg missing on runners,
+  render threads capped at the core count, Blender clip folder with forward slashes on Windows.
 - Workspace: a rebuilt editor on the Build step. Project panel, preview with frame-by-frame transport, Overview /
   Inspector / Transcript / Requests tabs, a resizable timeline with a keyframe filmstrip, a scenes list with
   thumbnails, undo/redo, keyboard shortcuts, an "ask your agent" box that queues a request, light and dark themes.
@@ -35,5 +38,5 @@ First public release.
 ### Known limits
 - Vertical 1080×1920 only.
 - Japanese and Chinese captions are not supported.
-- Linux and Windows have not been tested.
+- Full voiced renders only run on macOS so far (Linux renders stills in CI; Windows runs the tests).
 - OpenAI and Fish Audio voice adapters are untested.

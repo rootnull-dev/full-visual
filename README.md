@@ -9,6 +9,7 @@
 
 <p>
   <a href="https://github.com/rootnull-dev/full-visual/releases"><img src="https://img.shields.io/github/v/release/rootnull-dev/full-visual?style=flat-square&color=56C98B" alt="Latest release"></a>
+  <a href="https://github.com/rootnull-dev/full-visual/actions/workflows/ci.yml"><img src="https://github.com/rootnull-dev/full-visual/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/made%20on-macOS-56C98B?style=flat-square&logo=apple&logoColor=white" alt="Made on macOS">
   <img src="https://img.shields.io/badge/node-20%2B-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node 20+">
   <img src="https://img.shields.io/badge/python-3.12-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.12">
@@ -141,8 +142,9 @@ The Strix reel is a real one: *“This free GitHub repo lets Claude Code hack yo
 
 ### Requirements
 
-- macOS (Apple Silicon) is where FV is built and used every day. Linux and Windows have code paths but have not
-  been tested yet; on Windows, WSL2 is the safer route. See [Platforms](#platforms).
+- macOS (Apple Silicon) is where FV is built and used every day. CI runs typecheck and tests on macOS, Linux and
+  Windows and renders stills on Linux; a full voiced video has not been rendered on Linux or Windows yet (on
+  Windows, WSL2 is the safer route). See [Platforms](#platforms).
 - [Node](https://nodejs.org) 20+, [FFmpeg](https://ffmpeg.org) and [uv](https://docs.astral.sh/uv/) (for Python 3.12).
   On macOS: `brew install node ffmpeg uv`.
 - An agent: [Claude Code](https://claude.com/claude-code) or [Codex](https://openai.com/codex). FV's instructions
@@ -290,10 +292,10 @@ hook-scoring tools only understand English; in other languages the voice reads w
 | | Status |
 |---|---|
 | macOS (Apple Silicon) | built and used daily; every example here was rendered on it |
-| Linux | not tested yet. Software GL is the default there (`FV_GL=swangle`), so no GPU is needed |
-| Windows | not tested yet. Python and `npx` paths are handled in code; WSL2 is the safer route |
+| Linux | CI: typecheck, tests, storyboard validation, stills and a cover image with software GL (`FV_GL=swangle`, no GPU). Voice + full render: weekly e2e job, not run yet |
+| Windows | CI: typecheck and tests. Rendering not tried yet; WSL2 is the safer route |
 
-Automated checks on all three systems are written and will be switched on next (see the roadmap).
+CI runs on every push to `main` ([workflow](.github/workflows/ci.yml)).
 
 ## Limitations
 
@@ -301,7 +303,7 @@ Automated checks on all three systems are written and will be switched on next (
 - Rendering uses the GPU where it can. On a machine without one it falls back to software GL, which is slower.
 - The first voice and alignment download their models once (a few hundred MB).
 - The agent does the creative work, so results depend on the model you use.
-- Linux and Windows have not been tested yet.
+- Full voiced renders have only been run on macOS; Linux renders stills in CI, Windows only runs the tests.
 
 ## Roadmap
 
@@ -310,7 +312,7 @@ Automated checks on all three systems are written and will be switched on next (
 - [ ] A Docker image for Linux servers
 - [ ] More presenters and brand starter packs
 - [ ] A `fv doctor --fix` that repairs common setup problems
-- [ ] CI on macOS, Linux and Windows, with a render smoke test
+- [x] CI on macOS, Linux and Windows, with a render smoke test
 
 Want one of these sooner, or something else? Open an
 [issue](https://github.com/rootnull-dev/full-visual/issues/new/choose). Changes are listed in
